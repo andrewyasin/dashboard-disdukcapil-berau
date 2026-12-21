@@ -130,6 +130,7 @@ def rincian(induk, isi, rating):
         if ada("inovasi|terobosan|kreatif"): return "Apresiasi · Inovasi"
         if ada("terima.?kasih|makasih"): return "Apresiasi · Terima kasih"
         return "Apresiasi · Tanpa aspek khusus"
+    if ada("verifikasi|verivikasi|verikasi"): return "Waktu verifikasi"
     if ada("iphone|android|app store|ios\\b"): return "Kompatibilitas perangkat"
     if ada("daerah|seluruh indonesia|samarinda|kota lain"): return "Wilayah layanan"
     if ada("pindah alamat"): return "Perubahan alamat"
@@ -146,7 +147,7 @@ def rincian(induk, isi, rating):
     if ada("kasih|makasih|m  ?kasih|alhamdulillah|teeimakasih"): return "Ucapan terima kasih"
     if ada("bantu|membatu|berguna|lebih muda|simple|mempermuda"): return "Manfaat / kemudahan"
     if ada("maju|sukses|dukung|berkarya"): return "Dukungan dan saran"
-    if ada("mant|matap|mataap|bagus|good|nice|best|jos|terbai|kereen|sip|puas|suka|senang|recom|membahagiakan|^ok"): return "Penilaian positif singkat"
+    if ada("mant|mata+p|memuaskan|bagus|good|nice|best|jos|terbai|kereen|sip|puas|suka|senang|recom|membahagiakan|^ok"): return "Penilaian positif singkat"
     if not ada(r"\w"): return "Reaksi emoji / simbol"
     return "Topik tidak teridentifikasi"
 
