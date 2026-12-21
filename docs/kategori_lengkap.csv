@@ -1,5 +1,5 @@
 review_id,kategori,tanggal_date,bulan,tahun,bintang,sentimen,is_positif,is_negatif,dibalas,kategori_induk
-59237530-7265-4dcb-b06e-962e07f6a89b,Topik tidak teridentifikasi,2026-12-14,2026-12-01,2026,1,Negatif,0,1,0,Lainnya
+59237530-7265-4dcb-b06e-962e07f6a89b,Waktu verifikasi,2026-12-14,2026-12-01,2026,1,Negatif,0,1,0,Lainnya
 6eb1b25a-2ede-4122-a315-0bf04827ef78,Kecepatan Proses,2026-11-20,2026-11-01,2026,5,Positif,1,0,0,Kecepatan Proses
 6eb1b25a-2ede-4122-a315-0bf04827ef78,Pelayanan,2026-11-20,2026-11-01,2026,5,Positif,1,0,0,Pelayanan
 6eb1b25a-2ede-4122-a315-0bf04827ef78,Apresiasi · Kecepatan,2026-11-20,2026-11-01,2026,5,Positif,1,0,0,Pujian Umum
@@ -322,7 +322,7 @@ c1f34747-1f6f-4091-bba0-be2bc067e78c,Login / Akun,2021-02-24,2021-02-01,2021,1,N
 ac8004c8-7637-42c5-bb21-37cfc6c62344,Kartu Keluarga,2021-02-24,2021-02-01,2021,3,Netral,0,0,0,Kartu Keluarga
 ac8004c8-7637-42c5-bb21-37cfc6c62344,Error / Bug,2021-02-24,2021-02-01,2021,3,Netral,0,0,0,Error / Bug
 ac8004c8-7637-42c5-bb21-37cfc6c62344,Umpan balik campuran,2021-02-24,2021-02-01,2021,3,Netral,0,0,0,Pujian Umum
-c3448e3f-550c-4aff-9712-363ce7f1310e,Topik tidak teridentifikasi,2021-02-04,2021-02-01,2021,5,Positif,1,0,0,Lainnya
+c3448e3f-550c-4aff-9712-363ce7f1310e,Penilaian positif singkat,2021-02-04,2021-02-01,2021,5,Positif,1,0,0,Lainnya
 5dd50b5c-e1f6-4116-aebf-c307f9d1729f,Penilaian positif singkat,2021-02-03,2021-02-01,2021,5,Positif,1,0,0,Lainnya
 5ead223d-0cf1-470e-b173-6a0f678f5ffb,Login / Akun,2021-02-03,2021-02-01,2021,4,Positif,1,0,0,Login / Akun
 5ead223d-0cf1-470e-b173-6a0f678f5ffb,Keluhan · Akses akun,2021-02-03,2021-02-01,2021,4,Positif,1,0,0,Keluhan Umum
@@ -587,7 +587,7 @@ bbe77533-6d28-4ba2-8e7a-6390b5acdc95,Login / Akun,2020-06-25,2020-06-01,2020,2,N
 731c72fb-4b08-485f-ad86-a77942a36348,Penilaian positif singkat,2020-06-17,2020-06-01,2020,5,Positif,1,0,0,Lainnya
 1a44b605-e755-41d2-8d83-ee8f4fe021e5,Apresiasi · Akses jarak jauh,2020-06-15,2020-06-01,2020,5,Positif,1,0,0,Pujian Umum
 e528b859-b093-4b41-9930-5bfc4b6ff1cf,Apresiasi · Tanpa aspek khusus,2020-06-14,2020-06-01,2020,5,Positif,1,0,0,Pujian Umum
-8e8a89ba-6597-4f5a-b2a0-ee9d6cdb21fd,Topik tidak teridentifikasi,2020-06-12,2020-06-01,2020,5,Positif,1,0,0,Lainnya
+8e8a89ba-6597-4f5a-b2a0-ee9d6cdb21fd,Penilaian positif singkat,2020-06-12,2020-06-01,2020,5,Positif,1,0,0,Lainnya
 0a786af2-ad70-4b50-9fce-32b347f1a8fb,Apresiasi · Tanpa aspek khusus,2020-06-12,2020-06-01,2020,5,Positif,1,0,0,Pujian Umum
 d03ccdff-2233-4ef7-b576-2a6ca8b74d1e,Kartu Keluarga,2020-06-11,2020-06-01,2020,5,Positif,1,0,0,Kartu Keluarga
 d03ccdff-2233-4ef7-b576-2a6ca8b74d1e,Kecepatan Proses,2020-06-11,2020-06-01,2020,5,Positif,1,0,0,Kecepatan Proses
