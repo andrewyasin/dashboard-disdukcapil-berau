@@ -1,6 +1,6 @@
 """
 Scraping ulasan aplikasi Disdukcapil Berau dari Google Play Store.
-Dijalankan otomatis setiap hari oleh GitHub Actions.
+Dijalankan otomatis berkala oleh GitHub Actions.
 
 Output (semua di folder docs/):
   - data.json            : agregat untuk dashboard web (skema TIDAK berubah)
@@ -20,7 +20,145 @@ from datetime import datetime, timezone, timedelta
 
 import pandas as pd
 
-import nlp  # scripts/nlp.py: normalisasi, kamus kategori, skor model
+import unicodedata
+import re
+
+# Pertahankan aturan induk dari ekspor produksi 19 November untuk seri historis.
+KATEGORI_KEYWORDS = {
+    "KTP / e-KTP": ["ktp", "e-ktp", "ktp digital", "kartu tanda penduduk", "nik"],
+    "Akta Kelahiran": ["akta", "akte", "kelahiran", "lahir", "bayi", "anak"],
+    "Kartu Keluarga": ["kk", "kartu keluarga", "anggota", "rumah tangga"],
+    "Kecepatan Proses": [
+        "lama", "lambat", "cepat", "lelet", "tunggu", "antri",
+        "proses", "menunggu", "nunggu", "instan", "segera", "kilat",
+    ],
+    "Kemudahan Aplikasi": [
+        "mudah", "susah", "ribet", "bingung", "sulit", "gampang",
+        "simpel", "fitur", "menu", "tampilan", "navigasi", "ux",
+        "memudahkan", "mempermudah", "permudah", "dimudahkan",
+    ],
+    "Error / Bug": [
+        "error", "crash", "bug", "tidak bisa", "gagal", "force close",
+        "loading", "macet", "blank", "kosong", "masalah", "kendala", "eror",
+    ],
+    "Pelayanan": [
+        "pelayanan", "petugas", "staff", "layanan", "respon",
+        "bantuan", "admin", "cs", "customer service", "call center",
+    ],
+    "Dokumen": ["dokumen", "berkas", "persyaratan", "syarat", "upload", "foto", "scan", "file"],
+    "Pujian Umum": [
+        "bagus", "baik", "mantap", "keren", "membantu", "top", "hebat",
+        "sangat baik", "terbaik", "solusi", "inovasi", "bermanfaat", "rekomendasi",
+    ],
+    "Login / Akun": [
+        "login", "akun", "daftar", "registrasi", "kata sandi", "password",
+        "gagal masuk", "susah masuk", "sulit masuk", "tidak bisa masuk",
+    ],
+    "Update / Versi": ["update", "versi", "perbarui", "pembaharuan"],
+    "Keluhan Umum": [
+        "jelek", "buruk", "payah", "parah", "kecewa", "receh", "tidak bagus",
+        "tidak baik", "tidak puas", "becus",
+    ],
+}
+
+# Kategori yang bermakna positif: tidak boleh terpicu bila didahului negasi
+KATEGORI_POSITIF = {"Pujian Umum"}
+NEGASI = r"(?:tidak|tak|kurang|belum|gak|ga|nggak|bukan|kok)"
+
+
+def _pola(kw: str) -> re.Pattern:
+    """Kata <=3 huruf dicocokkan utuh (hindari 'nik' di 'elektronik', 'top' di 'stop').
+    Kata lebih panjang dicocokkan dari awal kata, sehingga 'proses' tetap cocok
+    dengan 'prosesnya'."""
+    esc = re.escape(kw)
+    if len(kw) <= 3:
+        return re.compile(rf"\b{esc}\b")
+    return re.compile(rf"\b{esc}")
+
+
+def _pola_negasi(kw: str) -> re.Pattern:
+    return re.compile(rf"\b{NEGASI}\s+(?:\w+\s+)?{re.escape(kw)}")
+
+
+POLA = {k: [(_pola(kw), _pola_negasi(kw)) for kw in kws] for k, kws in KATEGORI_KEYWORDS.items()}
+
+
+def daftar_kategori(teks) -> list:
+    if not isinstance(teks, str) or not teks.strip():
+        return ["Lainnya"]
+    t = teks.lower()
+    hasil = []
+    for kat, pola_list in POLA.items():
+        for p, p_neg in pola_list:
+            if p.search(t):
+                if kat in KATEGORI_POSITIF and p_neg.search(t):
+                    continue
+                hasil.append(kat)
+                break
+    return hasil if hasil else ["Lainnya"]
+
+
+def kategorisasi(teks) -> str:
+    return ", ".join(daftar_kategori(teks))
+
+
+
+def rincian(induk, isi, rating):
+    """Satu rincian per pasangan ID dan topik induk. Prioritas aturan dari atas."""
+    if induk not in {"Pujian Umum", "Keluhan Umum", "Lainnya"}:
+        return induk
+    t = unicodedata.normalize("NFKC", str(isi)).lower()
+    def ada(pola):
+        return re.search(pola, t) is not None
+    if induk == "Keluhan Umum":
+        if ada("kelurahan|kecamatan"): return "Keluhan · Pilihan wilayah"
+        if ada("verifi|verika"): return "Keluhan · Verifikasi tertunda"
+        if ada("login|masuk|registrasi|daftar"): return "Keluhan · Akses akun"
+        if ada("buka|pakai|gunakan"): return "Keluhan · Akses aplikasi"
+        if ada("petugas|layanan|respon"): return "Keluhan · Layanan petugas"
+        return "Keluhan · Tanpa rincian"
+    if induk == "Pujian Umum":
+        if ada(r"\b(tapi|tetapi|namun|sayang|cuma|gagal|susah|kendala|kecewa|mengecewakan)\b|tidak bisa|kurang (baik|puas)") or rating <= 2:
+            return "Umpan balik campuran"
+        if ada(r"(belum|blm|baru).{0,18}(coba|unduh|download)|semoga (bisa |dapat )?(membantu|bermanfaat)"):
+            return "Harapan manfaat aplikasi"
+        if ada("rumah|jarak|jauh|keluar kota|luar daerah|datang|bolak.balik|antri|antre"): return "Apresiasi · Akses jarak jauh"
+        if ada("cepat|kilat|efisien|hemat waktu|fast respon"): return "Apresiasi · Kecepatan"
+        if ada("mudah|gampang|praktis|simple|simpel"): return "Apresiasi · Kemudahan"
+        if ada("layanan|petugas|respon|admin"): return "Apresiasi · Pelayanan"
+        if ada("bantu|manfaat|berguna|solusi"): return "Apresiasi · Manfaat"
+        if ada("inovasi|terobosan|kreatif"): return "Apresiasi · Inovasi"
+        if ada("terima.?kasih|makasih"): return "Apresiasi · Terima kasih"
+        return "Apresiasi · Tanpa aspek khusus"
+    if ada("iphone|android|app store|ios\\b"): return "Kompatibilitas perangkat"
+    if ada("daerah|seluruh indonesia|samarinda|kota lain"): return "Wilayah layanan"
+    if ada("pindah alamat"): return "Perubahan alamat"
+    if ada("updet|updat|upgard|upgrade"): return "Kendala pembaruan"
+    if ada("download|donwload|unduh|instal"): return "Kendala instalasi"
+    if ada("server|online|maint|terhubung"): return "Ketersediaan server"
+    if ada("masuk|login"): return "Kendala masuk"
+    if ada("save"): return "Penyimpanan data"
+    if ada("buka|pakai"): return "Aplikasi tidak terbuka"
+    if ada("dipersulit|pempersulit|pusing"): return "Kesulitan penggunaan"
+    if ada("data pribadi"): return "Akses data pribadi"
+    if ada("whatsapp"): return "Kanal WhatsApp"
+    if ada("coba|cba "): return "Tahap uji pengguna"
+    if ada("kasih|makasih|m  ?kasih|alhamdulillah|teeimakasih"): return "Ucapan terima kasih"
+    if ada("bantu|membatu|berguna|lebih muda|simple|mempermuda"): return "Manfaat / kemudahan"
+    if ada("maju|sukses|dukung|berkarya"): return "Dukungan dan saran"
+    if ada("mant|matap|mataap|bagus|good|nice|best|jos|terbai|kereen|sip|puas|suka|senang|recom|membahagiakan|^ok"): return "Penilaian positif singkat"
+    if not ada(r"\w"): return "Reaksi emoji / simbol"
+    return "Topik tidak teridentifikasi"
+
+
+def aman(teks):
+    if not isinstance(teks, str):
+        return teks
+    teks = re.sub(r"\s+", " ", teks).strip()
+    teks = re.sub(r"(?i)[\w.+-]+@[\w.-]+|https?://\S+|(?:\+?\d[\s().-]*){8,}", "[disamarkan] ", teks).strip()
+    return "'" + teks if teks.startswith(("=", "+", "-", "@")) else teks
+
+
 
 # ── KONFIGURASI ──────────────────────────────────────────────────────────────
 APP_ID = "com.disdukcapil.berau"
@@ -29,7 +167,7 @@ OUTPUT_PATH = f"{OUT_DIR}/data.json"
 REVIEWS_CSV = f"{OUT_DIR}/reviews.csv"
 KATEGORI_CSV = f"{OUT_DIR}/review_kategori.csv"
 KATEGORI_LENGKAP_CSV = f"{OUT_DIR}/kategori_lengkap.csv"
-MAX_REVIEWS = 1000
+MAX_REVIEWS = 1000 if datetime.now(timezone.utc).hour == 18 or os.environ.get("GITHUB_EVENT_NAME") != "schedule" else 100
 WITA = timezone(timedelta(hours=8))
 
 def label_sentimen(score: int) -> str:
@@ -60,7 +198,7 @@ def bangun_tabel_ulasan(df: pd.DataFrame) -> pd.DataFrame:
     out["tanggal"] = pd.to_datetime(df["at"], errors="coerce")
     out["bintang"] = df["score"].astype(int)
     out["sentimen"] = out["bintang"].apply(label_sentimen)
-    out["kategori"] = df["content"].apply(nlp.kategorisasi)
+    out["kategori"] = df["content"].apply(kategorisasi)
     out["isi"] = df["content"].str.replace(r"\s+", " ", regex=True).str.strip()
     out["jumlah_kata"] = out["isi"].str.split().str.len()
     out["likes"] = df["thumbsUpCount"].fillna(0).astype(int)
@@ -79,11 +217,15 @@ def lengkapi_turunan(df: pd.DataFrame) -> pd.DataFrame:
     Dipanggil setelah penggabungan arsip, sehingga ulasan lama otomatis mengikuti kamus
     kategori terbaru dan kolom baru selalu terisi."""
     df = df.copy()
-    df["tanggal"] = pd.to_datetime(df["tanggal"], errors="coerce")
-    df["tanggal_balasan"] = pd.to_datetime(df["tanggal_balasan"], errors="coerce")
+    df["tanggal"] = pd.to_datetime(df["tanggal"], errors="coerce", format="mixed")
+    df["tanggal_balasan"] = pd.to_datetime(df["tanggal_balasan"], errors="coerce", format="mixed")
     df["ada_balasan"] = df["ada_balasan"].astype(bool)
     df["sentimen"] = df["bintang"].astype(int).apply(label_sentimen)
-    df["kategori"] = df["isi"].apply(nlp.kategorisasi)
+    for col in ["isi", "isi_balasan"]:
+        df[col] = df[col].map(aman)
+    durasi = (df["tanggal_balasan"] - df["tanggal"]).dt.total_seconds() / 86400
+    df["hari_balas"] = durasi.where(durasi.ge(0) & df["ada_balasan"]).round(3)
+    df["kategori"] = df["isi"].apply(kategorisasi)
     df["jumlah_kata"] = df["isi"].fillna("").str.split().str.len()
     df["tahun"] = df["tanggal"].dt.year
     # Kolom ramah Looker Studio: tanggal murni, awal bulan, dan penanda numerik 1/0
@@ -95,20 +237,9 @@ def lengkapi_turunan(df: pd.DataFrame) -> pd.DataFrame:
     df["is_negatif"] = (df["sentimen"] == "Negatif").astype(int)
     df["skor_sentimen"] = df["is_positif"] - df["is_negatif"]  # rata-ratanya = net sentiment
     df["negatif_dibalas"] = ((df["sentimen"] == "Negatif") & df["ada_balasan"]).astype(int)
-    # Model teks: p_negatif = peluang ulasan bernada negatif (lihat scripts/nlp.py)
-    df = nlp.skor_negatif(df)
-    ada = df["p_negatif"].notna()
-    df["sentimen_teks"] = None
-    df.loc[ada, "sentimen_teks"] = (df.loc[ada, "p_negatif"] >= 0.5).map({True: "Negatif", False: "Bukan negatif"})
-    df["kesesuaian"] = None
-    df.loc[ada, "kesesuaian"] = "Sesuai"
-    df.loc[ada & (df["bintang"] >= 4) & (df["p_negatif"] >= 0.5), "kesesuaian"] = "Keluhan di rating tinggi"
-    df.loc[ada & (df["bintang"] <= 2) & (df["p_negatif"] < 0.2), "kesesuaian"] = "Pujian di rating rendah"
-    df["keluhan_tersembunyi"] = (df["kesesuaian"] == "Keluhan di rating tinggi").astype(int)
     kolom = [
         "review_id", "tanggal", "tanggal_date", "bulan", "tahun", "bintang", "sentimen",
-        "is_positif", "is_negatif", "skor_sentimen", "p_negatif", "sentimen_teks", "kesesuaian",
-        "keluhan_tersembunyi", "kategori", "isi", "jumlah_kata",
+        "is_positif", "is_negatif", "skor_sentimen", "kategori", "isi", "jumlah_kata",
         "likes", "versi", "ada_balasan", "status_balasan", "dibalas", "negatif_dibalas",
         "tanggal_balasan", "hari_balas", "isi_balasan",
     ]
@@ -121,7 +252,11 @@ def tabel_kategori_lengkap(df: pd.DataFrame) -> pd.DataFrame:
     out = df[["review_id", "kategori", "tanggal_date", "bulan", "tahun", "bintang",
               "sentimen", "is_positif", "is_negatif", "dibalas"]].copy()
     out["kategori"] = out["kategori"].str.split(", ")
-    return out.explode("kategori").reset_index(drop=True)
+    out = out.explode("kategori")
+    out["kategori_induk"] = out["kategori"]
+    out["kategori"] = [rincian(k, t, b) for k, t, b in zip(out.kategori, df.loc[out.index, "isi"], out.bintang)]
+    assert len(out) and not out.duplicated(["review_id", "kategori"]).any()
+    return out.reset_index(drop=True)
 
 
 def gabung_dengan_arsip(baru: pd.DataFrame) -> pd.DataFrame:
@@ -134,7 +269,7 @@ def gabung_dengan_arsip(baru: pd.DataFrame) -> pd.DataFrame:
     else:
         gabung = baru
     gabung = lengkapi_turunan(gabung)
-    return gabung.sort_values("tanggal", ascending=False).reset_index(drop=True)
+    return gabung.sort_values(["tanggal", "review_id"], ascending=[False, True]).reset_index(drop=True)
 
 
 def main() -> None:
@@ -144,7 +279,11 @@ def main() -> None:
     print(f"[{now_wita.strftime('%Y-%m-%d %H:%M WITA')}] Mulai scraping aplikasi: {APP_ID}")
     os.makedirs(OUT_DIR, exist_ok=True)
 
-    info = app(APP_ID, lang="id", country="id")
+    if MAX_REVIEWS == 100 and os.path.exists(OUTPUT_PATH):
+        with open(OUTPUT_PATH, encoding="utf-8") as f:
+            info = json.load(f)["app_info"]
+    else:
+        info = app(APP_ID, lang="id", country="id")
     result, _ = reviews(
         APP_ID, lang="id", country="id", sort=Sort.NEWEST,
         count=MAX_REVIEWS, filter_score_with=None,
@@ -152,11 +291,17 @@ def main() -> None:
     mentah = pd.DataFrame(result)
     print(f"Berhasil mengambil {len(mentah)} review mentah")
 
+    if mentah.empty or "reviewId" not in mentah:
+        raise ValueError("Google Play tidak memberikan data. Arsip dipertahankan.")
     mentah = mentah.drop_duplicates(subset=["reviewId"])
     mentah = mentah[mentah["content"].notna() & (mentah["content"].str.strip() != "")]
 
     # ── Tabel ulasan (akumulatif) + tabel jembatan kategori ───────────────
+    if mentah.empty:
+        raise ValueError("Tidak ada ulasan berisi teks")
     df = gabung_dengan_arsip(bangun_tabel_ulasan(mentah))
+    if df.review_id.isna().any() or not df.review_id.is_unique or df.tanggal.isna().any() or not df.bintang.between(1, 5).all():
+        raise ValueError("Validasi ID, tanggal, atau bintang gagal")
     total_n = len(df)
     print(f"Data bersih (akumulatif): {total_n} review")
 
@@ -199,7 +344,7 @@ def main() -> None:
 
     sample = df.head(20)[["isi", "bintang", "tanggal", "likes", "versi"]].copy()
     sample["tanggal"] = sample["tanggal"].astype(str)
-    sample = sample.where(pd.notnull(sample), None)
+    sample = sample.astype(object).where(pd.notnull(sample), None)
     sample_reviews = sample.rename(columns={"isi": "isi"}).to_dict(orient="records")
 
     output = {
@@ -207,7 +352,7 @@ def main() -> None:
         "app_info": {
             "title": info.get("title"),
             "developer": info.get("developer"),
-            "score": round(info.get("score", 0), 2),
+            "score": round(info.get("score") or 0, 2),
             "ratings": info.get("ratings"),
             "version": info.get("version"),
             "installs": info.get("installs"),
@@ -224,10 +369,17 @@ def main() -> None:
         "avg_bintang_per_tahun": avg_bintang_per_tahun,
         "frekuensi_kategori": freq_kategori,
         "responsivitas_developer": responsivitas,
-        "keluhan_tersembunyi": int(df["keluhan_tersembunyi"].sum()),
+        "versi_topik": "2.0",
         "sample_reviews": sample_reviews,
     }
     output = sanitize_for_json(output)
+    if os.path.exists(OUTPUT_PATH):
+        with open(OUTPUT_PATH, encoding="utf-8") as f:
+            prev = json.load(f)
+        if total_n < prev["total_review"]:
+            raise ValueError("Jumlah arsip turun")
+        if all(prev.get(k) == v for k, v in output.items() if k != "last_updated") and prev.get("last_updated", "")[:10] == now_wita.date().isoformat():
+            output["last_updated"] = prev["last_updated"]
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2, allow_nan=False)
 
