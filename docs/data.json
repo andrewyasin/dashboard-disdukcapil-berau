@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-11-19T10:58:23.907553+08:00",
+  "last_updated": "2026-12-21T16:30:14.464748+08:00",
   "app_info": {
     "title": "DISDUKCAPIL BERAU",
     "developer": "DISDUKCAPIL BERAU",
-    "score": 4.07,
+    "score": 4.04,
     "ratings": 818,
     "version": "4.0.0",
     "installs": "100.000+"
   },
   "periode": {
     "mulai": "2019-11-11",
-    "selesai": "2026-11-11"
+    "selesai": "2026-12-14"
   },
-  "total_review": 471,
+  "total_review": 473,
   "rata_rata_bintang": 3.87,
   "distribusi_bintang": {
-    "1": 90,
+    "1": 91,
     "2": 26,
     "3": 25,
     "4": 42,
-    "5": 288
+    "5": 289
   },
   "distribusi_sentimen": {
-    "Positif": 330,
-    "Negatif": 116,
+    "Positif": 331,
+    "Negatif": 117,
     "Netral": 25
   },
   "tren_per_tahun": [
@@ -71,9 +71,9 @@
     },
     {
       "tahun": 2026,
-      "Positif": 9,
+      "Positif": 10,
       "Netral": 0,
-      "Negatif": 4
+      "Negatif": 5
     }
   ],
   "avg_bintang_per_tahun": {
@@ -84,14 +84,14 @@
     "2023": 3.67,
     "2024": 3.05,
     "2025": 3.6,
-    "2026": 3.69
+    "2026": 3.6
   },
   "frekuensi_kategori": {
-    "Pujian Umum": 207,
-    "Lainnya": 93,
+    "Pujian Umum": 208,
+    "Lainnya": 94,
     "Kemudahan Aplikasi": 89,
-    "Kecepatan Proses": 75,
-    "Pelayanan": 68,
+    "Kecepatan Proses": 76,
+    "Pelayanan": 69,
     "Error / Bug": 55,
     "Login / Akun": 44,
     "Dokumen": 37,
@@ -103,9 +103,24 @@
   },
   "responsivitas_developer": {
     "Ya": 61,
-    "Tidak": 410
+    "Tidak": 412
   },
+  "versi_topik": "2.0",
   "sample_reviews": [
+    {
+      "isi": "KEBANYAKAN TIDUR KARYAWAN NYA. MASAK VERIVIKASI HARUS 5 JAM. NGGAK NGOTAK",
+      "bintang": 1,
+      "tanggal": "2026-12-14 06:34:43",
+      "likes": 0,
+      "versi": "4.0.0"
+    },
+    {
+      "isi": "sangat membantu dan respon petugas dukcapil nya juga cepat",
+      "bintang": 5,
+      "tanggal": "2026-11-20 00:23:27",
+      "likes": 0,
+      "versi": "4.0.0"
+    },
     {
       "isi": "sakit kepala mungkin 20 kali gagal percobaan.... mungkin salah nya dimna gagal terus ... dipersulit daftar online Aq cape ulang smpe 20 kali lebihh",
       "bintang": 1,
@@ -231,20 +246,6 @@
       "tanggal": "2025-07-17 13:53:27",
       "likes": 0,
       "versi": null
-    },
-    {
-      "isi": "mantap mempermudah penduduk untuk mengurus persuratan KK KTP AKTE KIA DLL",
-      "bintang": 5,
-      "tanggal": "2025-07-10 12:06:26",
-      "likes": 0,
-      "versi": null
-    },
-    {
-      "isi": "ttd elektrik online yg jdi kendala krn paling lama prosesnya, di luar negeri mungkin urusan bgini 5-10 menit kelar, klo di Indonesia khususnya Berau, pagi masukkan berkas, tutup layanan belum jadi jadi. entah ngapain aja kadisnya itu ttd elektronik aja nga kelar kelar",
-      "bintang": 1,
-      "tanggal": "2025-07-09 07:18:11",
-      "likes": 0,
-      "versi": "3.0.2"
     }
   ]
 }
