@@ -111,25 +111,25 @@ def rincian(induk, isi, rating):
     def ada(pola):
         return re.search(pola, t) is not None
     if induk == "Keluhan Umum":
-        if ada("kelurahan|kecamatan"): return "Keluhan · Pilihan wilayah"
-        if ada("verifi|verika"): return "Keluhan · Verifikasi tertunda"
-        if ada("login|masuk|registrasi|daftar"): return "Keluhan · Akses akun"
-        if ada("buka|pakai|gunakan"): return "Keluhan · Akses aplikasi"
-        if ada("petugas|layanan|respon"): return "Keluhan · Layanan petugas"
-        return "Keluhan · Tanpa rincian"
+        if ada("kelurahan|kecamatan"): return "Pilihan wilayah"
+        if ada("verifi|verika"): return "Verifikasi tertunda"
+        if ada("login|masuk|registrasi|daftar"): return "Akses akun"
+        if ada("buka|pakai|gunakan"): return "Akses aplikasi"
+        if ada("petugas|layanan|respon"): return "Layanan petugas"
+        return "Tanpa rincian"
     if induk == "Pujian Umum":
-        if ada(r"\b(tapi|tetapi|namun|sayang|cuma|gagal|susah|kendala|kecewa|mengecewakan)\b|tidak bisa|kurang (baik|puas)") or rating <= 2:
+        if ada(r"\b(tapi|tp|tetapi|namun|sayang|cuma|gagal|susah|kendala|kecewa|mengecewakan)\b|tidak bisa|kurang (baik|puas)") or rating <= 2:
             return "Umpan balik campuran"
         if ada(r"(belum|blm|baru).{0,18}(coba|unduh|download)|semoga (bisa |dapat )?(membantu|bermanfaat)"):
             return "Harapan manfaat aplikasi"
-        if ada("rumah|jarak|jauh|keluar kota|luar daerah|datang|bolak.balik|antri|antre"): return "Apresiasi · Akses jarak jauh"
-        if ada("cepat|kilat|efisien|hemat waktu|fast respon"): return "Apresiasi · Kecepatan"
-        if ada("mudah|gampang|praktis|simple|simpel"): return "Apresiasi · Kemudahan"
-        if ada("layanan|petugas|respon|admin"): return "Apresiasi · Pelayanan"
-        if ada("bantu|manfaat|berguna|solusi"): return "Apresiasi · Manfaat"
-        if ada("inovasi|terobosan|kreatif"): return "Apresiasi · Inovasi"
-        if ada("terima.?kasih|makasih"): return "Apresiasi · Terima kasih"
-        return "Apresiasi · Tanpa aspek khusus"
+        if ada("rumah|jarak|jauh|keluar kota|luar daerah|datang|bolak.balik|antri|antre"): return "Akses jarak jauh"
+        if ada("cepat|kilat|efisien|hemat waktu|fast respon"): return "Kecepatan"
+        if ada("mudah|gampang|praktis|simple|simpel"): return "Kemudahan"
+        if ada("layanan|petugas|respon|admin"): return "Mutu layanan"
+        if ada("bantu|manfaat|berguna|solusi"): return "Manfaat"
+        if ada("inovasi|terobosan|kreatif"): return "Inovasi"
+        if ada("terima.?kasih|makasih"): return "Terima kasih"
+        return "Tanpa aspek khusus"
     if ada("verifikasi|verivikasi|verikasi"): return "Waktu verifikasi"
     if ada("iphone|android|app store|ios\\b"): return "Kompatibilitas perangkat"
     if ada("daerah|seluruh indonesia|samarinda|kota lain"): return "Wilayah layanan"
