@@ -32,7 +32,7 @@ untuk:utk untu
 tetapi:tp tpi tapi
 dengan:dgn dgan
 dari:dri
-saya:sy sya
+saya:sy sya aq
 saja:aja aj ajj
 sangat:sgt sngt sngat sangt sgat sangatt sangat2
 sekali:skali sakali bgt banget bangett
@@ -283,7 +283,7 @@ def normalisasi(teks):
                    if m[0][0].isupper() and target != "e-KTP" else target, s, flags=re.I)
     s = re.sub(r"\b(sangat|yang) membatu\b", r"\1 membantu", s, flags=re.I)
     s = re.sub(r"\b(aplikasi|data|proses|layanan|pelayanan|dokumen|berkas|akun|nama|nomor|sistem|status|fitur|solusi|kendala|urusan|versi|respons|kode|sandi|verifikasi|registrasi|update|masalah|tampilan|alamat|petugas|cara|waktu) (?:nya|ny)\b", r"\1nya", s, flags=re.I)
-    s = re.sub(r"\s+([.,!?;:])", r"\1", s)
-    s = re.sub(r"([,;!?])(?=[^\W\d_])", r"\1 ", s)
-    s = re.sub(r"(?<=[a-z])\.(?=[a-z]{2})", ". ", s)
-    return re.sub(r"(^|[.!?]\s+)(?!e-KTP|iPhone|iOS)([a-z])", lambda m: m[1]+m[2].upper(), s)
+    s = re.sub(r"[.,]+", " ", s.lower())
+    s = re.sub(r"\bdonk\b", " ", s)
+    s = " ".join(s.split())
+    return s if any(c.isalnum() for c in s) else ""
