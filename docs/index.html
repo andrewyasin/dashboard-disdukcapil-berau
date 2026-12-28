@@ -107,6 +107,7 @@
   .bintang-pill.positif{background:rgba(0,146,63,.13);color:var(--sawah-green);}
   .bintang-pill.netral{background:rgba(232,185,0,.22);color:#7a6000;}
   .bintang-pill.negatif{background:rgba(193,68,45,.12);color:var(--stamp-red);}
+  .highlight-kartu .isi,.isi-review{overflow-wrap:anywhere;}
   .isi-review{color:var(--ink-soft);max-width:360px;}
   .likes-badge{font-size:11px;font-family:'IBM Plex Mono',monospace;color:var(--ink-soft);}
   .likes-badge.tinggi{color:var(--sawah-green);font-weight:700;}
@@ -171,7 +172,8 @@
       </div>
       <div>
         <div class="ringkasan-cepat">
-          <div class="item"><span class="n" id="ring-total">–</span><span class="t">Total Ulasan</span></div>
+          <div class="item"><span class="n" id="ring-play">–</span><span class="t">Penilaian Google Play</span></div>
+          <div class="item"><span class="n" id="ring-total">–</span><span class="t">Ulasan Berteks</span></div>
           <div class="item"><span class="n" id="ring-positif">–</span><span class="t">Sentimen Positif</span></div>
           <div class="item"><span class="n" id="ring-negatif">–</span><span class="t">Sentimen Negatif</span></div>
           <div class="item"><span class="n" id="ring-respons">–</span><span class="t">Direspons Developer</span></div>
@@ -180,6 +182,7 @@
       </div>
     </div>
 
+    <p style="color:var(--ink-soft);font-size:14px">Penilaian Google Play mencakup pemberian bintang tanpa komentar. Rata-rata dan grafik di sini hanya memakai ulasan berteks yang berhasil dihimpun, satu kali per ID.</p>
     <!-- 01: DISTRIBUSI -->
     <div class="pasal">
       <div class="pasal-head"><span class="pasal-num">01</span><h2>Distribusi Penilaian</h2><span class="pasal-line"></span></div>
@@ -217,6 +220,7 @@
     <div class="pasal">
       <div class="pasal-head"><span class="pasal-num">05</span><h2>Jelajahi Semua Ulasan</h2><span class="pasal-line"></span></div>
       <div class="kartu">
+        <p style="font-size:14px;margin-bottom:14px">Teks yang sama ditampilkan sekali. Bintang, tanggal, versi, dan suka mengikuti ulasan terbaru yang sesuai filter.</p>
         <div class="filter-bar">
           <label>Filter:</label>
           <select id="filter-sentimen">
@@ -240,7 +244,7 @@
         <div class="tabel-wrap">
           <table>
             <thead>
-              <tr><th>Pengguna</th><th>Isi Ulasan</th><th>Bintang</th><th>Suka</th><th>Tanggal</th><th>Versi</th></tr>
+              <tr><th>Sentimen</th><th>Isi Ulasan</th><th>Bintang</th><th>Suka</th><th>Tanggal</th><th>Versi</th></tr>
             </thead>
             <tbody id="tabel-review"></tbody>
           </table>
@@ -345,7 +349,11 @@ function formatTanggal(iso){
   return new Date(iso).toLocaleDateString('id-ID', {day:'2-digit', month:'short', year:'numeric'});
 }
 
+function plain(value){
+  return String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+}
 function render(data){
+  document.getElementById('ring-play').textContent = data.app_info?.ratings?.toLocaleString('id-ID') ?? '–';
   document.getElementById('status').classList.add('hidden');
   document.getElementById('konten').classList.remove('hidden');
 
@@ -471,9 +479,9 @@ function render(data){
   });
 
   // ── Sorotan Ulasan ──
-  const revs   = data.sample_reviews;
+  const revs = data.reviews ?? data.sample_reviews;
   const topPos = [...revs].filter(r => r.bintang >= 4).sort((a,b) => (b.likes||0)-(a.likes||0))[0];
-  const topNeg = [...revs].filter(r => r.bintang <= 2).sort((a,b) => (b.likes||0)-(a.likes||0))[0];
+  const topNeg = [...revs].filter(r => r.bintang <= 2 && r.isi.toLowerCase() !== topPos?.isi.toLowerCase()).sort((a,b) => (b.likes||0)-(a.likes||0))[0];
   const hlGrid = document.getElementById('highlight-grid');
   const hlKartu = (r, jenis) => !r ? '' : `
     <div class="highlight-kartu">
@@ -481,8 +489,8 @@ function render(data){
         <span class="dot ${jenis}"></span>
         ${jenis==='pos' ? 'Apresiasi Terpilih' : 'Keluhan Terpilih'} · ${r.likes||0} suka
       </div>
-      <div class="isi">"${r.isi || r.content || ''}"</div>
-      <div class="meta">${r.nama||'–'} · ${'★'.repeat(r.bintang)}${'☆'.repeat(5-r.bintang)} · ${formatTanggal(r.tanggal)}</div>
+      <div class="isi">"${plain(r.isi || r.content)}"</div>
+      <div class="meta">${'★'.repeat(r.bintang)}${'☆'.repeat(5-r.bintang)} · ${formatTanggal(r.tanggal)}</div>
     </div>`;
   hlGrid.innerHTML = hlKartu(topPos,'pos') + hlKartu(topNeg,'neg');
 
@@ -510,15 +518,20 @@ function getFiltered(){
 }
 
 function renderTabel(){
-  const filtered = getFiltered();
+  const matches = getFiltered();
+  const groups = new Map();
+  for(const row of matches){
+    const key = row.isi.normalize('NFC').trim().replace(/\s+/g,' ').toLocaleLowerCase('id-ID');
+    if(!groups.has(key)) groups.set(key, {...row, count:0});
+    groups.get(key).count++;
+  }
+  const filtered = Array.from(groups.values());
   const tampil   = filtered.slice(0, tampilSampai);
   const tbody    = document.getElementById('tabel-review');
   const btnLagi  = document.getElementById('btn-muat-lagi');
 
   document.getElementById('jumlah-tampil').textContent =
-    filtered.length === semuaReview.length
-      ? `${filtered.length} ulasan`
-      : `${filtered.length} dari ${semuaReview.length} ulasan`;
+    `${filtered.length} teks unik · ${matches.length} dari ${semuaReview.length} ulasan`;
 
   if(tampil.length === 0){
     tbody.innerHTML = `<tr><td colspan="6" class="tabel-kosong">Tidak ada ulasan yang sesuai filter.</td></tr>`;
@@ -526,20 +539,18 @@ function renderTabel(){
     return;
   }
 
-  const cari = document.getElementById('filter-cari').value.toLowerCase().trim();
   tbody.innerHTML = tampil.map(r => {
     const kelas    = r.bintang >= 4 ? 'positif' : r.bintang === 3 ? 'netral' : 'negatif';
     const isiRaw   = r.isi || r.content || '';
-    let   isi      = isiRaw.slice(0, 160) + (isiRaw.length > 160 ? '…' : '');
-    if(cari) isi   = isi.replace(new RegExp(cari,'gi'), m => `<mark style="background:#FFF176;border-radius:2px">${m}</mark>`);
+    const isi = plain(isiRaw) + (r.count > 1 ? `<br><small><strong>${r.count} ulasan</strong> dengan teks ini</small>` : '');
     const likesKls = (r.likes||0) >= 5 ? 'tinggi' : '';
     return `<tr>
-      <td style="white-space:nowrap;font-size:12.5px">${r.nama || '–'}</td>
+      <td style="white-space:nowrap;font-size:12.5px">${plain(r.sentimen || kelas)}</td>
       <td class="isi-review">${isi}</td>
       <td><span class="bintang-pill ${kelas}">${'★'.repeat(r.bintang)}${'☆'.repeat(5-r.bintang)}</span></td>
       <td><span class="likes-badge ${likesKls}">👍 ${r.likes||0}</span></td>
       <td style="white-space:nowrap;font-size:12px">${formatTanggal(r.tanggal)}</td>
-      <td style="font-size:12px">${r.versi || '–'}</td>
+      <td style="font-size:12px">${plain(r.versi || '–')}</td>
     </tr>`;
   }).join('');
 

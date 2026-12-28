@@ -53,6 +53,16 @@ def audit(folder="docs"):
             for r in table:
                 check(r["kategori"].strip() and all(r[k] == by_id[r["review_id"]][k]
                       for k in ("tanggal_date", "bintang", "sentimen", "dibalas")), "Atribut rincian berbeda")
+    shown = data["reviews"]
+    check(len(shown) == n, "Arsip web tidak lengkap")
+    for row, item in zip(reviews, shown):
+        clean = row["isi"]
+        if clean.startswith(("'=", "'+", "'-", "'@")):
+            clean = clean[1:]
+        check(clean == item["isi"] and clean == " ".join(clean.split())
+              and int(row["bintang"]) == item["bintang"]
+              and row["tanggal_date"] == item["tanggal"][:10]
+              and row["sentimen"] == item["sentimen"], "Isi web berbeda dari arsip")
     check(n == data["total_review"], "Total berbeda")
     check(data["periode"] == {"mulai": str(min(dates)), "selesai": str(max(dates))}, "Periode berbeda")
     check(abs(sum(int(r["bintang"]) for r in reviews)/n - data["rata_rata_bintang"]) <= 0.00500001, "Rerata berbeda")
