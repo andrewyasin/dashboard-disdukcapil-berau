@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T11:18:36.076681+08:00",
+  "last_updated": "2026-12-28T14:31:11.846572+08:00",
   "app_info": {
     "title": "DISDUKCAPIL BERAU",
     "developer": "DISDUKCAPIL BERAU",
@@ -12,42 +12,42 @@
     "mulai": "2019-11-11",
     "selesai": "2026-12-14"
   },
-  "total_review": 473,
-  "rata_rata_bintang": 3.87,
+  "total_review": 491,
+  "rata_rata_bintang": 3.9,
   "distribusi_bintang": {
-    "1": 91,
+    "1": 93,
     "2": 26,
     "3": 25,
     "4": 42,
-    "5": 289
+    "5": 305
   },
   "distribusi_sentimen": {
-    "Positif": 331,
-    "Negatif": 117,
+    "Positif": 347,
+    "Negatif": 119,
     "Netral": 25
   },
   "tren_per_tahun": [
     {
       "tahun": 2019,
-      "Positif": 32,
+      "Positif": 37,
       "Netral": 0,
       "Negatif": 0
     },
     {
       "tahun": 2020,
-      "Positif": 171,
+      "Positif": 176,
       "Netral": 15,
       "Negatif": 51
     },
     {
       "tahun": 2021,
-      "Positif": 36,
+      "Positif": 40,
       "Netral": 4,
-      "Negatif": 23
+      "Negatif": 24
     },
     {
       "tahun": 2022,
-      "Positif": 36,
+      "Positif": 38,
       "Netral": 1,
       "Negatif": 13
     },
@@ -61,7 +61,7 @@
       "tahun": 2024,
       "Positif": 9,
       "Netral": 2,
-      "Negatif": 8
+      "Negatif": 9
     },
     {
       "tahun": 2025,
@@ -78,174 +78,4124 @@
   ],
   "avg_bintang_per_tahun": {
     "2019": 4.97,
-    "2020": 3.99,
-    "2021": 3.38,
-    "2022": 3.88,
+    "2020": 4.01,
+    "2021": 3.44,
+    "2022": 3.92,
     "2023": 3.67,
-    "2024": 3.05,
+    "2024": 2.95,
     "2025": 3.6,
     "2026": 3.6
   },
   "frekuensi_kategori": {
-    "Pujian Umum": 208,
-    "Lainnya": 94,
-    "Kemudahan Aplikasi": 89,
-    "Kecepatan Proses": 76,
-    "Pelayanan": 69,
-    "Error / Bug": 55,
+    "Pujian Umum": 217,
+    "Lainnya": 98,
+    "Kemudahan Aplikasi": 94,
+    "Kecepatan Proses": 80,
+    "Pelayanan": 75,
+    "Error / Bug": 57,
     "Login / Akun": 44,
-    "Dokumen": 37,
+    "Dokumen": 41,
     "Update / Versi": 33,
     "KTP / e-KTP": 24,
-    "Kartu Keluarga": 20,
+    "Kartu Keluarga": 21,
     "Akta Kelahiran": 10,
-    "Keluhan Umum": 6
+    "Keluhan Umum": 7
   },
   "responsivitas_developer": {
-    "Ya": 61,
-    "Tidak": 412
+    "Ya": 66,
+    "Tidak": 425
   },
   "versi_topik": "2.0",
   "sample_reviews": [
     {
       "isi": "KEBANYAKAN TIDUR KARYAWAN NYA. MASAK VERIVIKASI HARUS 5 JAM. NGGAK NGOTAK",
       "bintang": 1,
-      "tanggal": "2026-12-14 06:34:43",
+      "tanggal": "2026-12-14T06:34:43",
       "likes": 0,
-      "versi": "4.0.0"
+      "versi": "4.0.0",
+      "sentimen": "Negatif"
     },
     {
       "isi": "sangat membantu dan respon petugas dukcapil nya juga cepat",
       "bintang": 5,
-      "tanggal": "2026-11-20 00:23:27",
+      "tanggal": "2026-11-20T00:23:27",
       "likes": 0,
-      "versi": "4.0.0"
+      "versi": "4.0.0",
+      "sentimen": "Positif"
     },
     {
       "isi": "sakit kepala mungkin 20 kali gagal percobaan.... mungkin salah nya dimna gagal terus ... dipersulit daftar online Aq cape ulang smpe 20 kali lebihh",
       "bintang": 1,
-      "tanggal": "2026-11-11 00:51:29",
+      "tanggal": "2026-11-11T00:51:29",
       "likes": 0,
-      "versi": "4.0.0"
+      "versi": "4.0.0",
+      "sentimen": "Negatif"
     },
     {
       "isi": "Terimakasih.. Segala urusan Dokumennya Lancar Sukses Terus DISDUKCAPIL Berau",
       "bintang": 5,
-      "tanggal": "2026-09-09 13:59:59",
+      "tanggal": "2026-09-09T13:59:59",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "pelayanan cepat, memudahkan tanpa harus mondar mandir ke kantor",
       "bintang": 5,
-      "tanggal": "2026-07-17 00:24:58",
+      "tanggal": "2026-07-17T00:24:58",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "aplikasi sangat bermanfaat untuk mengetahui identitas kependudukan",
       "bintang": 5,
-      "tanggal": "2026-07-12 18:15:21",
+      "tanggal": "2026-07-12T18:15:21",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "aplikasi jelek gak bisa di pakai,.",
       "bintang": 1,
-      "tanggal": "2026-07-01 06:38:08",
+      "tanggal": "2026-07-01T06:38:08",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Negatif"
     },
     {
       "isi": "saya puas dengan pelayanan dan kecepatan peroses pembuatan nya, Capil Berau memang top.",
       "bintang": 5,
-      "tanggal": "2026-06-08 06:57:27",
+      "tanggal": "2026-06-08T06:57:27",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "bagus",
       "bintang": 5,
-      "tanggal": "2026-05-21 05:14:45",
+      "tanggal": "2026-05-21T05:14:45",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "KTP fisik saya hilang sementara saya berada di Sulawesi, min bantu donk",
       "bintang": 5,
-      "tanggal": "2026-05-17 04:09:16",
+      "tanggal": "2026-05-17T04:09:16",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "baik",
       "bintang": 5,
-      "tanggal": "2026-03-11 02:52:59",
+      "tanggal": "2026-03-11T02:52:59",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "untuk aplikasi sdh bagus, tetapi dalam pelayanan pertama saja sdh membingungkan entah itu disuruh cari dokumen 2tahun lalu, 3/4 tahun lalu jika tidak ada dokumen baru tidak akan terbit",
       "bintang": 1,
-      "tanggal": "2026-03-02 02:38:21",
+      "tanggal": "2026-03-02T02:38:21",
       "likes": 2,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Negatif"
     },
     {
       "isi": "kenapa sangat lama upload KTP digital",
       "bintang": 4,
-      "tanggal": "2026-02-10 00:37:39",
+      "tanggal": "2026-02-10T00:37:39",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "aplikasi eror terus, upload dokumen gak bisa, tidak ada pemberitahuan gagal upload karna apa (kebesaran kah atau format tidak di dukung), susah untuk kaum awam",
       "bintang": 1,
-      "tanggal": "2026-01-27 03:43:13",
+      "tanggal": "2026-01-27T03:43:13",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Negatif"
     },
     {
       "isi": "Pelayanan mudah,simpel dan cepat untuk warga Berau. Tetaplah selalu di pertahankan dan makin di tingkatkan 🙏",
       "bintang": 5,
-      "tanggal": "2026-01-21 00:52:16",
+      "tanggal": "2026-01-21T00:52:16",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "The best",
       "bintang": 5,
-      "tanggal": "2025-11-25 00:31:29",
+      "tanggal": "2025-11-25T00:31:29",
       "likes": 0,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Positif"
     },
     {
       "isi": "aplikasi boomer ya gini. pisah kk online suruh instal ini aplikasi persyaratan udah di isiiii semua . menu pilihan kelurahan cuman twrbatas dan gak tau itu dimana. ini gimana coba. pantes dukcapil isinya cuman CALOOOOO DOANG, APLIKASI SE RECEH INI AJA GA BECUS KERJAAN NYA. SESIMPLE PILIHAN KELURAHAN KECAMATAN ISINYA CUMAN 7 BIJI DOANG. payah banget",
       "bintang": 1,
-      "tanggal": "2025-11-24 05:04:08",
+      "tanggal": "2025-11-24T05:04:08",
       "likes": 2,
-      "versi": "3.0.3"
+      "versi": "3.0.3",
+      "sentimen": "Negatif"
     },
     {
       "isi": "aplikasi yg sangat membatu, hnya dari rumah, smua langsung jadi terimakasih Ats sglanya, skg sya sdah pindah kota, dan dgan berat hati sya akan uninstall, soalnya sya sdah tdak d Berau lagi sekali lagi aplikasi ini sgt membantu",
       "bintang": 5,
-      "tanggal": "2025-08-14 09:14:13",
+      "tanggal": "2025-08-14T09:14:13",
       "likes": 0,
-      "versi": "3.0.1"
+      "versi": "3.0.1",
+      "sentimen": "Positif"
     },
     {
       "isi": "saya sangat senang memakai aplikasi DISDUKCAPIL BERAU ini sangat membantu saya",
       "bintang": 5,
-      "tanggal": "2025-07-28 01:19:43",
+      "tanggal": "2025-07-28T01:19:43",
       "likes": 0,
-      "versi": "3.0.2"
+      "versi": "3.0.2",
+      "sentimen": "Positif"
     },
     {
       "isi": "mantap",
       "bintang": 5,
-      "tanggal": "2025-07-17 13:53:27",
+      "tanggal": "2025-07-17T13:53:27",
       "likes": 0,
-      "versi": null
+      "versi": "",
+      "sentimen": "Positif"
+    }
+  ],
+  "reviews": [
+    {
+      "isi": "KEBANYAKAN TIDUR KARYAWAN NYA. MASAK VERIVIKASI HARUS 5 JAM. NGGAK NGOTAK",
+      "bintang": 1,
+      "tanggal": "2026-12-14T06:34:43",
+      "likes": 0,
+      "versi": "4.0.0",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "sangat membantu dan respon petugas dukcapil nya juga cepat",
+      "bintang": 5,
+      "tanggal": "2026-11-20T00:23:27",
+      "likes": 0,
+      "versi": "4.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "sakit kepala mungkin 20 kali gagal percobaan.... mungkin salah nya dimna gagal terus ... dipersulit daftar online Aq cape ulang smpe 20 kali lebihh",
+      "bintang": 1,
+      "tanggal": "2026-11-11T00:51:29",
+      "likes": 0,
+      "versi": "4.0.0",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Terimakasih.. Segala urusan Dokumennya Lancar Sukses Terus DISDUKCAPIL Berau",
+      "bintang": 5,
+      "tanggal": "2026-09-09T13:59:59",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "pelayanan cepat, memudahkan tanpa harus mondar mandir ke kantor",
+      "bintang": 5,
+      "tanggal": "2026-07-17T00:24:58",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "aplikasi sangat bermanfaat untuk mengetahui identitas kependudukan",
+      "bintang": 5,
+      "tanggal": "2026-07-12T18:15:21",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "aplikasi jelek gak bisa di pakai,.",
+      "bintang": 1,
+      "tanggal": "2026-07-01T06:38:08",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "saya puas dengan pelayanan dan kecepatan peroses pembuatan nya, Capil Berau memang top.",
+      "bintang": 5,
+      "tanggal": "2026-06-08T06:57:27",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "bagus",
+      "bintang": 5,
+      "tanggal": "2026-05-21T05:14:45",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "KTP fisik saya hilang sementara saya berada di Sulawesi, min bantu donk",
+      "bintang": 5,
+      "tanggal": "2026-05-17T04:09:16",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "baik",
+      "bintang": 5,
+      "tanggal": "2026-03-11T02:52:59",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "untuk aplikasi sdh bagus, tetapi dalam pelayanan pertama saja sdh membingungkan entah itu disuruh cari dokumen 2tahun lalu, 3/4 tahun lalu jika tidak ada dokumen baru tidak akan terbit",
+      "bintang": 1,
+      "tanggal": "2026-03-02T02:38:21",
+      "likes": 2,
+      "versi": "3.0.3",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "kenapa sangat lama upload KTP digital",
+      "bintang": 4,
+      "tanggal": "2026-02-10T00:37:39",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "aplikasi eror terus, upload dokumen gak bisa, tidak ada pemberitahuan gagal upload karna apa (kebesaran kah atau format tidak di dukung), susah untuk kaum awam",
+      "bintang": 1,
+      "tanggal": "2026-01-27T03:43:13",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Pelayanan mudah,simpel dan cepat untuk warga Berau. Tetaplah selalu di pertahankan dan makin di tingkatkan 🙏",
+      "bintang": 5,
+      "tanggal": "2026-01-21T00:52:16",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "The best",
+      "bintang": 5,
+      "tanggal": "2025-11-25T00:31:29",
+      "likes": 0,
+      "versi": "3.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "aplikasi boomer ya gini. pisah kk online suruh instal ini aplikasi persyaratan udah di isiiii semua . menu pilihan kelurahan cuman twrbatas dan gak tau itu dimana. ini gimana coba. pantes dukcapil isinya cuman CALOOOOO DOANG, APLIKASI SE RECEH INI AJA GA BECUS KERJAAN NYA. SESIMPLE PILIHAN KELURAHAN KECAMATAN ISINYA CUMAN 7 BIJI DOANG. payah banget",
+      "bintang": 1,
+      "tanggal": "2025-11-24T05:04:08",
+      "likes": 2,
+      "versi": "3.0.3",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "aplikasi yg sangat membatu, hnya dari rumah, smua langsung jadi terimakasih Ats sglanya, skg sya sdah pindah kota, dan dgan berat hati sya akan uninstall, soalnya sya sdah tdak d Berau lagi sekali lagi aplikasi ini sgt membantu",
+      "bintang": 5,
+      "tanggal": "2025-08-14T09:14:13",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "saya sangat senang memakai aplikasi DISDUKCAPIL BERAU ini sangat membantu saya",
+      "bintang": 5,
+      "tanggal": "2025-07-28T01:19:43",
+      "likes": 0,
+      "versi": "3.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "mantap",
+      "bintang": 5,
+      "tanggal": "2025-07-17T13:53:27",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "mantap mempermudah penduduk untuk mengurus persuratan KK KTP AKTE KIA DLL",
+      "bintang": 5,
+      "tanggal": "2025-07-10T12:06:26",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "ttd elektrik online yg jdi kendala krn paling lama prosesnya, di luar negeri mungkin urusan bgini 5-10 menit kelar, klo di Indonesia khususnya Berau, pagi masukkan berkas, tutup layanan belum jadi jadi. entah ngapain aja kadisnya itu ttd elektronik aja nga kelar kelar",
+      "bintang": 1,
+      "tanggal": "2025-07-09T07:18:11",
+      "likes": 0,
+      "versi": "3.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "sangat membantu saya terima kasih *****",
+      "bintang": 5,
+      "tanggal": "2025-06-03T11:20:11",
+      "likes": 0,
+      "versi": "3.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "MANTAP,GAK BIKIN CAPE ANTRI",
+      "bintang": 4,
+      "tanggal": "2025-05-26T03:32:16",
+      "likes": 0,
+      "versi": "3.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "petugas terlalu menggampangkan pembuat berkas, setiap datang tidak diberikan informasi yang detail terkait syarat dan ketentuan sehiangga pembuat harus bulak balik hanya untuk memenuhi syarat karna tidak dijelaskan dari awal. tolong diperbaiki lagi jangan menyepelekan",
+      "bintang": 1,
+      "tanggal": "2025-05-26T02:46:58",
+      "likes": 3,
+      "versi": "3.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "apakah aplikasi hanya untuk pengguna android? tidak ditemukan di app store iphone",
+      "bintang": 3,
+      "tanggal": "2025-05-08T01:34:52",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "sekarang Mao lancar amplikasi tergantung versi androidnya.. sedih jika hp lama versi 11 ke bawah.tak berfungsi...",
+      "bintang": 5,
+      "tanggal": "2025-04-17T02:55:57",
+      "likes": 2,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Susah sekali registrasi",
+      "bintang": 3,
+      "tanggal": "2025-03-06T01:18:24",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Luar biasa bagus",
+      "bintang": 5,
+      "tanggal": "2025-02-17T23:17:05",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat mengecewa kan harapan penguna Proses daftar dan login sangat bermasalah..!",
+      "bintang": 1,
+      "tanggal": "2025-01-20T04:24:28",
+      "likes": 2,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Tidak bisa di gunakan. Selalu coba lagi",
+      "bintang": 1,
+      "tanggal": "2024-12-04T03:24:05",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi nya bagus dan sangat membantu untuk saya yang tinggal di kampung dan sangat cepat respon jika ada yang ingin tanyakan👍👍👍",
+      "bintang": 5,
+      "tanggal": "2024-11-01T02:48:40",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Apakah menggunakan iPhone tdk bisa download aplikasi ini",
+      "bintang": 1,
+      "tanggal": "2024-10-29T15:25:02",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Pegawai banyak Jaringan jalan Bikin ktp sampe 5hari belum jadi Apa kurang pegawai.... Apa kurang jaringan.... Apa kurang gaji.....",
+      "bintang": 3,
+      "tanggal": "2024-10-10T05:16:33",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2024-09-18T03:48:46",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi bagus, . saya d luar daerah d permudah dengan pengurusan ingin pindah domisili . . bagi yg mau input data nya d perhatikan dengan baik alamatnya biar Cepat prosesnya. Makasih dukcapil berau . tetap update",
+      "bintang": 5,
+      "tanggal": "2024-08-27T04:22:39",
+      "likes": 9,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Canggih dan memudahkan dalam hal kependundukan.",
+      "bintang": 5,
+      "tanggal": "2024-07-24T21:51:32",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ok",
+      "bintang": 5,
+      "tanggal": "2024-07-24T21:30:10",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat memuaskn layanan ny🥰",
+      "bintang": 5,
+      "tanggal": "2024-07-15T07:08:07",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi buruk, sudah foto berkali kali tapi nda tersubmit, kalo bikin aplikasi harus sampai final dulu, jangan belum final sudah di launching, bikin susah masyarakat aja",
+      "bintang": 1,
+      "tanggal": "2024-06-20T05:53:19",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi untuk seluruh Indonesia apa hanya untuk daerah tertentu saja",
+      "bintang": 1,
+      "tanggal": "2024-05-27T03:07:40",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "saya kasih bintang 4 biar di baca sudah melakukan registrasi tapi di suruh nunggu indikator hijau sedangkan masih merah terus .. sebelumnya gimana sih cara daftar ke apk nya ...bangsaddd",
+      "bintang": 4,
+      "tanggal": "2024-05-02T04:55:50",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mengapa di aplikasi sudah tidak ada tulisan penambahan anak",
+      "bintang": 1,
+      "tanggal": "2024-04-29T02:14:55",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Lambat sekali prosesnya, coba di evaluasi lgi",
+      "bintang": 1,
+      "tanggal": "2024-04-14T01:28:09",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Setiap mau di buka jam kerja sudah tutup Terus besoknya di tunggu buka jam kerja, katanya ada maintenance.. Gk jelas juga aplikasinya",
+      "bintang": 1,
+      "tanggal": "2024-03-16T06:00:35",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2024-03-08T05:48:10",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Baru donloat belum coba,semoga bermanfaat",
+      "bintang": 1,
+      "tanggal": "2024-02-22T09:55:35",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasinya nda bisa dipakai",
+      "bintang": 1,
+      "tanggal": "2024-01-30T02:12:45",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2024-01-29T15:00:30",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Awalnya bagus lancar aja tp lama lama susah banget digunakan yang kita ajukan di batalkan entah apa alasannya padahal kalau kesana disuruh buat di aplikasi sdh buat aplikasi malah di batalkan anehhh",
+      "bintang": 3,
+      "tanggal": "2024-01-11T02:03:23",
+      "likes": 5,
+      "versi": "3.0.1",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Aplikasi Berau nich, pelayanan untuk pembuatan perubahan KK dan penambahan jumlah anggota dlm kartu keluarga proses nya lambat dan lelet, menunggu 4-5 hari baru di proses, kerja nya apa aj.",
+      "bintang": 1,
+      "tanggal": "2023-12-06T04:45:31",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "alhamdulillah berkat apk ini tidak perlu lagi jauh2 ke capil, proses nya juga tidak menunggu lama",
+      "bintang": 5,
+      "tanggal": "2023-12-06T00:51:22",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat bermanfaat dan fast respon",
+      "bintang": 5,
+      "tanggal": "2023-12-04T01:40:38",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "aplikasinya ini kenapa daritadi mau login selalu gagal",
+      "bintang": 1,
+      "tanggal": "2023-11-12T05:42:40",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Alhamdulillah dengan adanya aplikasi ini sangat membantu masyarakat Berau salam sukses terus untuk capil Berau.. Inovasi yang luar biasa..",
+      "bintang": 5,
+      "tanggal": "2023-11-03T01:28:17",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat terbantu, dengan adanya aplikasi ini memudahkan kita untuk mengurus KTP/KK, terimakasih sudah menghadirkan aplikasi ini.",
+      "bintang": 5,
+      "tanggal": "2023-11-02T03:26:40",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Blm coba semoga membantu",
+      "bintang": 4,
+      "tanggal": "2023-10-31T03:37:00",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "𝙈𝙖𝙣𝙩𝙖𝙥",
+      "bintang": 5,
+      "tanggal": "2023-10-31T01:57:49",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Makin pusing ajj kita di buatnya",
+      "bintang": 1,
+      "tanggal": "2023-09-26T09:58:01",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Kenapa g bisa di buka aplikasix",
+      "bintang": 5,
+      "tanggal": "2023-09-20T14:22:22",
+      "likes": 0,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi ini sangat membantu..bagi kami masyarakat yg jauh dari kota.....",
+      "bintang": 5,
+      "tanggal": "2023-09-19T03:50:52",
+      "likes": 3,
+      "versi": "3.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ok",
+      "bintang": 5,
+      "tanggal": "2023-09-06T12:16:09",
+      "likes": 0,
+      "versi": "2.0.9",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2023-09-04T05:09:46",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ok",
+      "bintang": 5,
+      "tanggal": "2023-09-03T11:51:58",
+      "likes": 0,
+      "versi": "3.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "sangat mudah dan sangat membantu..",
+      "bintang": 5,
+      "tanggal": "2023-08-22T10:06:10",
+      "likes": 1,
+      "versi": "2.0.9",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2023-08-22T05:20:05",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sala satu admin tidak ramah,",
+      "bintang": 1,
+      "tanggal": "2023-08-01T03:26:25",
+      "likes": 0,
+      "versi": "2.0.9",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2023-07-07T00:31:42",
+      "likes": 0,
+      "versi": "2.0.9",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2023-07-06T23:19:13",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Udah ada 1bulan error ini aplikasi pelayanan petugas disdukcapil pemalas ngurus online pun error 1bulan",
+      "bintang": 1,
+      "tanggal": "2023-06-29T06:05:35",
+      "likes": 0,
+      "versi": "2.0.9",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Apakah server aktif hanya sesuai jam kerja?",
+      "bintang": 1,
+      "tanggal": "2023-06-29T01:44:01",
+      "likes": 0,
+      "versi": "2.0.9",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "aplikasi bagus, tapi sayang tidak bisa di gunakan...sudah coba daftar berkali_kali tp selalu gagal..muncul NIK/ NO HP/ EMAIL sudah di gunakan padahal baru download apk dan baru mau bikin akun tp kenapa muncul nik sudah digunakan..",
+      "bintang": 1,
+      "tanggal": "2023-06-28T02:26:59",
+      "likes": 20,
+      "versi": "2.0.9",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Tdk bisa registrasi",
+      "bintang": 1,
+      "tanggal": "2023-06-20T03:55:05",
+      "likes": 0,
+      "versi": "2.0.8",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2023-06-19T07:13:19",
+      "likes": 0,
+      "versi": "2.0.8",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Dordor",
+      "bintang": 1,
+      "tanggal": "2023-06-17T09:41:08",
+      "likes": 0,
+      "versi": "2.0.8",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mempermudah segala urusan kependudukan terimakasih",
+      "bintang": 5,
+      "tanggal": "2023-06-15T23:54:37",
+      "likes": 0,
+      "versi": "2.0.8",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "App mantap",
+      "bintang": 5,
+      "tanggal": "2023-06-15T07:03:02",
+      "likes": 0,
+      "versi": "2.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kok ga bisa kepencet login ya .. Selalu gagal gimna dong",
+      "bintang": 1,
+      "tanggal": "2023-06-12T04:18:20",
+      "likes": 5,
+      "versi": "2.0.6",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasinya tidak bisa digunakan sama sekali",
+      "bintang": 1,
+      "tanggal": "2023-05-22T01:55:16",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "daftar katanya nik, email, nomor hp sudah terdaftar giliran login gagal tolong dong dri aplikasi bisa perbaiki pasword pke verifikasi email biar mudah.. Karna hubungi cs ga pernah d balas",
+      "bintang": 1,
+      "tanggal": "2023-05-13T15:17:21",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantab, bermanfaat",
+      "bintang": 5,
+      "tanggal": "2023-05-09T13:18:07",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terima kasih ...berkat aplikasi ini segala urusan pencatatan sipil jadi lebih mudah .",
+      "bintang": 5,
+      "tanggal": "2023-04-17T05:21:16",
+      "likes": 1,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah mempermuda urusan terimakasih",
+      "bintang": 5,
+      "tanggal": "2023-04-14T09:06:36",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat bagus dan sangat membantu",
+      "bintang": 5,
+      "tanggal": "2023-04-12T23:30:33",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Simple",
+      "bintang": 5,
+      "tanggal": "2023-04-11T02:43:44",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantab",
+      "bintang": 5,
+      "tanggal": "2023-03-22T07:07:19",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Baru registrasi tapi gak bisa login, gagal terus",
+      "bintang": 1,
+      "tanggal": "2023-02-14T14:21:14",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Berkasnya dapatnya kayak fotokopian aja",
+      "bintang": 3,
+      "tanggal": "2023-02-14T03:20:37",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Aplikasi bagus tp pelayanannya lambat masa suruh nunggu kia smpe berminggu2 udah dua kali daftar sama aja gak ad respond",
+      "bintang": 5,
+      "tanggal": "2023-01-24T11:57:57",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2023-01-12T09:40:19",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu sekali",
+      "bintang": 5,
+      "tanggal": "2023-01-10T05:16:14",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap sekarang sistem online 👍👍",
+      "bintang": 4,
+      "tanggal": "2023-01-05T03:46:32",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terbaiik aplikasi nya",
+      "bintang": 5,
+      "tanggal": "2022-12-23T19:31:10",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mau ganti nama anak,kurang satu huruf harus ke kantor,jadi apa fungsi dari perubahan biodata di aplikasi kalau harus ke kantor....",
+      "bintang": 1,
+      "tanggal": "2022-12-21T05:33:17",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Dipersulit",
+      "bintang": 1,
+      "tanggal": "2022-12-15T03:57:58",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Alhamdulillah prosesnya cepat banget, bagus aplikasinya",
+      "bintang": 5,
+      "tanggal": "2022-12-15T03:29:38",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Belum digunakan , yang pasti bermanfaat 👍🏼",
+      "bintang": 5,
+      "tanggal": "2022-12-15T01:59:03",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagus mantap cepat terselesaikan masalah",
+      "bintang": 5,
+      "tanggal": "2022-12-12T09:41:43",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Oke banget",
+      "bintang": 5,
+      "tanggal": "2022-11-24T02:24:53",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Percuma ngurus lwt aplikasi..ttp aja g kebagian blangko klo lambat ke capil...cba lh klo sdh ngurua lwt aplikasi itu dikasih lh jth blangko nya..kita ini bukan dkt bukan jga itu aja mw di urus..",
+      "bintang": 1,
+      "tanggal": "2022-11-14T13:46:52",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Saya sangat puas atas pelayanan disdukcapil berau😇, mudah dan gak ribet, dan pelayanannya sangat cepat, terimahkasi disdukcapil berau love you♥️",
+      "bintang": 5,
+      "tanggal": "2022-11-02T08:11:08",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Apknya si bagus,, cuma tanggapanya kurang memuaskan. Sellu di spelekan no registrasinya bukannya di cek malah di abaikan",
+      "bintang": 1,
+      "tanggal": "2022-10-26T02:57:24",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Bagus, cuma kenapa ya kok kadang ada yg sudah KTP alamat baru tapi kalau di cek NIK masih terdaftar di alamat yang sebelumnya, sementara kalau di cek NIK di aplikasi SIAK sudah alamat terbaru, apakah databasenya yg gk update atau bagaimana..?",
+      "bintang": 5,
+      "tanggal": "2022-10-21T06:37:42",
+      "likes": 5,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat pempersulit bagai org yg tidak tau membaca dan tidak memakai hp android",
+      "bintang": 1,
+      "tanggal": "2022-10-17T15:13:16",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 4,
+      "tanggal": "2022-10-10T03:52:31",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "sangt mmbantu , pelayanan masyarakat",
+      "bintang": 5,
+      "tanggal": "2022-09-28T12:57:31",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat baik pelayanan calik di berau dan sangat menyenangkan",
+      "bintang": 5,
+      "tanggal": "2022-09-25T15:14:32",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Iswanto Jr.",
+      "bintang": 5,
+      "tanggal": "2022-09-22T07:03:13",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi bagus sangat membantu, tp susah untuk mendownload berkas yg dibuat misal KK. Ujung-ujung mesti kekantornya terus apa gunanya aplikasi",
+      "bintang": 1,
+      "tanggal": "2022-08-30T06:15:23",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Data seminggu lebih ga di verifikasi, parah banget, kerjaan jadi ketunda mulu cuman gara gara ini",
+      "bintang": 1,
+      "tanggal": "2022-08-17T01:50:13",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "ok",
+      "bintang": 4,
+      "tanggal": "2022-08-11T12:21:09",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat2 membantu",
+      "bintang": 5,
+      "tanggal": "2022-08-06T05:25:38",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "RECOMMENDED SERVICE TOP PUBLIC SERVICE 1. UI aplikasi baik, sangat memanjakan mata 2. Aplikasi mudah digunakan 3. Pengkinian data sangat cepat, akurat dan systematis 4. Sangat efisien dan memudahkan proses 5. Go digital yang tepat sasaran 6. Mengurangi intensitas \"meet up\" disaat pandemi 7. Pemerintah dan staff yang baik dalam menerapkan system Online utk pengurusan administrasi kependudukan. 8. MAJU TERUS BERAU, JAYA TERUS... 9. KURANGI MATI LAMPU, SAMA TURUNKAN HARGA GAS MELON 🥺...",
+      "bintang": 5,
+      "tanggal": "2022-07-18T10:53:08",
+      "likes": 1,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat Bagus",
+      "bintang": 5,
+      "tanggal": "2022-07-05T02:44:22",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap untuk Berau",
+      "bintang": 5,
+      "tanggal": "2022-06-22T12:59:39",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasinya sangat membantu🙏",
+      "bintang": 5,
+      "tanggal": "2022-06-14T02:59:25",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Moga lebih baik kedepanya",
+      "bintang": 5,
+      "tanggal": "2022-06-07T22:48:42",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Tolong dong udah register ulang tapi gagal login terus .. padahal sebelumnya bisa\" aja loginn.. ini gak bisa bisaa",
+      "bintang": 1,
+      "tanggal": "2022-06-05T13:35:16",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mudah dalam pengurusan dokumen",
+      "bintang": 5,
+      "tanggal": "2022-06-01T09:42:41",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "lama banget proses download y",
+      "bintang": 5,
+      "tanggal": "2022-05-12T10:53:50",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "aplikasi ini sngat membantu masyarakat segah👍👍🙏🏻",
+      "bintang": 5,
+      "tanggal": "2022-05-04T00:00:36",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aku tinggal tunggu verikasi data jika nanti jelas, maka saya akan berikan 5bintang dan beri tahun teman-teman saya bahwa aplikasi ini sangat membantu",
+      "bintang": 1,
+      "tanggal": "2022-04-19T10:18:19",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Dokumen hilang,tidak dapat di update",
+      "bintang": 1,
+      "tanggal": "2022-04-15T17:06:20",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2022-04-14T06:00:15",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Gak bisa masuk, karna lupa kata sandinya",
+      "bintang": 2,
+      "tanggal": "2022-04-12T17:47:59",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2022-04-06T04:46:26",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap sihh, gak perlu lagi jauh-jauh ke Tanjung buat ngantri. Tapi Sudah seminggu berkasku belum diverifikasi. Setidaknya ada pemberitahuan kalau itu cancel jika ada berkas yang tidak memenuhi syarat atau kurang.",
+      "bintang": 1,
+      "tanggal": "2022-03-25T10:20:32",
+      "likes": 6,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantap, pelayanan lincah, 2-3 hari kerja selesai. Mempermudah urusan tanpa harus ke kantor capil. Semoga Berau terus berkembang",
+      "bintang": 5,
+      "tanggal": "2022-03-03T07:29:11",
+      "likes": 2,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ingin melihat data pribadi saya",
+      "bintang": 3,
+      "tanggal": "2022-02-25T05:04:10",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Sangat membantu untu kami yg jauh dri kota",
+      "bintang": 5,
+      "tanggal": "2022-02-23T13:45:35",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi sangat bagus",
+      "bintang": 5,
+      "tanggal": "2022-02-23T04:08:04",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "sangat membantu",
+      "bintang": 5,
+      "tanggal": "2022-02-06T22:47:39",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Good yea",
+      "bintang": 5,
+      "tanggal": "2022-02-03T13:37:14",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kok saya daftar gagal terus ya",
+      "bintang": 1,
+      "tanggal": "2022-01-31T03:24:12",
+      "likes": 1,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2022-01-30T17:24:53",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagus. Sangat membantu.",
+      "bintang": 5,
+      "tanggal": "2022-01-28T20:54:16",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ok",
+      "bintang": 5,
+      "tanggal": "2022-01-25T13:27:17",
+      "likes": 0,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ajib lah,,,ga harus ke tanjung ngantri lama lama...3 hari langsung automatic jadi,,,yang pnting bener cara ngisi dan upload data penunjangnya,,,terbaik",
+      "bintang": 5,
+      "tanggal": "2022-01-20T07:21:22",
+      "likes": 11,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "🤩🤩🤩",
+      "bintang": 5,
+      "tanggal": "2022-01-17T00:21:36",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "👍🏻👍🏻",
+      "bintang": 5,
+      "tanggal": "2022-01-16T05:16:01",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap berau.. Dengan adanya aplikasi ini saya jadi lebih mudah mengurus surat pindah kependudukan.. Trimakasih atas pelayanannya.. 🙏🙏",
+      "bintang": 5,
+      "tanggal": "2022-01-11T10:01:23",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat bermanfaat. Tidak perlu lagi antri ke capil",
+      "bintang": 4,
+      "tanggal": "2022-01-11T09:08:43",
+      "likes": 4,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasinya sangat bagus, dan sangat memudahkan, gak perlu repot\" kesana sini, proses cepat, 1 minggu udah selesai, ngisi datanya pun gampang, thnkyu 🙏🙏🙏",
+      "bintang": 5,
+      "tanggal": "2022-01-10T20:08:56",
+      "likes": 13,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap ....👍👍👍👍",
+      "bintang": 5,
+      "tanggal": "2022-01-03T13:05:09",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat...sangat...sangat membantu.....",
+      "bintang": 5,
+      "tanggal": "2021-12-27T02:45:19",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat bagus",
+      "bintang": 5,
+      "tanggal": "2021-12-15T10:06:00",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "🙏🏽",
+      "bintang": 1,
+      "tanggal": "2021-12-15T07:09:33",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi setalah diupdate versi terbaru malah nge-bug terus",
+      "bintang": 1,
+      "tanggal": "2021-12-13T03:13:49",
+      "likes": 4,
+      "versi": "2.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantaps",
+      "bintang": 5,
+      "tanggal": "2021-12-13T00:32:21",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mempermudah proses admistrasi kependudukan👍. Bravo ....Berau",
+      "bintang": 4,
+      "tanggal": "2021-12-12T22:22:13",
+      "likes": 1,
+      "versi": "2.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Good",
+      "bintang": 4,
+      "tanggal": "2021-12-11T12:15:24",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Data akun saya No HP dan email, kode ferivikasinya belum di kirim kirim lama sekali",
+      "bintang": 2,
+      "tanggal": "2021-12-05T05:49:30",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat mudah, membantu",
+      "bintang": 5,
+      "tanggal": "2021-11-25T09:06:59",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kenapa gk bisa masuk yah.... Login trus...",
+      "bintang": 1,
+      "tanggal": "2021-11-23T07:46:56",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Bagaimana caranya kalau password utk login lupa tapi suda coba dgn verifikasi k nomor tlp yg aktif gk bisa juga?",
+      "bintang": 4,
+      "tanggal": "2021-11-21T01:20:00",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sejatinya aplikasi ini dapat memberikan pelayanan yg lebih cepat akurat dan tepat bagi penggunanya. Namun didalam kenyataannya aplikasi ini terkesan lambat dalam proses dan memakan waktu yg cukup lama. Mohon kepada jajaran pengembang, bahwa aplikasi ini saya rasa sdh bagus. Namun terkesan lambat dalam update data pengguna oleh karyawan atau staf yang bertugas dalam pelaksanaanya. Terima kasih",
+      "bintang": 1,
+      "tanggal": "2021-11-17T04:26:06",
+      "likes": 4,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi yang sangat membantu .... Berhubung saya berada diluar Berau ketika menggunakan aplikasi ini saya merasa sangat terbantu... Mantap👍🏼👍🏼👍🏼👍🏼",
+      "bintang": 5,
+      "tanggal": "2021-11-13T16:52:28",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Applikasi yang sangat membantu dan mempermudah mengurus berkas-berkas kependudukan. Saya coba ngurus pisah KK setelah menikah jadi sangat mudah. Syarat-syarat yang diminta ternyata tidak memberatkan/merepotkan. Adminnya juga ramah dan fast respon kalau ada kendala. SUKSES SELALU DISKUCAPIL BERAU 👍",
+      "bintang": 5,
+      "tanggal": "2021-11-03T02:20:28",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Disuruh ngurus online tpi pelayanan msh seperti ngurus manual, lama bangett prosesnya apa lgi verifikasi berkasnya bisa smpe berhari², terus document digital yg udh slesai verifikasi tnggl tunggu uploadnya aj smpe tnggu seminggu bru di upload. Giman ni udh serba online tpi pelayanan msh sma saja seperti manual",
+      "bintang": 1,
+      "tanggal": "2021-10-28T23:49:20",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "mau konfirmasi nomor hp. email. dan nik susahnya. katanya sudah kirim token via sms tapi mana ditungguin juga gak ada",
+      "bintang": 2,
+      "tanggal": "2021-10-26T04:32:20",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasinya sangat bagus, akan tetapi dalam proses pelaksanaannya aplikasi mjd kurang efektif spt verifikasinya yg sgt lama (cth ; menunggu upload dokumen lama 1 minggu), contact ke WA CS nya juga cuma di buka tanpa ada jawaban, datang ke disdukcapil juga penjelasannya hny sebatas proses sederhana tnp ada alur yg jelas, sebagai saran sebaiknya aplikasi memiliki fungsi yg sistematis dan efektif sehingga dengan aplikasi mempermudah bukan memperlambat atau membingungkan, semoga mjd lebih baik🙏",
+      "bintang": 2,
+      "tanggal": "2021-10-25T14:10:13",
+      "likes": 26,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Saya lebih suka memakai whatsapp",
+      "bintang": 5,
+      "tanggal": "2021-10-15T01:10:43",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mau tanya knp aplikasinya gk bisa ke download, smpai 95% udh batal?",
+      "bintang": 1,
+      "tanggal": "2021-10-09T22:00:25",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Saya tidak bisa login",
+      "bintang": 3,
+      "tanggal": "2021-10-04T17:51:01",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Masih digunakan kah aplikasinya ini?,kenapa merah terus ini server nya yg pojok kanan atas???",
+      "bintang": 1,
+      "tanggal": "2021-09-21T00:25:06",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Saya buka mulai dari kemrin sampai skrg ko gak online\" ya aplikasinya",
+      "bintang": 1,
+      "tanggal": "2021-09-20T02:53:47",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Ursan jd smakin cepat",
+      "bintang": 4,
+      "tanggal": "2021-09-19T22:37:48",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ini kok dari kmarin kmarin , aplikasi nya maintanace trus yah",
+      "bintang": 5,
+      "tanggal": "2021-09-19T22:27:14",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mau tanya bos, APl ini masih berfungsi kah?, Saya instal ulang, setelah selesai saya buka koq d sruh login ulang, terus tak coba login gak bisa2, yg muncul tunggu pojok kanan warna hijau, Berapa lama nunggu hijaunya?",
+      "bintang": 2,
+      "tanggal": "2021-09-17T05:06:34",
+      "likes": 5,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Assalamualaikum, terima kasih pemerintah kabupaten berau.mempermudah pengurusan administrasi di situasi pandemi.hanya saja sedikit perbaikan jaringan server sering merah sehingga tidak tersambung.terima kasih",
+      "bintang": 5,
+      "tanggal": "2021-09-17T04:03:35",
+      "likes": 2,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Wanti Jr.",
+      "bintang": 5,
+      "tanggal": "2021-09-10T04:39:07",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kok saya tidak bisa mengajukan pisah kk ya selalu gagal? Apakah ada solusinya",
+      "bintang": 2,
+      "tanggal": "2021-09-06T22:57:20",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Apknya sudah bagus,, tp untuk proses ttd kepala dinas itu sangat lama... 🙄",
+      "bintang": 4,
+      "tanggal": "2021-09-02T07:29:38",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi sangat membantu Admin ijin bertanya Bagaimana cara masuk jika kita lupa sandi Soalnya beberapa kali saya coba tapi tidak bisa ?",
+      "bintang": 5,
+      "tanggal": "2021-08-23T00:02:16",
+      "likes": 3,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Tak bsa masuk kenpa ya?",
+      "bintang": 3,
+      "tanggal": "2021-08-03T13:10:23",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Lambat laun ni pengerjaan nya.. masa nungguin tanda tangan aja harus nunggu 1 hari...... Ngk sesuai kinerja sama aplikasi ya...",
+      "bintang": 1,
+      "tanggal": "2021-07-30T08:05:56",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mohon pencerahan nya ngak bisa masuk OPS gagal trus.",
+      "bintang": 1,
+      "tanggal": "2021-07-26T14:58:38",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu sekali",
+      "bintang": 5,
+      "tanggal": "2021-07-22T22:51:26",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "harusnya aplikasi ini untuk mengefektikan pekerjaan dan efisiensi waktu pemohon. kerja capil ini apa aja kalau boleh tau? ngurus administrasi aja belum beres sampai sekarang. di selogan apk di tulis \"gerakan sada administrasi\". tapi dari kerja capilnya ga sadar bahwa mereka harus sadar kebutuhan masyarakat. maaf saya kasih bintang satu, karena penyelesaian masalahnya tidak kunjung selesai.",
+      "bintang": 1,
+      "tanggal": "2021-07-20T03:15:15",
+      "likes": 2,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2021-07-06T00:42:09",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mau perbarui KIA untuk 6/-17th tapi balasannya jika hilang tolong lapor polisi.. padahal nggak hilang..",
+      "bintang": 4,
+      "tanggal": "2021-07-05T02:38:07",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat memudahkan bagi saya, akan lebih sempurna jika dibuatkan fortal pengaduan & konsultasi online, guna memudahkan masyarakat bertanya,konsultasi tanpa harus kekantor",
+      "bintang": 4,
+      "tanggal": "2021-06-24T03:17:12",
+      "likes": 3,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terima kasih disdukcapil berau atas pelayanannya sangat memuaskan, responnya cepat. Semoga kota lain juga seperti berau.",
+      "bintang": 5,
+      "tanggal": "2021-06-21T19:07:29",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Assalamu Alaikum,,aplikasi ini sgat membantu sekali,,maksih banyak yang telah membuat aplikasi ini... Andaikan gak ada mungkin sya balik lagi dicapil Berau padahal sya disulbar...Skali lagi maksih banyak ya....🙏🙏🙏🙏🙏",
+      "bintang": 5,
+      "tanggal": "2021-06-17T12:14:01",
+      "likes": 6,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap. Tetap semangat",
+      "bintang": 5,
+      "tanggal": "2021-06-14T04:12:36",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kenapa sering abdate? Padahal sudah abdate barusan.loading terus. lagi pula kok lama menunggu upload dokumen digital nya?",
+      "bintang": 2,
+      "tanggal": "2021-06-11T01:16:49",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Kode sms verifikasi tidak ada masuk padahal sudah di berulang kali,mohon informasi mengenai kendala tersebut agar aplikasinya dapat di gunakan.terimakasih",
+      "bintang": 2,
+      "tanggal": "2021-06-08T02:27:22",
+      "likes": 3,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "bagaimana cara masuk ulang d disduk capil berau.udah saya coba selalu gagal",
+      "bintang": 1,
+      "tanggal": "2021-06-05T13:30:14",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Maju terus Disdukcapil Berau 👌",
+      "bintang": 5,
+      "tanggal": "2021-06-04T03:36:26",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "maaf mau nanya kenapa jika menggunakan jaringan wifi. indihome pojok kanan atas tdk bisa berwarna hijau,warnanya merah terus.mohon solusinya disduk capil",
+      "bintang": 4,
+      "tanggal": "2021-05-31T11:28:11",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagi saya ini sangat memudahkan, dan bisa langsung melakukan Validasi Keluar dan Masuk Kabupaten/Kota untuk melakukan konfirmasi melalui Aplikasi, Nomor HP, Email Aplikasi Belum ada Update IOS, hanya bisa Pengguna Androit saja yang bisa.",
+      "bintang": 5,
+      "tanggal": "2021-05-11T03:45:31",
+      "likes": 6,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Patut diapresiasi, respon cepat, layanan chat juga cepat. Dokumen cepat jadi. Baarakallaahu fiikum pemerintah Berau.",
+      "bintang": 5,
+      "tanggal": "2021-05-03T07:00:48",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Memudahkan pengurusan administrasi kependudukan",
+      "bintang": 4,
+      "tanggal": "2021-04-23T10:54:55",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "jos jos",
+      "bintang": 5,
+      "tanggal": "2021-04-23T04:19:07",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Puji Tuhan, sangat membantu sekali. Proses cepat. Makasih",
+      "bintang": 5,
+      "tanggal": "2021-04-18T23:43:17",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Susah login atau reset password",
+      "bintang": 1,
+      "tanggal": "2021-04-12T13:49:08",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mau daftar ulang dan masuk lagi tapi nggak bisa. Setelah beberapa bulan saya uninstall Apps nya. Tolong jika sudah di save datanya agar bisa masuk kembali.",
+      "bintang": 1,
+      "tanggal": "2021-04-01T13:30:39",
+      "likes": 3,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Saya sudah melakukan registrasi tpi untuk nomor HP dan email blm di verifikasi hanya NIK saja yang sdh di verifikasi, Kira-kira butuh berapa hari agar data diverifikasi lengkap dan berapa lama KTP kita jadi.",
+      "bintang": 5,
+      "tanggal": "2021-03-31T23:56:54",
+      "likes": 5,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sebenar aplikasi sangat membantu,tapi setelah saya keluar gara gara salah pencet gak bisa masuk lagi padahal sudah saya ikuti prosedurnya,jadi saya kasih bintang 2 saja,mohon solusinya",
+      "bintang": 2,
+      "tanggal": "2021-03-29T01:07:33",
+      "likes": 12,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "kita mmg daerah kecil tpi urusan capil kita paling canggih..ngurus apapun tinggl masuk aplikasi, proses cepet banget, ngurus surat pindah cmn 1hari tanpa dtg k kantor, ngurus ktp rusak cmn 2hari, ngambilny gk ngantri pulaa...kereen lah pokoke",
+      "bintang": 5,
+      "tanggal": "2021-03-20T01:03:57",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bukan aplikasi nya aj yg membantu.. pegawainya bagus jujur.. apa lagi pak david kepala capil... saya pernah d tolongnya pas minta perubahan data.. wktu posisi saya d sulawesi.. hanya by telefon beliau sudi membantu... 🥰🙏 terimaksih. Saya akui semua dinas2 yang di berau amanah... TERIMAKASIH BERAU.",
+      "bintang": 5,
+      "tanggal": "2021-03-16T10:09:42",
+      "likes": 6,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi ini sangat bagus, sangat membantu kita tak harus kedukcapil lagi mengurus2 tinggal upload tunggu prosesnya itu pun tidak lama, layanan untuk bertanya atau komplain pun cepat tanggap. Terima kasih disdukcapil dan berau atas kenangannya izin pamit pindah provinsi.",
+      "bintang": 5,
+      "tanggal": "2021-03-09T01:18:05",
+      "likes": 17,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sudah keluar dari aplikasi gk bisa masuk kembali. Sudah dimasukan email, no hp dan nik. Tetap aja gk masuk. Tolong ditindak lanjuti dong min🙏. Kasih bintang satu aja.",
+      "bintang": 1,
+      "tanggal": "2021-02-26T03:47:31",
+      "likes": 3,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Bagaimana ini gara-gara keluar gak bisa login lgi... Lupa pasport udh di terapkan tapi selalu gagal",
+      "bintang": 1,
+      "tanggal": "2021-02-24T22:50:50",
+      "likes": 2,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mengapa selalu gagal untuk mengirim data pencetakkan KK padahal sudah lengkap, selalu aplikasinya berhenti terus. Mohon solusi pak/ibu capil 🙏",
+      "bintang": 3,
+      "tanggal": "2021-02-24T02:56:46",
+      "likes": 4,
+      "versi": "2.0.1",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Sangat memuaskan",
+      "bintang": 5,
+      "tanggal": "2021-02-04T11:52:49",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "senang sekali semenjak ada aplikasi ini, saya yg tinggal diluar kota berau ngga harus bolak-balik ngurus berkas dimasa pandemi ini, sukses terus buat disdukcapil berau. Semogasistem yg cepat dan mudah seperti ini bisa terus dikembangkan.",
+      "bintang": 5,
+      "tanggal": "2021-02-04T03:31:25",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "good",
+      "bintang": 5,
+      "tanggal": "2021-02-03T13:47:49",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Setelah updete saya gak bisa login kembali...parah parah aplikasinya minta disempurnakan lagilah",
+      "bintang": 4,
+      "tanggal": "2021-02-03T01:35:15",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat terbantu",
+      "bintang": 5,
+      "tanggal": "2021-01-31T14:42:55",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantul",
+      "bintang": 5,
+      "tanggal": "2021-01-15T16:07:01",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "minta bantuan nggak bisa buat imel baru juga nggak bisa masuk bikin habis data aja aplikasi apa ini",
+      "bintang": 3,
+      "tanggal": "2021-01-15T01:48:11",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Masalah gak bisa login padahal udah pake NIK/no hp/email dan pasword yg dulu saya pake, begitu saya install kembali gak bisa login. Saya daftar ulangpun gak bisa karena alamat udah terdaftar, tapi login gak bisa, otomatis APLIKASI TIDAK BISA SAYA PAKAI KEMBALI. ganti hp aplikasi tidak bisa dipake lagi di hp yang baru.",
+      "bintang": 1,
+      "tanggal": "2020-12-21T13:35:58",
+      "likes": 14,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "aplikasi ini sangat membantu saat pandemi corona ini karena tidak perlu lagi kekantor nya dan tunggu antrian, sangat berguna.",
+      "bintang": 5,
+      "tanggal": "2020-12-17T05:04:20",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat Membantu dan memudahkan warga Berau",
+      "bintang": 4,
+      "tanggal": "2020-12-09T04:45:49",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mohon bantuannya bagaimana ini,kami mau cek data pindah penduduk kok tidak bisa login kembali,padahal pasword sudah benar nik sudah benar.. Tapi terus gagal login Minta reset pasword malah gagal mendapatkan token",
+      "bintang": 2,
+      "tanggal": "2020-11-30T04:17:22",
+      "likes": 4,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Menurut info resgisternya KK saya sudah selesai, tinggal di cetak. Tapi kok di dokumen digitalnya gak da. Malahan kosong. Infonya harus gimana ini?",
+      "bintang": 1,
+      "tanggal": "2020-11-29T05:25:09",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Saya salah memasukkan alamat email,bagaimana untuk memberbaikinya? Kode verifikasi via sms belum dikirimkan,mohon bantuannya",
+      "bintang": 2,
+      "tanggal": "2020-11-19T06:55:16",
+      "likes": 2,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Asli parah banget, sebelum di update bagus2 aja. Sekarang malah gak bisa sama sekali padahal sudah pernah daftar malah keluar terus setiap mau masuk gagal terus. Registrasi ulang juga gak mau. Tolong ya di perbaiki sistem nya",
+      "bintang": 1,
+      "tanggal": "2020-11-19T03:45:53",
+      "likes": 13,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu terima kasih atas adanya applikasi ini kami yang jauh di pelosok daerah yang jauh..",
+      "bintang": 5,
+      "tanggal": "2020-11-18T04:01:55",
+      "likes": 5,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Admin lambat. Register susah... Ada no wa tapi ga ada respon",
+      "bintang": 1,
+      "tanggal": "2020-11-16T06:07:59",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat baik, membantu dan layanan yang begiti ramah dan respon yang cepat",
+      "bintang": 5,
+      "tanggal": "2020-11-16T01:35:37",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu masyarakat perbatasan yg jika harus ke kota menempuh perjalanan 150 km. Terima kasih atas pelayanannya.",
+      "bintang": 5,
+      "tanggal": "2020-11-16T01:11:58",
+      "likes": 1,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah mantap DISDUKCSPIL BERAU",
+      "bintang": 5,
+      "tanggal": "2020-11-15T01:59:46",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kenapa akun saya ngk bisa login,bisa kh langsung urus di kantor aja ini ribet betul...",
+      "bintang": 2,
+      "tanggal": "2020-11-12T04:36:47",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Baru di coba dan registrasi sudah salah input. Ada yang bisa tolong saya. Saat regestrasi saya salah memasukkan data , permasalagannya di kolom nama, saya menginput nik dan di kolom nik saya menginput no kk. Bantuannya untuk rubah akun 🤔🙏",
+      "bintang": 5,
+      "tanggal": "2020-11-10T15:45:54",
+      "likes": 3,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "mau cek data tapi pasword hp tidak di kasih kok tidak bisa gimana caranya,,",
+      "bintang": 3,
+      "tanggal": "2020-11-04T02:58:05",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Telah mencetakkan EKTP saya teeimakasih banxak ya DISDUKCAPIL BERAU the best",
+      "bintang": 5,
+      "tanggal": "2020-11-03T12:14:51",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi ini sangat membatu dalam kepengurusan Administrasi kependudukan Good jobs DISDUKCAPIL BERAU",
+      "bintang": 5,
+      "tanggal": "2020-11-03T04:54:50",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah... Pelayananan dokumen online disdukcapil okeee...",
+      "bintang": 5,
+      "tanggal": "2020-11-02T03:20:12",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu bila ingin membuat KK dan akta kelahiran..trimakasi",
+      "bintang": 5,
+      "tanggal": "2020-10-31T12:02:24",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kenapa go bisa login terus ya...",
+      "bintang": 3,
+      "tanggal": "2020-10-28T01:55:52",
+      "likes": 1,
+      "versi": "2.0.1",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Kemarin saya un instal, kemudian saya intstal ulang. Kenapa ga bisa login lagi ya...sudah coba beberapa kali ga bisa terus..",
+      "bintang": 1,
+      "tanggal": "2020-10-27T08:55:47",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Semua jadi mudah segala urusan beres tidak perlu langsung ke kantor dukcapil hanya tinggal mengambil berkas yang asli kalo.segala sesuatu sudah memenuhi syarat. Terima kasih dukcapil berau. Semoga sukses selalu.👍 good job.💪",
+      "bintang": 5,
+      "tanggal": "2020-10-26T02:38:57",
+      "likes": 5,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Keren",
+      "bintang": 5,
+      "tanggal": "2020-10-23T09:07:20",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ini aplikasi top markotop.dangkita harus instal aplikasi ini. Urusan kependudukan apapun itu.ada semua disini.",
+      "bintang": 5,
+      "tanggal": "2020-10-22T09:44:32",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "kereen",
+      "bintang": 3,
+      "tanggal": "2020-10-22T06:18:29",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Pelayanan yang bagus",
+      "bintang": 5,
+      "tanggal": "2020-10-21T04:27:30",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantab aplikasinya 👍",
+      "bintang": 5,
+      "tanggal": "2020-10-21T04:01:28",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu👍🏻👍🏻 Dan saya bisa mengurus administrasi kependudukan saya dengan gampang tanpa mengeluarkan biaya... Terima kasih DISDUKCAPIL BERAU🙏🙏",
+      "bintang": 5,
+      "tanggal": "2020-10-20T10:07:30",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terimakasih.Sangat membantu 🙏",
+      "bintang": 5,
+      "tanggal": "2020-10-20T07:17:37",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sdh baik pelayanannya, dipertahankan dan ditingkatkan supaya bisa lebih baik",
+      "bintang": 4,
+      "tanggal": "2020-10-20T00:57:17",
+      "likes": 0,
+      "versi": "2.0.1",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Masih mencoba",
+      "bintang": 3,
+      "tanggal": "2020-10-19T02:19:26",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Terima Kasih Disdukcapil",
+      "bintang": 5,
+      "tanggal": "2020-10-10T12:36:04",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi sangat bagus dan mudah dipahami",
+      "bintang": 5,
+      "tanggal": "2020-10-07T01:57:40",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat bermanfaat ,dan sangat membantu untuk mengurus surat kependudukan,terbaik 👍👍👍",
+      "bintang": 5,
+      "tanggal": "2020-10-06T08:25:04",
+      "likes": 1,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah dan salam sejahtera bagi admin yang sudah berinovasi untuk mengembangkan app ini.. semakin mudah dan nyaman dalam memproses masalah data penduduk melalui app ini.. terima kasih atas pelayanannya🙏🙏😁",
+      "bintang": 5,
+      "tanggal": "2020-10-06T02:19:41",
+      "likes": 2,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Didukcapil Berau Ok. Semakin mudah dalam pelayanan menuju Dunia Digital...",
+      "bintang": 5,
+      "tanggal": "2020-10-06T01:47:41",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aman mudah dan cepat",
+      "bintang": 5,
+      "tanggal": "2020-10-05T03:45:15",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Adminnya gercep bgt.. Sukses trus ya",
+      "bintang": 5,
+      "tanggal": "2020-10-05T00:45:44",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2020-10-02T11:59:14",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kadang bisa login Kadang gk, apa krn jaringan atau gmna",
+      "bintang": 4,
+      "tanggal": "2020-10-01T06:49:45",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasinya sangat baik.",
+      "bintang": 5,
+      "tanggal": "2020-09-29T11:52:02",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat sangat membantu....",
+      "bintang": 5,
+      "tanggal": "2020-09-29T07:53:53",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Pelayanan cepat. Terima kasih",
+      "bintang": 5,
+      "tanggal": "2020-09-29T07:13:26",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Menurut saya cukup baik karena merespon semua pertanyaan saya dengan cepat 👍👍👍",
+      "bintang": 3,
+      "tanggal": "2020-09-29T07:06:36",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Sangat membantu dan bermanfaat untuk memudahkan pengurusan kependudukan. Semoga semakin ditingkatkan dan semakin berkembang demi terwujudnya pelayanan kependudukan yang cepat dan mudah.",
+      "bintang": 5,
+      "tanggal": "2020-09-29T03:58:25",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Keren",
+      "bintang": 5,
+      "tanggal": "2020-09-28T15:07:02",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "aplikasi ini sangat membantu terimakasih..",
+      "bintang": 5,
+      "tanggal": "2020-09-28T03:47:32",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap jdi gak perlu lagi antri panjang di capil, lanjutkan 👍👍👍👍",
+      "bintang": 5,
+      "tanggal": "2020-09-28T03:36:18",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu sekali... sudah berkali ngurus berkas Puji Tuhan lancar",
+      "bintang": 5,
+      "tanggal": "2020-09-26T14:09:29",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagus dan cepat, prosesnya lebih mudah. Tingkatkatkar terus demi pemerataan ...",
+      "bintang": 5,
+      "tanggal": "2020-09-26T03:47:46",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 4,
+      "tanggal": "2020-09-25T11:53:22",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "sangat membantu 😍",
+      "bintang": 5,
+      "tanggal": "2020-09-25T06:50:28",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu sekali",
+      "bintang": 5,
+      "tanggal": "2020-09-25T02:55:02",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Oke",
+      "bintang": 5,
+      "tanggal": "2020-09-25T01:18:45",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Untuk proses pengajuan membuat KTP baru, harus registrasi terlebih dahulu, untuk proses registrasi nya pun gagal terus, padahal data yang dilampirkan sdh valid, sdh beberapa kali dicoba tetap sama, seharusnya dgn adanya aplikasi ini bisa mempermudah orang Berau khususnya yg ingin membuat KTP dan KK baru. Mohon kedepannya agar sistem nya diperbaiki dan ditingkatkan lgi.",
+      "bintang": 2,
+      "tanggal": "2020-09-24T16:49:39",
+      "likes": 17,
+      "versi": "2.0",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantab",
+      "bintang": 5,
+      "tanggal": "2020-09-24T08:16:49",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap dan bagus... Saran : kalau bisa aplikasinya bisa di instal dan di digunakan di laptop jg .. terimakasih 🙏",
+      "bintang": 5,
+      "tanggal": "2020-09-24T02:38:15",
+      "likes": 2,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu, pengurusan surat2 dimasa pandemy",
+      "bintang": 5,
+      "tanggal": "2020-09-23T23:01:54",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagus banget,,, mempermudah masyarakat",
+      "bintang": 5,
+      "tanggal": "2020-09-23T13:59:59",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat ber manfaat",
+      "bintang": 5,
+      "tanggal": "2020-09-23T13:12:44",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu... Tidak perlu antri lama2 dan berdesakan...coba dari dulu seperti ini.. Lanjutkan",
+      "bintang": 5,
+      "tanggal": "2020-09-23T11:09:32",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap om ...",
+      "bintang": 5,
+      "tanggal": "2020-09-23T05:04:08",
+      "likes": 0,
+      "versi": "2.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Di update msuk harus pakai nik email hmm.. Makin ribet😣",
+      "bintang": 1,
+      "tanggal": "2020-09-23T04:42:26",
+      "likes": 2,
+      "versi": "2.0",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat.membantu dan meringankan pengurusan data. Terima kasih. Untuk aplikasi.x",
+      "bintang": 5,
+      "tanggal": "2020-09-23T04:19:57",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mempermudah kalau ada urusan",
+      "bintang": 5,
+      "tanggal": "2020-09-23T04:04:56",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Recomanded",
+      "bintang": 5,
+      "tanggal": "2020-09-23T03:57:26",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "aplikasi lumayan bagus mungkin bisa di tambah lg untuk warga non dokumen dlm mengurus KK KTP dan berkas lain.dan juga untuk yang masih pake KK dr kecamatan biar bisa di input di apk.mkasih",
+      "bintang": 4,
+      "tanggal": "2020-09-23T03:19:42",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantul",
+      "bintang": 5,
+      "tanggal": "2020-09-23T03:17:01",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kemaren aplikasi lancar setiap ada pemberitahuan notifikasi masuk, stelah update data hilang dan belum tersimpan no registrasinya, gimana cara nya biar dpt no registrasi yg hilang",
+      "bintang": 1,
+      "tanggal": "2020-09-17T00:20:58",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu untuk mengurus data,KK akte dll",
+      "bintang": 5,
+      "tanggal": "2020-09-16T10:48:37",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Tidak bisa di buka",
+      "bintang": 1,
+      "tanggal": "2020-09-15T02:45:56",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "padahal sudah di perbaharui aplikasi nya tapi masih minta di perbarui apaaa ini",
+      "bintang": 1,
+      "tanggal": "2020-09-15T01:50:58",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi tidak bisa digunakan saat di buka minta update mulu gak bisa di gunakan tolong bantu di update lagi....",
+      "bintang": 2,
+      "tanggal": "2020-09-15T01:37:50",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2020-09-15T01:28:00",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasinya sangat membantu..tpi kok ngk bisa login lagi,minta di update tapi masuk diplaystore tetap ngak bisa di update,tolong dibantu caranya min.... Terimah kasih",
+      "bintang": 5,
+      "tanggal": "2020-09-15T01:12:29",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Tak bisa masuk, loading trusss",
+      "bintang": 2,
+      "tanggal": "2020-09-15T00:36:16",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi tidak dapat terbuka seperti sebelumnya biasa lancar. Saya sudah mendonloat berulangkali,tapi tetap saja tidak terbuka. Apa saran langkah selanjutnya untuk saya bisa loding aplikasi DISDUKCAPIL BERAU.",
+      "bintang": 3,
+      "tanggal": "2020-09-14T22:58:31",
+      "likes": 9,
+      "versi": "1.0.7",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Uda di apdet tapi nga bisa login Kaya ap lha,,mohon petunjuknya",
+      "bintang": 2,
+      "tanggal": "2020-09-14T16:48:33",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Kenapa gak aplikasinya gak bisa di update...",
+      "bintang": 1,
+      "tanggal": "2020-09-14T15:52:36",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi ini begitu dibuka kita disuruh update.. tp begitu di klik update menu update di playstore gak ada.. alhasil gak bisa dibuka aplikasinya.. moga2 cepat di perbaiki biar aplikasi ini bisa dipergunakan..",
+      "bintang": 4,
+      "tanggal": "2020-09-14T14:39:03",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Knp nda bisa dibuka",
+      "bintang": 3,
+      "tanggal": "2020-09-14T14:18:07",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Apk eror. Buka aplikasi disuruh update. Sampai diplaystore tidak ada tulisan untuk update",
+      "bintang": 2,
+      "tanggal": "2020-09-14T14:12:41",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi nga mau updet",
+      "bintang": 1,
+      "tanggal": "2020-09-14T13:29:14",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Di update gk malah bagus malah mengecewakan.. TIDAK BISA DI BUKA",
+      "bintang": 1,
+      "tanggal": "2020-09-14T12:40:21",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Saya suka",
+      "bintang": 5,
+      "tanggal": "2020-09-14T12:25:05",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Koo tidak bisa di buka,,,disuruh update padhal sdh update",
+      "bintang": 1,
+      "tanggal": "2020-09-14T12:20:28",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantap, mohon dikembangkan lagi",
+      "bintang": 4,
+      "tanggal": "2020-09-14T11:27:15",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 4,
+      "tanggal": "2020-09-14T11:19:53",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kenapa ya saya di suruh update, saya tekan update jd eror ga bsa di buka ..",
+      "bintang": 1,
+      "tanggal": "2020-09-14T10:57:31",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 4,
+      "tanggal": "2020-09-14T10:09:20",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sdh di instal . Tapi tidak bisa di update.",
+      "bintang": 5,
+      "tanggal": "2020-09-14T10:01:41",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sanggam wall",
+      "bintang": 5,
+      "tanggal": "2020-09-14T07:10:58",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 4,
+      "tanggal": "2020-09-14T06:49:43",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bisa memudahkan urusan, tpi sering gk bisa masuk aplikasinya",
+      "bintang": 5,
+      "tanggal": "2020-09-14T06:48:04",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "sangat membantu",
+      "bintang": 5,
+      "tanggal": "2020-09-14T06:44:13",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2020-09-14T05:54:41",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagus",
+      "bintang": 5,
+      "tanggal": "2020-09-14T05:47:36",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "kok gk bisa di upgarde stelah di download pdhl waktu masuk app gk bsa di suruh upgrade,tp masuk ke appstore gk ada tulisan upgrade",
+      "bintang": 2,
+      "tanggal": "2020-09-14T05:38:35",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Kenapa applikasinya tidak bisa di update ya",
+      "bintang": 1,
+      "tanggal": "2020-09-14T05:00:13",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Ga perlu lg repot2 antri...cukup lengkapi berkas,foto..tunggu dah smpai selesai....",
+      "bintang": 5,
+      "tanggal": "2020-09-14T04:48:48",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2020-09-14T04:43:27",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Knpa disuruhnya update trus padahal SDH di update",
+      "bintang": 5,
+      "tanggal": "2020-09-14T04:43:14",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Tidak bsa dbuka",
+      "bintang": 1,
+      "tanggal": "2020-09-14T04:23:43",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Katanya disuruh update pas mw diupdate ga ada keterangan update apk nya , ada solusi ?, soalnya apk saya ga bisa dibuka.",
+      "bintang": 4,
+      "tanggal": "2020-09-14T03:57:53",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Baru mau di gunakan trus di srh updatr aplikasi...gmna cara update nya krn sdh buka di play store gk ada pilihan update.",
+      "bintang": 2,
+      "tanggal": "2020-09-14T03:50:31",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "apl d buka g bsa, di suruh updute tp g bs update.gmn solusinya ya pak",
+      "bintang": 4,
+      "tanggal": "2020-09-14T03:45:31",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Tdk bsa dibuka",
+      "bintang": 2,
+      "tanggal": "2020-09-14T03:20:03",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu warga yang susah dan tdk ada biaya",
+      "bintang": 5,
+      "tanggal": "2020-09-14T03:08:22",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 4,
+      "tanggal": "2020-09-14T02:29:17",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Buka aplikas, suruh update masuk ke playstore, sdh di playstore nya, updatenya tdk ada, cuma uninstal & buka, hemm",
+      "bintang": 1,
+      "tanggal": "2020-09-14T01:49:06",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Gak bisa masuk",
+      "bintang": 1,
+      "tanggal": "2020-09-14T01:31:15",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Bagus",
+      "bintang": 5,
+      "tanggal": "2020-09-14T01:15:44",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mendukung sekali aplikasi ini",
+      "bintang": 5,
+      "tanggal": "2020-09-14T01:08:50",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kenapa tidak bisa di up date",
+      "bintang": 2,
+      "tanggal": "2020-09-14T00:47:03",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Kok di suru update gak ada apk yg baru... Hedeh nipu aja",
+      "bintang": 1,
+      "tanggal": "2020-09-14T00:45:36",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Kenapa minta update aplikasi,klik update muncul playstore, pilih buka aplikasi eh pas buka aplikasinya minta update lg.. g ada update tan di playstore..begitu terus berulang2..kenapa ya",
+      "bintang": 1,
+      "tanggal": "2020-09-14T00:31:36",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Good",
+      "bintang": 5,
+      "tanggal": "2020-09-14T00:18:58",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bgaimana ini,,di suruh update tpi kok gak bsa\" update?",
+      "bintang": 5,
+      "tanggal": "2020-09-13T23:56:45",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2020-09-13T23:52:01",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2020-09-13T23:35:27",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu kalangan desa",
+      "bintang": 5,
+      "tanggal": "2020-09-13T23:21:48",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "mantabbbbb dan selalu sukses",
+      "bintang": 5,
+      "tanggal": "2020-09-13T23:19:35",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Respon cepat trimakasih",
+      "bintang": 5,
+      "tanggal": "2020-09-13T23:12:44",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2020-09-13T20:37:18",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sipplah",
+      "bintang": 5,
+      "tanggal": "2020-09-12T05:06:34",
+      "likes": 0,
+      "versi": "1.0.4",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sy ksi bintang 4 dlu,klu sgt membantu sy tambah bintang",
+      "bintang": 4,
+      "tanggal": "2020-09-11T04:19:42",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap Aplikasinya sangat membantu",
+      "bintang": 5,
+      "tanggal": "2020-09-08T02:22:19",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Maaf mau tanya,klu ngurus akte kelahiran tpi surat kterangan lahir dri RS hilang itu apakh bisa pke buku KMS krna d situ ada catatan dri dokter yg tanganin wktu lahiran SC. Makasih",
+      "bintang": 2,
+      "tanggal": "2020-09-07T13:29:39",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Untuk dokumen/persyaratan yang diupload berupa pdf atau jpg ?",
+      "bintang": 5,
+      "tanggal": "2020-09-02T01:16:32",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Membantu sekali",
+      "bintang": 5,
+      "tanggal": "2020-08-28T22:31:36",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasinya sangat bagus, keren pokoknya 👍",
+      "bintang": 5,
+      "tanggal": "2020-08-25T13:21:33",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terima Kasi Atas Adax Aplikasi Ini.. Sangat Membantu. Bagi Kita masyarakat yang sedang sibuk/ga Ada Waktu Buat Ngurus.. kita bisa ngurus ga perlu repot ke mana2.. Trimasi Buat Pemerintah...",
+      "bintang": 5,
+      "tanggal": "2020-08-19T15:17:52",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mendukung skali",
+      "bintang": 4,
+      "tanggal": "2020-08-18T18:02:18",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Tingkatkan lagi,pelayanan masih terasa lamban dan kurang respon.terimakasih",
+      "bintang": 3,
+      "tanggal": "2020-08-15T00:54:02",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Selalu saja data tidak lengkap, padahal saya sudah mengisi semua kolom dengan lengkap, semua persyaratan sudah di penuhi. Tidak ada penjelasan data apa yg kurang lengkap. Jadi bikin bingung apa yg kurang. Tolong diperbaiki lagi",
+      "bintang": 2,
+      "tanggal": "2020-08-13T14:32:10",
+      "likes": 12,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "啊enak gnya saja gak bisa save",
+      "bintang": 4,
+      "tanggal": "2020-08-11T23:56:01",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "apk ini sangat berguna, apalagi digunakan saat keadaan yg sedang di guyur bencana covid 19",
+      "bintang": 5,
+      "tanggal": "2020-08-11T16:48:59",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagaimana dengan pindah alamat namun tetap di kabupaten Berau? Apakah tetap tanpa perlu izin RT, dll?",
+      "bintang": 5,
+      "tanggal": "2020-08-10T20:58:50",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kami sangat puas atas pelayanannya",
+      "bintang": 5,
+      "tanggal": "2020-08-09T02:30:07",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Saya daftar online ngajukan perekaman E-KTP sangking lamanya ujung ujungnya di batalkan berkas nya apa apaan? Apa di monitor juga yg mendaftar online ini",
+      "bintang": 1,
+      "tanggal": "2020-08-08T10:01:53",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Menu document digital kosong padahal status documen bisa di download di menu dokumen digital, apa bisa di bantu",
+      "bintang": 3,
+      "tanggal": "2020-08-06T04:36:12",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Alhamdulillah Maju berau sejahtra",
+      "bintang": 5,
+      "tanggal": "2020-08-04T01:58:25",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu, terimakasih DISDUKCAPIL BERAU",
+      "bintang": 5,
+      "tanggal": "2020-08-04T00:14:44",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantaplah aplikasinya semoga bisa mempermudah urusan kita sebagai masyarakat jadi tidak lagi mengantri panjang, siipplah yg buat aplikasinya, kalau bisa lebih ditingkat kan lagi ya",
+      "bintang": 5,
+      "tanggal": "2020-08-03T08:26:40",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah semua urusan jadi lebih mudah,simple.nggak repot lagi ikut ngantri di kantor capil",
+      "bintang": 5,
+      "tanggal": "2020-08-03T03:10:15",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Memudahkan kita untuk melakukan. Pengisian data kependudukan , terima kasih Disdukcapil berau",
+      "bintang": 5,
+      "tanggal": "2020-07-30T02:00:52",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi ini sangat membantu trimakasi DISDIKCAPIL BERAU👍👍👍",
+      "bintang": 5,
+      "tanggal": "2020-07-28T07:14:24",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Trimakasih sangat membantu saya menurus surat pindah jadi nggak ribet lagi bolak balik",
+      "bintang": 5,
+      "tanggal": "2020-07-22T08:22:26",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Disdukcapil keren",
+      "bintang": 5,
+      "tanggal": "2020-07-17T00:33:47",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "knp gk bisa login dn selalu gagal masuk keserver",
+      "bintang": 4,
+      "tanggal": "2020-07-13T00:05:53",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah urusan lebih mudah dan nyaman",
+      "bintang": 5,
+      "tanggal": "2020-07-12T09:38:28",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mudah dan cepat dan tidak perlu antri...langsung",
+      "bintang": 5,
+      "tanggal": "2020-07-09T23:53:45",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Cba dlu",
+      "bintang": 3,
+      "tanggal": "2020-07-05T08:54:49",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Matap",
+      "bintang": 5,
+      "tanggal": "2020-07-05T07:38:05",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mau tanya... Bagaimana proses pembuatan KK jika kedua orang tua sudah lama meninggal dunia (mengubah status Alm), namun untuk kelengkapan KTPnya juga tidak ada. Sedangkan di aplikasi mengharuskan adanya foto KTP. Mohon bantuannya...",
+      "bintang": 3,
+      "tanggal": "2020-07-02T00:35:05",
+      "likes": 18,
+      "versi": "1.0.7",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Proses register online berjalan lancar dan terbuka. Setiap tahap selalu ada notifikasinya, sehingga kita bisa tahu secara up date perkembangan berkas kita. Aplikasi ini sangat membantu di masa pandemi ini dan bagi ortu yg memiliki kegiatan yg padat. Mantap 👍👍",
+      "bintang": 5,
+      "tanggal": "2020-06-29T06:59:40",
+      "likes": 26,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ngurus ktp rusak kok lama hampir 2 minggu tidak kelar kelar pdhal sudah sistem online.. Dan sudah di isi..!!!",
+      "bintang": 1,
+      "tanggal": "2020-06-29T03:38:38",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "mantaap",
+      "bintang": 5,
+      "tanggal": "2020-06-27T10:46:39",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Good",
+      "bintang": 5,
+      "tanggal": "2020-06-25T12:42:43",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Gagal registrasi online.. bgitu terus..",
+      "bintang": 2,
+      "tanggal": "2020-06-25T00:41:15",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi sangat membantu terimakasih",
+      "bintang": 5,
+      "tanggal": "2020-06-24T10:25:17",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap aplikasi yang sangat membantu, hanya hitungan kurang dari 2 jam surat yg saya urus telah ready, terimakasih bapak2 petugas.",
+      "bintang": 5,
+      "tanggal": "2020-06-23T10:31:39",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "GAGAL TERHUBUNG KE SERVER. Pdhl internet ku lancar\" aja",
+      "bintang": 1,
+      "tanggal": "2020-06-19T12:52:12",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Aplikasi ya npa gk bisa d'buka, masa mati lampu gangguan ya dari kemarin lusa sampai NC MLM gk bisa d'buka, kecewa",
+      "bintang": 1,
+      "tanggal": "2020-06-19T12:03:40",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Nice",
+      "bintang": 5,
+      "tanggal": "2020-06-17T14:33:41",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terima Kasih Disdukcapil Inovasinya Mantap bisa cetak sendiri dirumah.. 👍👍👍👍👍👍",
+      "bintang": 5,
+      "tanggal": "2020-06-15T09:22:22",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah mantap dan saya sudah menggunakan aplikasi ini. Yang pasti bebas dari pungli",
+      "bintang": 5,
+      "tanggal": "2020-06-14T15:07:48",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mataaap dgn adanya aplikasinya",
+      "bintang": 5,
+      "tanggal": "2020-06-12T02:37:24",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2020-06-12T00:12:44",
+      "likes": 0,
+      "versi": "1.0.5",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah Pelayanannya Mudah dan Cepat. Hanya tinggal tunggu informasi status Register dari Operator Dokumen KK sudah selesai. Terima Kasih Disdukcapil Berau",
+      "bintang": 5,
+      "tanggal": "2020-06-11T00:26:53",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu sakali...",
+      "bintang": 5,
+      "tanggal": "2020-06-10T07:56:42",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2020-06-08T03:11:14",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "👍👍👍👍👍👍",
+      "bintang": 5,
+      "tanggal": "2020-06-08T02:30:17",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat mrmbantu dan memudahkan dalam pengurusan... Bikin KIA anak 1hari aja langsung jadi..",
+      "bintang": 5,
+      "tanggal": "2020-06-08T00:19:05",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "kenapa kok selallu gagal terus buat registrasi online. mohon bantuannya",
+      "bintang": 1,
+      "tanggal": "2020-06-07T23:32:55",
+      "likes": 1,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantul sangat membantu warga kami",
+      "bintang": 5,
+      "tanggal": "2020-06-07T06:20:45",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagus, membantu dalam segala proses pembuatan surat-surat👍🏼👍🏼👍🏼",
+      "bintang": 5,
+      "tanggal": "2020-06-07T06:18:02",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantaap, proses lebih cepat, sangat mudah dlm mengurus administrasi secara mandiri, by awier mgl 😁👍🙏",
+      "bintang": 5,
+      "tanggal": "2020-06-07T06:17:00",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terima Kasih Disdukcapil Berau dokumen kependudukan saya mesti dirumah bisa selesai...😍😍😍😍 sukses dan terus tingkatkan layanan nya",
+      "bintang": 5,
+      "tanggal": "2020-06-05T12:02:19",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ngga bisa cek status registrasi",
+      "bintang": 1,
+      "tanggal": "2020-06-05T02:55:51",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Puas sekali karena kinerja nya yang sangat optimal..dan tidak perlu pulang balik ke kantornya langsung...",
+      "bintang": 5,
+      "tanggal": "2020-06-05T02:24:43",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi mudah dan sangat membantu. Terima Kasih.",
+      "bintang": 5,
+      "tanggal": "2020-06-04T08:12:39",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Keren Disdukcapil Berau semuanya jadi mudah...... 👍👍👍👍 X1000",
+      "bintang": 5,
+      "tanggal": "2020-06-04T03:10:04",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terimakasih dukcapil",
+      "bintang": 5,
+      "tanggal": "2020-06-03T07:44:05",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantul. Pelayanan mudah dan cepat",
+      "bintang": 5,
+      "tanggal": "2020-06-03T05:01:02",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terima kasih Disdukcapil Berau.. Dengan adanya app online ini, mempermudah kita dalam hal pengurusan dokumen kependudukan.. Proses cepat..tanpa ribet 👍🏻👍🏻",
+      "bintang": 5,
+      "tanggal": "2020-06-02T04:30:39",
+      "likes": 4,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "pelayanan nya bagus dan mempermudah dalam urusan,terima kasih",
+      "bintang": 5,
+      "tanggal": "2020-06-01T13:42:24",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kenapa ga bisa didonwload yah",
+      "bintang": 1,
+      "tanggal": "2020-05-31T15:52:04",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2020-05-30T00:21:35",
+      "likes": 0,
+      "versi": "1.0.5",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ok lah...sangat membantu",
+      "bintang": 4,
+      "tanggal": "2020-05-29T04:06:15",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mudah dan sangat membantu",
+      "bintang": 5,
+      "tanggal": "2020-05-29T00:34:04",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Pelayanan mantap, semua dipermudah terimakasih disdukcapil berau😘😘",
+      "bintang": 5,
+      "tanggal": "2020-05-28T12:18:21",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "sangatt membantu untuk yg berada di luar daerah..",
+      "bintang": 5,
+      "tanggal": "2020-05-28T06:05:51",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Respondingnya cepat. Semoga ttp seperti itu",
+      "bintang": 5,
+      "tanggal": "2020-05-21T21:38:05",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah pelayanan smart mudah cepat nggak pakai ribet. Terima Kasih atas inovasi nya Disdukcapil Berau",
+      "bintang": 5,
+      "tanggal": "2020-05-21T11:00:24",
+      "likes": 6,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap dan sangat membantu dalam pengurusan dokumen2",
+      "bintang": 5,
+      "tanggal": "2020-05-15T09:49:31",
+      "likes": 3,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantul",
+      "bintang": 5,
+      "tanggal": "2020-05-14T11:18:07",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagus",
+      "bintang": 5,
+      "tanggal": "2020-05-09T13:02:59",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Bagus aplikasinya, semoga makin update by andi",
+      "bintang": 5,
+      "tanggal": "2020-05-09T08:44:16",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Trima kasih DISDUKCAPIL... Dalam pelayanan WA 👍👍👍👍👍 dan aplikasi ONLINE👍👍👍👍 sangat2 membantu saya sebagai masyarakat Kab. Berau, dalam melengkapi, dan merubah identitas kependudukan, Proses cepat, JOSS.. lah👍👍👍 ● Tingkatkan lagi utk menu aplikasi pada lembar isian utk perubahan status pekerjaan dll. Tks...🙏",
+      "bintang": 5,
+      "tanggal": "2020-05-09T04:00:28",
+      "likes": 20,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Semoga lebih bermanfaat",
+      "bintang": 5,
+      "tanggal": "2020-05-09T02:28:09",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kayak mana ya download akta perkawinan di app ini",
+      "bintang": 5,
+      "tanggal": "2020-05-09T01:19:44",
+      "likes": 0,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Dengan adanya aplikasi ini walaupun mengurusnya lebih muda",
+      "bintang": 5,
+      "tanggal": "2020-05-08T22:42:35",
+      "likes": 2,
+      "versi": "1.0.7",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Gagal terus neh! Tolong diperbaiki lagi.",
+      "bintang": 1,
+      "tanggal": "2020-05-05T15:20:16",
+      "likes": 0,
+      "versi": "1.0.5",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mau perbaiki data tapi gagal terus",
+      "bintang": 3,
+      "tanggal": "2020-05-04T03:42:38",
+      "likes": 1,
+      "versi": "1.0.5",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Pelayanan mudah tanpa ribet tak perlu antri #gisa #godigital",
+      "bintang": 5,
+      "tanggal": "2020-05-02T13:54:20",
+      "likes": 2,
+      "versi": "1.0.5",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sungguh membantu",
+      "bintang": 5,
+      "tanggal": "2020-04-30T14:37:30",
+      "likes": 1,
+      "versi": "1.0.5",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Dengan adanya aplikasi Disdukcapil Berau pengurusan KK,ktp,jd mudah pelayanannya..",
+      "bintang": 5,
+      "tanggal": "2020-04-30T13:52:16",
+      "likes": 5,
+      "versi": "1.0.5",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "App gk bisa terhubung d benahi dulu",
+      "bintang": 1,
+      "tanggal": "2020-04-25T05:40:53",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Oke",
+      "bintang": 5,
+      "tanggal": "2020-04-22T07:01:51",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Gini loh, file pdf nya gk di kirim²",
+      "bintang": 3,
+      "tanggal": "2020-04-22T00:01:34",
+      "likes": 2,
+      "versi": "1.0.5",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Mantap,sukses terus disdukcapil berau",
+      "bintang": 5,
+      "tanggal": "2020-04-13T21:55:12",
+      "likes": 1,
+      "versi": "1.0.5",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Saya tidak bisa cek status nomor registrasi",
+      "bintang": 2,
+      "tanggal": "2020-04-13T13:37:04",
+      "likes": 1,
+      "versi": "1.0.5",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Good",
+      "bintang": 5,
+      "tanggal": "2020-04-13T09:51:08",
+      "likes": 1,
+      "versi": "1.0.4",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sudah, update tapi kenapa selalu gagal.regostrasi online...",
+      "bintang": 1,
+      "tanggal": "2020-04-11T09:54:11",
+      "likes": 4,
+      "versi": "1.0.4",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "menu cetak ulang, knpa skrg gak bisa mlah muncul menu pnambahan anak",
+      "bintang": 5,
+      "tanggal": "2020-04-07T05:39:16",
+      "likes": 1,
+      "versi": "1.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu cepat dan mudah",
+      "bintang": 5,
+      "tanggal": "2020-04-02T22:01:41",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Semoga aja gk dipersulit",
+      "bintang": 5,
+      "tanggal": "2020-03-31T05:14:50",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "bagus",
+      "bintang": 5,
+      "tanggal": "2020-03-31T04:38:00",
+      "likes": 0,
+      "versi": "1.0.3",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Apk Disdukcapil ini sangat membantu",
+      "bintang": 5,
+      "tanggal": "2020-03-23T04:09:01",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Tolong di perbaiki lagi ada masalah tambahkan foto dari galeri selalu gagal,,",
+      "bintang": 2,
+      "tanggal": "2020-03-23T03:21:10",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Klo mau cek status nomer registrasinya apa..ko saya bingung yak mau ketik apa",
+      "bintang": 4,
+      "tanggal": "2020-03-18T21:50:53",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ok",
+      "bintang": 5,
+      "tanggal": "2020-03-13T00:42:49",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Apakah data dari samarinda bisa diproses?",
+      "bintang": 4,
+      "tanggal": "2020-03-11T01:11:17",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 4,
+      "tanggal": "2020-03-03T02:00:08",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Apa ini bisa buat kota lain , maaf tadi saya gak tau kirain buat semua .. Apa bisa data2 saya di apus gimana cara menghapus data yg udah masuk , terimakasih",
+      "bintang": 1,
+      "tanggal": "2020-02-25T14:36:53",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Maaf ini online gk ya...sy dri penduduk luar daerah...🙏",
+      "bintang": 1,
+      "tanggal": "2020-02-22T12:58:15",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 4,
+      "tanggal": "2020-02-19T22:59:18",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Dear Admin, Bagaimana cara cek data berdasarkan kartu keluarga ya? Saya klik menu nya lebih banyak pada pengajuan permohonan. Di bantu feedbacknya, karena sepertinya ada data keluarga saya yang terdapat kesalahan pada data online.",
+      "bintang": 4,
+      "tanggal": "2020-02-14T10:42:47",
+      "likes": 10,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "terus berkarya dn di perbaiki dn untuk admistrator yah juga ikut mendownload agar tahu di manah kekurangan tentang applikasi ini yah",
+      "bintang": 5,
+      "tanggal": "2020-02-14T06:11:22",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah sangat membatu. . . .",
+      "bintang": 5,
+      "tanggal": "2020-02-12T06:22:36",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "baru instal tp loading aja terus gak bisa masuk2...sementara 1 dulu. 🤦🏻‍♀️",
+      "bintang": 1,
+      "tanggal": "2020-02-09T14:00:55",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Sangat membantu bagi kami yang tinggal di pelosok.",
+      "bintang": 5,
+      "tanggal": "2020-02-03T16:08:42",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kasih 3 lah..kala anak ku bujuran dapat KTA....kubarri lima bintang",
+      "bintang": 3,
+      "tanggal": "2020-01-31T13:28:48",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Alhamdulillah bisa membantu, kalau bisa di tambah lagi layanannya untuk pembaharuan KTP atau perubahan",
+      "bintang": 3,
+      "tanggal": "2020-01-31T00:18:04",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Netral"
+    },
+    {
+      "isi": "Loading aja terus tapi nda bisa kebuka",
+      "bintang": 1,
+      "tanggal": "2020-01-30T23:34:54",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Negatif"
+    },
+    {
+      "isi": "Alhamdulillah sangat membantu dan bermanfaat khususnya warga berau",
+      "bintang": 5,
+      "tanggal": "2020-01-30T15:33:44",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2020-01-30T03:57:29",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap. . . Proses cepat. .pelayanan cepat. .",
+      "bintang": 5,
+      "tanggal": "2020-01-24T05:03:17",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Prosesnya,,, cepat,",
+      "bintang": 5,
+      "tanggal": "2020-01-23T07:09:27",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Very good",
+      "bintang": 5,
+      "tanggal": "2020-01-21T08:37:09",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Keren",
+      "bintang": 5,
+      "tanggal": "2020-01-16T16:14:21",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu dan mempermudah dalam kepengurusan berkas, mungkin ditambah lagi menu \"Perbaikan/Perubahan\" data, guna memperbaiki/mengubah identitas yg sebenarnya bagi warga masyarakat yg bermasalah dengan status identitasnya. #GoDigital #BerauMajuBersama",
+      "bintang": 5,
+      "tanggal": "2019-12-25T09:22:33",
+      "likes": 33,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Udah nyoba, kerenlah, semakin baik Tapi kapan blanko e-ktpnya ready?",
+      "bintang": 5,
+      "tanggal": "2019-12-17T01:04:07",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kami merasa terbantu dengan Aplikasi tersebut,Makasih Disduk Capil Berau",
+      "bintang": 5,
+      "tanggal": "2019-12-09T23:56:59",
+      "likes": 0,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Waow Luar Biasa Sangat Mempermudah,,,tdk perlu pigi antrian Lg,,,semua kepengurusan ada dlm 1 Genggaman",
+      "bintang": 5,
+      "tanggal": "2019-12-06T14:27:28",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Smeoga bisa mempermudah pengurusan 🙏🏻🙏🏻🙏🏻",
+      "bintang": 5,
+      "tanggal": "2019-12-05T03:56:42",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi yang membahagiakan warga Berau...sukses terus DISDUKCAPIL BERAU",
+      "bintang": 5,
+      "tanggal": "2019-12-05T03:49:47",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Saya berdomisili di kecmtan jauh Aplikasi ini sngt membantu saya tidak perlu bolak balik ke Kntor Kependudukan di Tanjung",
+      "bintang": 5,
+      "tanggal": "2019-12-05T01:52:40",
+      "likes": 1,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantav apknya... Kereeen semuanya sekarang serba mudah lewat apk nie... Tingkat capil berau",
+      "bintang": 5,
+      "tanggal": "2019-12-02T07:42:30",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu warganet",
+      "bintang": 5,
+      "tanggal": "2019-11-28T11:40:17",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Semakin maju berau.. Pelayanan semakin mudah, cepat dan transparant.. Menuju berau smart city era digital 4.0",
+      "bintang": 5,
+      "tanggal": "2019-11-28T02:36:33",
+      "likes": 2,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantapplah ♥️♥️♥️ Maju Terus Berauku Tercinta 😘",
+      "bintang": 5,
+      "tanggal": "2019-11-27T06:06:57",
+      "likes": 0,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Alhamdulillah aplikasi yang sangat membantu dalam pelayanan administrasi kependudukan.. jadi ngga antri lagi..terus tambah lagi layanan lainnya... segera instal aplikasi ini.. sekarang makin nambah fiturnya bisa cetak ulang Kartu Keluarga..🔝🔝",
+      "bintang": 5,
+      "tanggal": "2019-11-26T07:57:46",
+      "likes": 21,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Ini peningkatan yang luar biasa, sangat memudahkan masyarakat sesuai dengan tagline nya go digital, semoga selalu semangat untuk menghadirkan kemudahan untuk masyarakat.",
+      "bintang": 5,
+      "tanggal": "2019-11-26T01:43:46",
+      "likes": 3,
+      "versi": "1.0.2",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi Smart penunjang pelayanan untuk lebih mempermudah masyarakat melakukan pengurusan segala macam dokumen kependudukan, semoga banyak masyarakat yang terbantu dengan aplikasi ini, DISDUKCAPIL BERAU BISA💪💪💪",
+      "bintang": 5,
+      "tanggal": "2019-11-25T00:07:42",
+      "likes": 5,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Inovasi nya sudah bagus... Mungkin perlu ditambah jika Kartu Keluarga hilang.",
+      "bintang": 5,
+      "tanggal": "2019-11-21T04:08:28",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap...",
+      "bintang": 5,
+      "tanggal": "2019-11-20T02:33:24",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi yang sangat baik, namun tolong sedikit perbaikan pada saat unggah gambar.",
+      "bintang": 4,
+      "tanggal": "2019-11-19T00:21:41",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Kalau mau buat kartu keluarga baru gimana ya? Soalnya kan saya baru mau buat kartu keluarga krna udh bersuami",
+      "bintang": 5,
+      "tanggal": "2019-11-18T04:29:12",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu sekali dalam pengurusan dan tidak capek2 mengantri di kantor.. Semoga tidak banyak bug kedepan nya dan terima kasih disdukcapil berau yang semakin lincah...",
+      "bintang": 5,
+      "tanggal": "2019-11-17T09:06:29",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap. Aplikasi ini mempermudah mengurus data kependudukan.",
+      "bintang": 5,
+      "tanggal": "2019-11-17T06:38:27",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "mantappp",
+      "bintang": 5,
+      "tanggal": "2019-11-17T04:52:22",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Love this app, It's very helpful n interesting. We strongly support for development.Very helpful to make time efficient when we have to much activities. Highly recommended 😀",
+      "bintang": 5,
+      "tanggal": "2019-11-17T03:23:42",
+      "likes": 4,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap...disdukcapil berau..😀",
+      "bintang": 5,
+      "tanggal": "2019-11-17T02:44:42",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "sangat membantu..urusan jadi lebih mudah tdk perlu ngantri sangat bermanfaat...terimakasih pemda dan seluruh jajaran disdukcapil berau",
+      "bintang": 5,
+      "tanggal": "2019-11-17T02:30:22",
+      "likes": 2,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat mudah digunakan dan cepat proses pelayanannya",
+      "bintang": 5,
+      "tanggal": "2019-11-17T00:13:34",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Terima kasih Bapak Bupati dan Wakil Bupati Berau...Semoga aplikasi ini dapat membantu masy berau utk memudahkan pelayanan adminduk yang berkualias, cepat, tepat, akurat dan gratis untuk masyarakat berau yg maju, berkeadilan dan sejahtera...#2019disdukcapilberauBISA",
+      "bintang": 5,
+      "tanggal": "2019-11-16T03:38:56",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu",
+      "bintang": 5,
+      "tanggal": "2019-11-16T01:54:30",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Keren..",
+      "bintang": 5,
+      "tanggal": "2019-11-15T23:44:14",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Keren... tp blm bs cek data SIAK ya?",
+      "bintang": 5,
+      "tanggal": "2019-11-15T01:28:18",
+      "likes": 1,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat mudah digunakan ,,,, MANTUL",
+      "bintang": 5,
+      "tanggal": "2019-11-13T11:41:35",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Wooow....sangat membantu sekali, pelayanan jd cepet semoga kedepan aplksinya ga down atw ngebug",
+      "bintang": 5,
+      "tanggal": "2019-11-12T23:45:50",
+      "likes": 1,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "keren",
+      "bintang": 5,
+      "tanggal": "2019-11-12T23:32:12",
+      "likes": 1,
+      "versi": "",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantullllll Inovasinya",
+      "bintang": 5,
+      "tanggal": "2019-11-12T12:22:42",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Sangat membantu warga Berau",
+      "bintang": 5,
+      "tanggal": "2019-11-11T11:22:17",
+      "likes": 2,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Aplikasi sangat bermanfaat bagi warga kab .berau",
+      "bintang": 5,
+      "tanggal": "2019-11-11T08:56:18",
+      "likes": 1,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Mantap",
+      "bintang": 5,
+      "tanggal": "2019-11-11T08:56:01",
+      "likes": 0,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
+    },
+    {
+      "isi": "Josss",
+      "bintang": 5,
+      "tanggal": "2019-11-11T07:03:30",
+      "likes": 2,
+      "versi": "1.0.0",
+      "sentimen": "Positif"
     }
   ]
 }

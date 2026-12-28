@@ -72,6 +72,9 @@ e33960a8-8659-4208-97ca-81d799c18a3f,Manfaat,2024-09-18,2024-09-01,2024,5,Positi
 9c998b80-8c75-4881-9570-3747c907cb86,Kemudahan Aplikasi,2024-07-24,2024-07-01,2024,5,Positif,1,0,0,Kemudahan Aplikasi
 e43507a5-efd5-4054-aa54-8b214d1dddf5,Penilaian positif singkat,2024-07-24,2024-07-01,2024,5,Positif,1,0,0,Lainnya
 dadbed03-3221-4e34-ac9e-b5cc8de6a1fe,Pelayanan,2024-07-15,2024-07-01,2024,5,Positif,1,0,0,Pelayanan
+6358fac8-cea7-4a1a-a5d5-f4581ba2d208,Kemudahan Aplikasi,2024-06-20,2024-06-01,2024,1,Negatif,0,1,0,Kemudahan Aplikasi
+6358fac8-cea7-4a1a-a5d5-f4581ba2d208,Dokumen,2024-06-20,2024-06-01,2024,1,Negatif,0,1,0,Dokumen
+6358fac8-cea7-4a1a-a5d5-f4581ba2d208,Tanpa rincian,2024-06-20,2024-06-01,2024,1,Negatif,0,1,0,Keluhan Umum
 86e384d1-bd56-4025-9c7a-881c8a237c8e,Wilayah layanan,2024-05-27,2024-05-01,2024,1,Negatif,0,1,0,Lainnya
 76f39fcd-5a1b-4e1a-9bbe-6c6ac0a01320,Kecepatan Proses,2024-05-02,2024-05-01,2024,4,Positif,1,0,0,Kecepatan Proses
 76f39fcd-5a1b-4e1a-9bbe-6c6ac0a01320,Login / Akun,2024-05-02,2024-05-01,2024,4,Positif,1,0,0,Login / Akun
@@ -181,6 +184,10 @@ a52973c0-05b4-4b2a-98c3-80b26558210e,Topik tidak teridentifikasi,2022-09-22,2022
 d4ab298c-070c-4050-bfe4-1bb1cef863cf,Verifikasi tertunda,2022-08-17,2022-08-01,2022,1,Negatif,0,1,0,Keluhan Umum
 3e8d8733-7138-41fb-a56d-77d1d562fa8d,Penilaian positif singkat,2022-08-11,2022-08-01,2022,4,Positif,1,0,0,Lainnya
 f71e9e51-bcf3-4ad0-b4fd-4f17fd1e78d5,Manfaat,2022-08-06,2022-08-01,2022,5,Positif,1,0,0,Pujian Umum
+e659a1fb-5295-480a-8a5b-a0005031d77e,Kecepatan Proses,2022-07-18,2022-07-01,2022,5,Positif,1,0,0,Kecepatan Proses
+e659a1fb-5295-480a-8a5b-a0005031d77e,Kemudahan Aplikasi,2022-07-18,2022-07-01,2022,5,Positif,1,0,0,Kemudahan Aplikasi
+e659a1fb-5295-480a-8a5b-a0005031d77e,Pelayanan,2022-07-18,2022-07-01,2022,5,Positif,1,0,0,Pelayanan
+e659a1fb-5295-480a-8a5b-a0005031d77e,Kecepatan,2022-07-18,2022-07-01,2022,5,Positif,1,0,0,Pujian Umum
 53c2bb04-ee9a-4f0d-92cc-1fbd5bdec0ba,Tanpa aspek khusus,2022-07-05,2022-07-01,2022,5,Positif,1,0,0,Pujian Umum
 38657fb3-1d81-4d90-a3b7-f4f6ce5acff2,Tanpa aspek khusus,2022-06-22,2022-06-01,2022,5,Positif,1,0,0,Pujian Umum
 4ae112cb-2e59-41a2-983d-871abd9a27e5,Manfaat,2022-06-14,2022-06-01,2022,5,Positif,1,0,0,Pujian Umum
@@ -197,6 +204,7 @@ a8dcfc5f-1f52-43bb-a21e-b4b6bb5fc969,Dokumen,2022-04-15,2022-04-01,2022,1,Negati
 a8dcfc5f-1f52-43bb-a21e-b4b6bb5fc969,Update / Versi,2022-04-15,2022-04-01,2022,1,Negatif,0,1,0,Update / Versi
 e16061d0-e0af-4b81-8783-487bef2192f8,Tanpa aspek khusus,2022-04-14,2022-04-01,2022,5,Positif,1,0,0,Pujian Umum
 a8430a4f-de40-406c-bd9d-3cd70805636f,Login / Akun,2022-04-12,2022-04-01,2022,2,Negatif,0,1,0,Login / Akun
+99f6acd8-6e05-427e-bd9d-5e451321eb56,Manfaat,2022-04-06,2022-04-01,2022,5,Positif,1,0,0,Pujian Umum
 e0ad658f-0fcc-44ab-ba1b-6a285f73e865,Dokumen,2022-03-25,2022-03-01,2022,1,Negatif,0,1,0,Dokumen
 e0ad658f-0fcc-44ab-ba1b-6a285f73e865,Umpan balik campuran,2022-03-25,2022-03-01,2022,1,Negatif,0,1,0,Pujian Umum
 bed7d1fc-bcb8-4ede-885e-8a6cc0a44e84,Kemudahan Aplikasi,2022-03-03,2022-03-01,2022,5,Positif,1,0,0,Kemudahan Aplikasi
@@ -246,6 +254,12 @@ d8c7bc67-602f-44e4-9466-2289a825e7c3,Login / Akun,2021-11-23,2021-11-01,2021,1,N
 69ecbf04-9a47-4b60-b9e2-9dd482172ef2,Umpan balik campuran,2021-11-17,2021-11-01,2021,1,Negatif,0,1,0,Pujian Umum
 69ecbf04-9a47-4b60-b9e2-9dd482172ef2,Update / Versi,2021-11-17,2021-11-01,2021,1,Negatif,0,1,0,Update / Versi
 962b962e-9c7c-47a0-9b9b-60d5c2ce1f14,Manfaat,2021-11-13,2021-11-01,2021,5,Positif,1,0,0,Pujian Umum
+10224b47-fc93-4218-a8f1-3671d58190e5,Kartu Keluarga,2021-11-03,2021-11-01,2021,5,Positif,1,0,0,Kartu Keluarga
+10224b47-fc93-4218-a8f1-3671d58190e5,Kemudahan Aplikasi,2021-11-03,2021-11-01,2021,5,Positif,1,0,0,Kemudahan Aplikasi
+10224b47-fc93-4218-a8f1-3671d58190e5,Error / Bug,2021-11-03,2021-11-01,2021,5,Positif,1,0,0,Error / Bug
+10224b47-fc93-4218-a8f1-3671d58190e5,Pelayanan,2021-11-03,2021-11-01,2021,5,Positif,1,0,0,Pelayanan
+10224b47-fc93-4218-a8f1-3671d58190e5,Dokumen,2021-11-03,2021-11-01,2021,5,Positif,1,0,0,Dokumen
+10224b47-fc93-4218-a8f1-3671d58190e5,Umpan balik campuran,2021-11-03,2021-11-01,2021,5,Positif,1,0,0,Pujian Umum
 0100ea6a-ea0b-43bb-b2d9-59ba84e2a83e,Kecepatan Proses,2021-10-28,2021-10-01,2021,1,Negatif,0,1,0,Kecepatan Proses
 0100ea6a-ea0b-43bb-b2d9-59ba84e2a83e,Pelayanan,2021-10-28,2021-10-01,2021,1,Negatif,0,1,0,Pelayanan
 0100ea6a-ea0b-43bb-b2d9-59ba84e2a83e,Dokumen,2021-10-28,2021-10-01,2021,1,Negatif,0,1,0,Dokumen
@@ -281,12 +295,15 @@ ee43b508-0aa6-4846-b5e5-4f08dec27af4,Kendala masuk,2021-08-03,2021-08-01,2021,3,
 c3c5f1ec-1251-4205-b455-9c3e115a4ada,Kecepatan Proses,2021-07-30,2021-07-01,2021,1,Negatif,0,1,0,Kecepatan Proses
 5bad8faa-fd72-488f-8869-c7113a5d67bb,Error / Bug,2021-07-26,2021-07-01,2021,1,Negatif,0,1,0,Error / Bug
 01c4858a-d184-4dba-bc1e-c494350f1811,Manfaat,2021-07-22,2021-07-01,2021,5,Positif,1,0,0,Pujian Umum
+28c1dd0a-316f-48ee-a998-aea4071b30fb,Error / Bug,2021-07-20,2021-07-01,2021,1,Negatif,0,1,0,Error / Bug
+28c1dd0a-316f-48ee-a998-aea4071b30fb,Pelayanan,2021-07-20,2021-07-01,2021,1,Negatif,0,1,0,Pelayanan
 a2a57ea9-1a9d-4be7-a81f-e4c5ed2d56a3,Manfaat,2021-07-06,2021-07-01,2021,5,Positif,1,0,0,Pujian Umum
 891d51df-5d82-4a7b-9526-59d638101419,Update / Versi,2021-07-05,2021-07-01,2021,4,Positif,1,0,0,Update / Versi
 d21f85e8-705e-4816-8a10-05b0a1012dd1,Kemudahan Aplikasi,2021-06-24,2021-06-01,2021,4,Positif,1,0,0,Kemudahan Aplikasi
 f2a8d15f-0ad8-41bc-9bd4-13126d26d5a5,Kecepatan Proses,2021-06-21,2021-06-01,2021,5,Positif,1,0,0,Kecepatan Proses
 f2a8d15f-0ad8-41bc-9bd4-13126d26d5a5,Pelayanan,2021-06-21,2021-06-01,2021,5,Positif,1,0,0,Pelayanan
 7e2bc333-9785-450c-8c6e-f96273aefb53,Manfaat,2021-06-17,2021-06-01,2021,5,Positif,1,0,0,Pujian Umum
+62a1c844-64a3-4c4d-85a9-b223db5c5bbf,Tanpa aspek khusus,2021-06-14,2021-06-01,2021,5,Positif,1,0,0,Pujian Umum
 e45e2789-009a-4d40-b6bb-07809a044710,Kecepatan Proses,2021-06-11,2021-06-01,2021,2,Negatif,0,1,0,Kecepatan Proses
 e45e2789-009a-4d40-b6bb-07809a044710,Kemudahan Aplikasi,2021-06-11,2021-06-01,2021,2,Negatif,0,1,0,Kemudahan Aplikasi
 e45e2789-009a-4d40-b6bb-07809a044710,Error / Bug,2021-06-11,2021-06-01,2021,2,Negatif,0,1,0,Error / Bug
@@ -297,6 +314,9 @@ d10891b8-8932-47fc-ae53-65b76592d65c,Error / Bug,2021-06-05,2021-06-01,2021,1,Ne
 e4ad0ab1-f8f1-4069-9c9a-662ed8cb3646,Manfaat,2021-05-31,2021-05-01,2021,4,Positif,1,0,0,Pujian Umum
 dce66a20-fc2e-4702-84b4-a6cfb20548db,Kemudahan Aplikasi,2021-05-11,2021-05-01,2021,5,Positif,1,0,0,Kemudahan Aplikasi
 dce66a20-fc2e-4702-84b4-a6cfb20548db,Update / Versi,2021-05-11,2021-05-01,2021,5,Positif,1,0,0,Update / Versi
+529be288-55e6-4edc-9824-1064c8092a70,Kecepatan Proses,2021-05-03,2021-05-01,2021,5,Positif,1,0,0,Kecepatan Proses
+529be288-55e6-4edc-9824-1064c8092a70,Pelayanan,2021-05-03,2021-05-01,2021,5,Positif,1,0,0,Pelayanan
+529be288-55e6-4edc-9824-1064c8092a70,Dokumen,2021-05-03,2021-05-01,2021,5,Positif,1,0,0,Dokumen
 c5673a96-4c86-4edf-bd30-d97e5ade7566,Kemudahan Aplikasi,2021-04-23,2021-04-01,2021,4,Positif,1,0,0,Kemudahan Aplikasi
 c5673a96-4c86-4edf-bd30-d97e5ade7566,Pelayanan,2021-04-23,2021-04-01,2021,4,Positif,1,0,0,Pelayanan
 06ea7a85-d31d-4581-a889-447c127f1938,Penilaian positif singkat,2021-04-23,2021-04-01,2021,5,Positif,1,0,0,Lainnya
@@ -323,6 +343,9 @@ ac8004c8-7637-42c5-bb21-37cfc6c62344,Kartu Keluarga,2021-02-24,2021-02-01,2021,3
 ac8004c8-7637-42c5-bb21-37cfc6c62344,Error / Bug,2021-02-24,2021-02-01,2021,3,Netral,0,0,0,Error / Bug
 ac8004c8-7637-42c5-bb21-37cfc6c62344,Umpan balik campuran,2021-02-24,2021-02-01,2021,3,Netral,0,0,0,Pujian Umum
 c3448e3f-550c-4aff-9712-363ce7f1310e,Penilaian positif singkat,2021-02-04,2021-02-01,2021,5,Positif,1,0,0,Lainnya
+1a393e94-8e7f-462d-adc8-e4a260a36289,Kecepatan Proses,2021-02-04,2021-02-01,2021,5,Positif,1,0,0,Kecepatan Proses
+1a393e94-8e7f-462d-adc8-e4a260a36289,Kemudahan Aplikasi,2021-02-04,2021-02-01,2021,5,Positif,1,0,0,Kemudahan Aplikasi
+1a393e94-8e7f-462d-adc8-e4a260a36289,Dokumen,2021-02-04,2021-02-01,2021,5,Positif,1,0,0,Dokumen
 5dd50b5c-e1f6-4116-aebf-c307f9d1729f,Penilaian positif singkat,2021-02-03,2021-02-01,2021,5,Positif,1,0,0,Lainnya
 5ead223d-0cf1-470e-b173-6a0f678f5ffb,Login / Akun,2021-02-03,2021-02-01,2021,4,Positif,1,0,0,Login / Akun
 5ead223d-0cf1-470e-b173-6a0f678f5ffb,Akses akun,2021-02-03,2021-02-01,2021,4,Positif,1,0,0,Keluhan Umum
@@ -350,12 +373,15 @@ b1b2aa6d-7bc4-49f2-a2db-951ae7181f06,Umpan balik campuran,2020-11-19,2020-11-01,
 b1b2aa6d-7bc4-49f2-a2db-951ae7181f06,Login / Akun,2020-11-19,2020-11-01,2020,1,Negatif,0,1,0,Login / Akun
 b1b2aa6d-7bc4-49f2-a2db-951ae7181f06,Update / Versi,2020-11-19,2020-11-01,2020,1,Negatif,0,1,0,Update / Versi
 b1b2aa6d-7bc4-49f2-a2db-951ae7181f06,Akses akun,2020-11-19,2020-11-01,2020,1,Negatif,0,1,0,Keluhan Umum
+36ec78c7-5d0f-470d-8d0f-9fd70cff5bc5,Akses jarak jauh,2020-11-18,2020-11-01,2020,5,Positif,1,0,0,Pujian Umum
 fc290553-031b-4bf1-b3ab-6f3fdb2c311e,Kecepatan Proses,2020-11-16,2020-11-01,2020,1,Negatif,0,1,0,Kecepatan Proses
 fc290553-031b-4bf1-b3ab-6f3fdb2c311e,Kemudahan Aplikasi,2020-11-16,2020-11-01,2020,1,Negatif,0,1,0,Kemudahan Aplikasi
 fc290553-031b-4bf1-b3ab-6f3fdb2c311e,Pelayanan,2020-11-16,2020-11-01,2020,1,Negatif,0,1,0,Pelayanan
 3f89662d-04ba-4e02-97e6-3d7d97188b70,Kecepatan Proses,2020-11-16,2020-11-01,2020,5,Positif,1,0,0,Kecepatan Proses
 3f89662d-04ba-4e02-97e6-3d7d97188b70,Pelayanan,2020-11-16,2020-11-01,2020,5,Positif,1,0,0,Pelayanan
 3f89662d-04ba-4e02-97e6-3d7d97188b70,Kecepatan,2020-11-16,2020-11-01,2020,5,Positif,1,0,0,Pujian Umum
+c7cdbade-90f8-4c7c-9ce6-6d749c651d38,Pelayanan,2020-11-16,2020-11-01,2020,5,Positif,1,0,0,Pelayanan
+c7cdbade-90f8-4c7c-9ce6-6d749c651d38,Mutu layanan,2020-11-16,2020-11-01,2020,5,Positif,1,0,0,Pujian Umum
 23e712b0-5186-44c2-ad54-eee346df039a,Tanpa aspek khusus,2020-11-15,2020-11-01,2020,5,Positif,1,0,0,Pujian Umum
 527ec606-568e-4c55-a216-e7bc331b988d,Kemudahan Aplikasi,2020-11-12,2020-11-01,2020,2,Negatif,0,1,0,Kemudahan Aplikasi
 527ec606-568e-4c55-a216-e7bc331b988d,Login / Akun,2020-11-12,2020-11-01,2020,2,Negatif,0,1,0,Login / Akun
@@ -424,6 +450,7 @@ c6300a86-4149-452b-8968-7d100c7459b6,Akses jarak jauh,2020-09-28,2020-09-01,2020
 9980fb70-d28e-4408-83f2-03dc7ed93b9c,Kecepatan,2020-09-26,2020-09-01,2020,5,Positif,1,0,0,Pujian Umum
 7ca2d74f-cf3e-45ea-afc1-41518b10cbc5,Manfaat,2020-09-25,2020-09-01,2020,4,Positif,1,0,0,Pujian Umum
 9b287050-9463-41fe-ae1f-7c09b6b96e33,Manfaat,2020-09-25,2020-09-01,2020,5,Positif,1,0,0,Pujian Umum
+3e0cfdf3-aa43-4b35-ae60-5dfa32c7f811,Manfaat,2020-09-25,2020-09-01,2020,5,Positif,1,0,0,Pujian Umum
 80c028a4-771b-4ad8-bd18-8bc8b2c6322d,Penilaian positif singkat,2020-09-25,2020-09-01,2020,5,Positif,1,0,0,Lainnya
 b6ebf261-b82a-44e2-8e1a-4044a7f49805,KTP / e-KTP,2020-09-24,2020-09-01,2020,2,Negatif,0,1,0,KTP / e-KTP
 b6ebf261-b82a-44e2-8e1a-4044a7f49805,Kartu Keluarga,2020-09-24,2020-09-01,2020,2,Negatif,0,1,0,Kartu Keluarga
@@ -436,6 +463,7 @@ bc9dc2fe-975d-4d09-bacd-6ed15ef5650e,Penilaian positif singkat,2020-09-24,2020-0
 cf85ed63-68d3-4fdb-b037-352816d4654f,Manfaat,2020-09-23,2020-09-01,2020,5,Positif,1,0,0,Pujian Umum
 429ae08a-e3e0-4ed4-8071-9dbb56ddb136,Kemudahan Aplikasi,2020-09-23,2020-09-01,2020,5,Positif,1,0,0,Kemudahan Aplikasi
 429ae08a-e3e0-4ed4-8071-9dbb56ddb136,Kemudahan,2020-09-23,2020-09-01,2020,5,Positif,1,0,0,Pujian Umum
+9d437536-93ac-4462-a2d6-5e93f46d9983,Topik tidak teridentifikasi,2020-09-23,2020-09-01,2020,5,Positif,1,0,0,Lainnya
 5936209a-8b27-4787-98f7-b4ac292dea99,Kecepatan Proses,2020-09-23,2020-09-01,2020,5,Positif,1,0,0,Kecepatan Proses
 5936209a-8b27-4787-98f7-b4ac292dea99,Akses jarak jauh,2020-09-23,2020-09-01,2020,5,Positif,1,0,0,Pujian Umum
 ad28b5dd-e0b1-4055-af72-8950238ef386,Tanpa aspek khusus,2020-09-23,2020-09-01,2020,5,Positif,1,0,0,Pujian Umum
@@ -517,6 +545,7 @@ a4dc817f-e238-4b83-b36f-855fe64d4673,Kendala masuk,2020-09-14,2020-09-01,2020,1,
 dbca2de3-c77b-4244-9c6c-63fb36be4533,Error / Bug,2020-09-14,2020-09-01,2020,2,Negatif,0,1,1,Error / Bug
 96dd88ad-e5d1-4695-821f-cf0d4fc62545,Update / Versi,2020-09-14,2020-09-01,2020,1,Negatif,0,1,1,Update / Versi
 9c8ca1d7-229a-46fa-b929-374c7697a2bd,Update / Versi,2020-09-14,2020-09-01,2020,1,Negatif,0,1,1,Update / Versi
+322c8135-5afb-4a37-8163-333aacd6c28b,Penilaian positif singkat,2020-09-14,2020-09-01,2020,5,Positif,1,0,0,Lainnya
 aa8412cf-6ed8-4ea4-86bd-2eeb3e6991d5,Update / Versi,2020-09-13,2020-09-01,2020,5,Positif,1,0,1,Update / Versi
 025fb80a-73b2-45ca-9144-4d9232aa296e,Tanpa aspek khusus,2020-09-13,2020-09-01,2020,5,Positif,1,0,0,Pujian Umum
 bfa8b079-59e7-4b9b-b105-d73a67cdf2d7,Manfaat,2020-09-13,2020-09-01,2020,5,Positif,1,0,0,Pujian Umum
@@ -725,6 +754,9 @@ c444e8d4-ccbb-4cff-8721-a6d7d0292d1c,Dukungan dan saran,2019-12-05,2019-12-01,20
 89a4978b-c652-4c57-b97a-09000f64a168,Akses jarak jauh,2019-12-05,2019-12-01,2019,5,Positif,1,0,1,Pujian Umum
 eb9f6f5d-4d09-42bb-a08b-db9b5b15b985,Kemudahan Aplikasi,2019-12-02,2019-12-01,2019,5,Positif,1,0,1,Kemudahan Aplikasi
 b3dcef7b-7fe2-48ad-a15f-5e15969cb3a6,Manfaat,2019-11-28,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
+c19673bb-bcd3-4d72-b086-7d812dd62f22,Kecepatan Proses,2019-11-28,2019-11-01,2019,5,Positif,1,0,1,Kecepatan Proses
+c19673bb-bcd3-4d72-b086-7d812dd62f22,Kemudahan Aplikasi,2019-11-28,2019-11-01,2019,5,Positif,1,0,1,Kemudahan Aplikasi
+c19673bb-bcd3-4d72-b086-7d812dd62f22,Pelayanan,2019-11-28,2019-11-01,2019,5,Positif,1,0,1,Pelayanan
 44943817-9313-40cd-938a-4917a332535a,Tanpa aspek khusus,2019-11-27,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
 c688507d-55d2-4de9-b477-ea601c5f4045,Kartu Keluarga,2019-11-26,2019-11-01,2019,5,Positif,1,0,1,Kartu Keluarga
 c688507d-55d2-4de9-b477-ea601c5f4045,Kecepatan Proses,2019-11-26,2019-11-01,2019,5,Positif,1,0,1,Kecepatan Proses
@@ -745,6 +777,7 @@ eb5a26ad-0971-4650-9c34-03ced7171b21,Umpan balik campuran,2019-11-19,2019-11-01,
 ec491914-ff40-4593-aab4-3fb19f7c1cc6,Kemudahan Aplikasi,2019-11-17,2019-11-01,2019,5,Positif,1,0,1,Kemudahan Aplikasi
 ec491914-ff40-4593-aab4-3fb19f7c1cc6,Kemudahan,2019-11-17,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
 9e9bbdc3-0c5b-4912-97af-f85926bcfe21,Tanpa aspek khusus,2019-11-17,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
+591419f9-3e11-4b31-9862-2dbf2fe59377,Penilaian positif singkat,2019-11-17,2019-11-01,2019,5,Positif,1,0,1,Lainnya
 149b65a5-cee0-407b-a34d-5da566d05a00,Tanpa aspek khusus,2019-11-17,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
 55199a64-620f-414c-9e68-223c7a19318b,Kemudahan Aplikasi,2019-11-17,2019-11-01,2019,5,Positif,1,0,1,Kemudahan Aplikasi
 55199a64-620f-414c-9e68-223c7a19318b,Akses jarak jauh,2019-11-17,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
@@ -764,3 +797,6 @@ db409d86-d5b6-4699-b518-575d7dbd6c91,Umpan balik campuran,2019-11-15,2019-11-01,
 94c9bcab-3d36-4dfd-808b-d6c6bb5f239f,Tanpa aspek khusus,2019-11-12,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
 5a79ea8d-5905-4b07-88f8-969ca9e3270d,Inovasi,2019-11-12,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
 383b10a0-a9b8-40b1-952f-656d1cac4ab4,Manfaat,2019-11-11,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
+5f57c0f9-aadc-43f4-8528-3b7ec22e593c,Manfaat,2019-11-11,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
+b33a9ac4-543a-49cc-a2b4-107aff9bf2ff,Tanpa aspek khusus,2019-11-11,2019-11-01,2019,5,Positif,1,0,1,Pujian Umum
+bc884e8f-e167-4247-8534-dda780aa6cff,Penilaian positif singkat,2019-11-11,2019-11-01,2019,5,Positif,1,0,1,Lainnya
