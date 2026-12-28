@@ -230,8 +230,8 @@ f35adfdf-c3b7-4fa2-aee1-96a2a17b6fe1,Manfaat,2022-02-06,2022-02-01,2022,5,Positi
 628c5f57-3096-4d9d-9560-93f89f0c4304,Kecepatan Proses,2022-01-20,2022-01-01,2022,5,Positif,1,0,0,Kecepatan Proses
 628c5f57-3096-4d9d-9560-93f89f0c4304,Dokumen,2022-01-20,2022-01-01,2022,5,Positif,1,0,0,Dokumen
 628c5f57-3096-4d9d-9560-93f89f0c4304,Akses jarak jauh,2022-01-20,2022-01-01,2022,5,Positif,1,0,0,Pujian Umum
-247a376c-6965-4d4d-8347-94358f1f91d4,Reaksi emoji / simbol,2022-01-17,2022-01-01,2022,5,Positif,1,0,0,Lainnya
-5b3e46d6-78cd-4f8d-a856-201e05a17ee6,Reaksi emoji / simbol,2022-01-16,2022-01-01,2022,5,Positif,1,0,0,Lainnya
+247a376c-6965-4d4d-8347-94358f1f91d4,Topik tidak teridentifikasi,2022-01-17,2022-01-01,2022,5,Positif,1,0,0,Lainnya
+5b3e46d6-78cd-4f8d-a856-201e05a17ee6,Topik tidak teridentifikasi,2022-01-16,2022-01-01,2022,5,Positif,1,0,0,Lainnya
 72d79df0-6e4e-4ad1-9287-bbacbae17265,Kemudahan Aplikasi,2022-01-11,2022-01-01,2022,5,Positif,1,0,0,Kemudahan Aplikasi
 72d79df0-6e4e-4ad1-9287-bbacbae17265,Pelayanan,2022-01-11,2022-01-01,2022,5,Positif,1,0,0,Pelayanan
 72d79df0-6e4e-4ad1-9287-bbacbae17265,Kemudahan,2022-01-11,2022-01-01,2022,5,Positif,1,0,0,Pujian Umum
@@ -243,7 +243,7 @@ f4a046db-54ac-4cc8-bb4e-8856d3e8fbbb,Akses jarak jauh,2022-01-11,2022-01-01,2022
 ef1baa85-d8db-4f68-8117-93ea25656014,Tanpa aspek khusus,2022-01-03,2022-01-01,2022,5,Positif,1,0,0,Pujian Umum
 601351a3-6b6f-48bb-bfc4-5e68a40bf4cb,Manfaat,2021-12-27,2021-12-01,2021,5,Positif,1,0,0,Pujian Umum
 6b518ec6-2204-4a37-96b7-cd8245283b2d,Tanpa aspek khusus,2021-12-15,2021-12-01,2021,5,Positif,1,0,0,Pujian Umum
-a731701a-be3b-4b9a-adbd-fe20c9537673,Reaksi emoji / simbol,2021-12-15,2021-12-01,2021,1,Negatif,0,1,0,Lainnya
+a731701a-be3b-4b9a-adbd-fe20c9537673,Topik tidak teridentifikasi,2021-12-15,2021-12-01,2021,1,Negatif,0,1,0,Lainnya
 2aae72d6-637c-43b7-82c3-c9f33f4bbde0,Error / Bug,2021-12-13,2021-12-01,2021,1,Negatif,0,1,0,Error / Bug
 2aae72d6-637c-43b7-82c3-c9f33f4bbde0,Update / Versi,2021-12-13,2021-12-01,2021,1,Negatif,0,1,0,Update / Versi
 b54f12e6-4de8-4748-abfe-a6f221d3c55e,Tanpa aspek khusus,2021-12-13,2021-12-01,2021,5,Positif,1,0,0,Pujian Umum
@@ -660,7 +660,7 @@ d03ccdff-2233-4ef7-b576-2a6ca8b74d1e,Pelayanan,2020-06-11,2020-06-01,2020,5,Posi
 d03ccdff-2233-4ef7-b576-2a6ca8b74d1e,Dokumen,2020-06-11,2020-06-01,2020,5,Positif,1,0,0,Dokumen
 68282ff1-d7dd-492f-9e82-1c058ec7ae51,Manfaat,2020-06-10,2020-06-01,2020,5,Positif,1,0,0,Pujian Umum
 f905690e-5c72-4a3c-a01b-88fc9799eaff,Manfaat,2020-06-08,2020-06-01,2020,5,Positif,1,0,0,Pujian Umum
-2cae4bcd-cf43-4da7-8d32-ac565999975b,Reaksi emoji / simbol,2020-06-08,2020-06-01,2020,5,Positif,1,0,0,Lainnya
+2cae4bcd-cf43-4da7-8d32-ac565999975b,Topik tidak teridentifikasi,2020-06-08,2020-06-01,2020,5,Positif,1,0,0,Lainnya
 3cdfcc48-8726-40de-bd11-55b0608691a8,Akta Kelahiran,2020-06-08,2020-06-01,2020,5,Positif,1,0,0,Akta Kelahiran
 3cdfcc48-8726-40de-bd11-55b0608691a8,Kemudahan Aplikasi,2020-06-08,2020-06-01,2020,5,Positif,1,0,0,Kemudahan Aplikasi
 3cdfcc48-8726-40de-bd11-55b0608691a8,Kemudahan,2020-06-08,2020-06-01,2020,5,Positif,1,0,0,Pujian Umum
