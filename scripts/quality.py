@@ -63,7 +63,9 @@ def audit(folder="docs"):
     for row, item in zip(reviews, shown):
         source = row["isi_sumber"]
         normalized = normalisasi(source)
-        check(source.strip() and (normalized or "Tanpa teks") == row["isi"], "Normalisasi tidak sesuai")
+        check(source.strip() and normalized and normalized == row["isi"], "Normalisasi tidak sesuai")
+        check(normalized == normalized.lower() and "." not in normalized and "," not in normalized,
+              "Kapitalisasi atau tanda baca tidak sesuai")
         check(int(row["jumlah_kata"]) == len(normalized.split()), "Jumlah kata tidak sesuai")
         if source.startswith(("'=", "'+", "'-", "'@")):
             source = source[1:]
