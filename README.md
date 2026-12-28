@@ -64,9 +64,11 @@ Setelah terminal menampilkan `Selesai`, buka kembali pratinjau lokal atau muat u
 
 ### Pembersihan dan penyajian
 
-- Arsip menyimpan satu versi terbaru per `review_id`. Teks kosong disaring. Spasi dan Unicode dirapikan, pola surel, tautan, dan nomor panjang disamarkan. Kata, ejaan, negasi, serta emoji asli dipertahankan. Periksa ulang sebelum mengutip karena penyamaran otomatis tidak mencakup semua identitas.
+- Arsip menyimpan satu versi terbaru per `review_id`. Teks kosong disaring. Spasi dan Unicode dirapikan, pola surel, tautan, dan nomor panjang disamarkan. Kolom terakhir `isi_sumber` menyimpan teks setelah pembersihan dan penyamaran. Kolom `isi` memuat hasil normalisasi. Periksa ulang sebelum mengutip karena penyamaran otomatis tidak mencakup semua identitas.
 - `data.json` memuat `reviews` untuk seluruh arsip berteks dan `sample_reviews` untuk kompatibilitas. Audit membandingkan isi, jumlah, tanggal, sentimen dan bintang dengan CSV sebelum publikasi.
-- Pencarian mencakup teks penuh. Tabel mengelompokkan teks yang sama setelah filter tanpa membedakan kapitalisasi dan spasi berlebih. Atribut baris mengikuti ulasan terbaru dalam kelompok. Grafik menghitung ID yang berbeda, termasuk jika beberapa orang menulis hal yang sama. Jumlah penilaian Google Play berasal dari metadata aplikasi dan bisa berbeda dari jumlah komentar terarsip.
+- [Kamus normalisasi](scripts/normalisasi.py) diterapkan ulang dari teks sumber pada seluruh arsip setiap proses. Misalnya, “gk bsa di buka” menjadi “Tidak bisa dibuka”. Istilah yang belum dikenali dapat tetap menggunakan ejaan asal. Periksa **Teks sumber** sebelum mengutip. Balasan pengembang tidak dibakukan. Jalankan `python scripts/test_normalisasi.py` untuk menguji aturan.
+- Topik dan jumlah kata dihitung ulang dari `isi` sehingga riwayat frekuensi topik dapat berubah. Bintang, sentimen berbasis bintang, dan ID tidak diubah oleh normalisasi.
+- Pencarian mencakup teks sumber dan hasil normalisasi. Tabel mengelompokkan teks yang sama setelah filter tanpa membedakan kapitalisasi dan spasi berlebih. Atribut baris mengikuti ulasan terbaru dalam kelompok. Grafik menghitung ID yang berbeda, termasuk jika beberapa orang menulis hal yang sama. Jumlah penilaian Google Play berasal dari metadata aplikasi dan bisa berbeda dari jumlah komentar terarsip.
 
 **Interval 15 menit adalah jadwal pemeriksaan.** Antrean proses, waktu impor, dan penyimpanan sementara di aplikasi pelaporan dapat menambah jeda. Waktu `last_updated` di `data.json` menunjukkan waktu pembuatan ringkasan. Untuk mengetahui kapan pemeriksaan terakhir dijalankan, lihat tab **Actions**.
 

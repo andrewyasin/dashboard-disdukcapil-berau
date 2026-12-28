@@ -13,6 +13,11 @@ reviews.csv bersifat akumulatif: ulasan yang sudah pernah terambil tetap disimpa
 walaupun nanti dihapus pengguna dari Play Store.
 """
 
+if __package__:
+    from .normalisasi import normalisasi
+else:
+    from normalisasi import normalisasi
+
 import json
 import os
 from collections import Counter
@@ -29,11 +34,11 @@ KATEGORI_KEYWORDS = {
     "Akta Kelahiran": ["akta", "akte", "kelahiran", "lahir", "bayi", "anak"],
     "Kartu Keluarga": ["kk", "kartu keluarga", "anggota", "rumah tangga"],
     "Kecepatan Proses": [
-        "lama", "lambat", "cepat", "lelet", "tunggu", "antri",
+        "lama", "lambat", "cepat", "lelet", "tunggu", "antri", "antre", "mengantre",
         "proses", "menunggu", "nunggu", "instan", "segera", "kilat",
     ],
     "Kemudahan Aplikasi": [
-        "mudah", "susah", "ribet", "bingung", "sulit", "gampang",
+        "mudah", "susah", "ribet", "rumit", "bingung", "sulit", "gampang",
         "simpel", "fitur", "menu", "tampilan", "navigasi", "ux",
         "memudahkan", "mempermudah", "permudah", "dimudahkan",
     ],
@@ -45,7 +50,7 @@ KATEGORI_KEYWORDS = {
         "pelayanan", "petugas", "staff", "layanan", "respon",
         "bantuan", "admin", "cs", "customer service", "call center",
     ],
-    "Dokumen": ["dokumen", "berkas", "persyaratan", "syarat", "upload", "foto", "scan", "file"],
+    "Dokumen": ["dokumen", "berkas", "persyaratan", "syarat", "upload", "unggah", "diunggah", "foto", "scan", "file"],
     "Pujian Umum": [
         "bagus", "baik", "mantap", "keren", "membantu", "top", "hebat",
         "sangat baik", "terbaik", "solusi", "inovasi", "bermanfaat", "rekomendasi",
@@ -54,7 +59,7 @@ KATEGORI_KEYWORDS = {
         "login", "akun", "daftar", "registrasi", "kata sandi", "password",
         "gagal masuk", "susah masuk", "sulit masuk", "tidak bisa masuk",
     ],
-    "Update / Versi": ["update", "versi", "perbarui", "pembaharuan"],
+    "Update / Versi": ["update", "versi", "perbarui", "pembaharuan", "pembaruan"],
     "Keluhan Umum": [
         "jelek", "buruk", "payah", "parah", "kecewa", "receh", "tidak bagus",
         "tidak baik", "tidak puas", "becus",
@@ -227,6 +232,8 @@ def lengkapi_turunan(df: pd.DataFrame) -> pd.DataFrame:
     df["sentimen"] = df["bintang"].astype(int).apply(label_sentimen)
     for col in ["isi", "isi_balasan"]:
         df[col] = df[col].map(aman)
+    df["isi_sumber"] = df["isi"]
+    df["isi"] = df["isi_sumber"].map(normalisasi).map(aman)
     durasi = (df["tanggal_balasan"] - df["tanggal"]).dt.total_seconds() / 86400
     df["hari_balas"] = durasi.where(durasi.ge(0) & df["ada_balasan"]).round(3)
     df["kategori"] = df["isi"].apply(kategorisasi)
@@ -245,7 +252,7 @@ def lengkapi_turunan(df: pd.DataFrame) -> pd.DataFrame:
         "review_id", "tanggal", "tanggal_date", "bulan", "tahun", "bintang", "sentimen",
         "is_positif", "is_negatif", "skor_sentimen", "kategori", "isi", "jumlah_kata",
         "likes", "versi", "ada_balasan", "status_balasan", "dibalas", "negatif_dibalas",
-        "tanggal_balasan", "hari_balas", "isi_balasan",
+        "tanggal_balasan", "hari_balas", "isi_balasan", "isi_sumber",
     ]
     return df[kolom]
 
@@ -267,6 +274,8 @@ def gabung_dengan_arsip(baru: pd.DataFrame) -> pd.DataFrame:
     """Gabungkan dengan reviews.csv lama agar ulasan yang pernah terambil tidak hilang."""
     if os.path.exists(REVIEWS_CSV):
         lama = pd.read_csv(REVIEWS_CSV, encoding="utf-8-sig", keep_default_na=False, dtype={"review_id": str, "versi": str})  # tahan BOM maupun tanpa BOM
+        if "isi_sumber" in lama:
+            lama["isi"] = lama["isi_sumber"]
         lama = lama[[c for c in baru.columns if c in lama.columns]]  # hanya kolom dasar yang sama
         gabung = pd.concat([lama, baru], ignore_index=True)
         gabung["tanggal"] = pd.to_datetime(gabung["tanggal"], errors="raise", format="mixed")
@@ -372,8 +381,9 @@ def main() -> None:
         "Tidak": int((~df["ada_balasan"]).sum()),
     }
 
-    sample = df[["isi", "bintang", "tanggal", "likes", "versi", "sentimen"]].copy()
+    sample = df[["isi", "bintang", "tanggal", "likes", "versi", "sentimen", "isi_sumber"]].copy()
     sample["isi"] = sample["isi"].str.replace(r"^'(?=[=+@-])", "", regex=True)
+    sample["isi_sumber"] = sample["isi_sumber"].str.replace(r"^'(?=[=+@-])", "", regex=True)
     sample["versi"] = sample["versi"].fillna("").astype(str)
     sample["tanggal"] = sample["tanggal"].dt.strftime("%Y-%m-%dT%H:%M:%S")
     sample = sample.astype(object).where(pd.notnull(sample), None)
@@ -401,7 +411,7 @@ def main() -> None:
         "avg_bintang_per_tahun": avg_bintang_per_tahun,
         "frekuensi_kategori": freq_kategori,
         "responsivitas_developer": responsivitas,
-        "versi_topik": "2.0",
+        "versi_topik": "2.1",
         "sample_reviews": sample_reviews[:20],
         "reviews": sample_reviews,
     }

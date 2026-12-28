@@ -220,7 +220,7 @@
     <div class="pasal">
       <div class="pasal-head"><span class="pasal-num">05</span><h2>Jelajahi Semua Ulasan</h2><span class="pasal-line"></span></div>
       <div class="kartu">
-        <p style="font-size:14px;margin-bottom:14px">Teks yang sama ditampilkan sekali. Bintang, tanggal, versi, dan suka mengikuti ulasan terbaru yang sesuai filter.</p>
+        <p style="font-size:14px;margin-bottom:14px">Ejaan dan singkatan dirapikan otomatis. Cari dengan teks sumber atau hasil normalisasi. Teks yang sama setelah normalisasi ditampilkan sekali. Bintang, tanggal, versi, dan suka mengikuti ulasan terbaru yang sesuai filter.</p>
         <div class="filter-bar">
           <label>Filter:</label>
           <select id="filter-sentimen">
@@ -244,7 +244,7 @@
         <div class="tabel-wrap">
           <table>
             <thead>
-              <tr><th>Sentimen</th><th>Isi Ulasan</th><th>Bintang</th><th>Suka</th><th>Tanggal</th><th>Versi</th></tr>
+              <tr><th>Sentimen</th><th>Isi Ulasan (Dibakukan)</th><th>Bintang</th><th>Suka</th><th>Tanggal</th><th>Versi</th></tr>
             </thead>
             <tbody id="tabel-review"></tbody>
           </table>
@@ -489,7 +489,7 @@ function render(data){
         <span class="dot ${jenis}"></span>
         ${jenis==='pos' ? 'Apresiasi Terpilih' : 'Keluhan Terpilih'} · ${r.likes||0} suka
       </div>
-      <div class="isi">"${plain(r.isi || r.content)}"</div>
+      <div class="isi">${plain(r.isi || r.content)}</div>
       <div class="meta">${'★'.repeat(r.bintang)}${'☆'.repeat(5-r.bintang)} · ${formatTanggal(r.tanggal)}</div>
     </div>`;
   hlGrid.innerHTML = hlKartu(topPos,'pos') + hlKartu(topNeg,'neg');
@@ -512,7 +512,7 @@ function getFiltered(){
     const kelas = r.bintang >= 4 ? 'positif' : r.bintang === 3 ? 'netral' : 'negatif';
     if(sent    && kelas    !== sent)         return false;
     if(bintang && r.bintang != bintang)      return false;
-    if(cari    && !(r.isi||r.content||'').toLowerCase().includes(cari)) return false;
+    if(cari && ![r.isi, r.isi_sumber].some(s => (s || '').toLowerCase().includes(cari))) return false;
     return true;
   });
 }
@@ -542,7 +542,9 @@ function renderTabel(){
   tbody.innerHTML = tampil.map(r => {
     const kelas    = r.bintang >= 4 ? 'positif' : r.bintang === 3 ? 'netral' : 'negatif';
     const isiRaw   = r.isi || r.content || '';
-    const isi = plain(isiRaw) + (r.count > 1 ? `<br><small><strong>${r.count} ulasan</strong> dengan teks ini</small>` : '');
+    const sumber = r.isi_sumber && r.isi_sumber !== isiRaw
+      ? `<details style="margin-top:6px"><summary style="cursor:pointer;color:var(--sawah-green)">Teks sumber</summary>${plain(r.isi_sumber)}</details>` : '';
+    const isi = plain(isiRaw) + sumber + (r.count > 1 ? `<br><small><strong>${r.count} ulasan</strong> dengan teks ini</small>` : '');
     const likesKls = (r.likes||0) >= 5 ? 'tinggi' : '';
     return `<tr>
       <td style="white-space:nowrap;font-size:12.5px">${plain(r.sentimen || kelas)}</td>
