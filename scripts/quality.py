@@ -62,7 +62,9 @@ def audit(folder="docs"):
     check(len(shown) == n, "Arsip web tidak lengkap")
     for row, item in zip(reviews, shown):
         source = row["isi_sumber"]
-        check(source.strip() and normalisasi(source) == row["isi"], "Normalisasi tidak sesuai")
+        normalized = normalisasi(source)
+        check(source.strip() and (normalized or "Tanpa teks") == row["isi"], "Normalisasi tidak sesuai")
+        check(int(row["jumlah_kata"]) == len(normalized.split()), "Jumlah kata tidak sesuai")
         if source.startswith(("'=", "'+", "'-", "'@")):
             source = source[1:]
         check(source == item["isi_sumber"], "Teks sumber berbeda")
