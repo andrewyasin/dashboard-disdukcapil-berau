@@ -238,6 +238,8 @@ def lengkapi_turunan(df: pd.DataFrame) -> pd.DataFrame:
     df["hari_balas"] = durasi.where(durasi.ge(0) & df["ada_balasan"]).round(3)
     df["kategori"] = df["isi"].apply(kategorisasi)
     df["jumlah_kata"] = df["isi"].fillna("").str.split().str.len()
+    # Label tampilan saja. Ulasan tanpa kata tetap menyumbang rating.
+    df.loc[df["jumlah_kata"].eq(0), "isi"] = "Tanpa teks"
     df["tahun"] = df["tanggal"].dt.year
     # Kolom ramah Looker Studio: tanggal murni, awal bulan, dan penanda numerik 1/0
     df["tanggal_date"] = df["tanggal"].dt.strftime("%Y-%m-%d")
@@ -296,6 +298,10 @@ def cek_normalisasi() -> None:
         ("bujuran kubarri", "Benar-benar kuberi"),
         ("token via SMS", "OTP via SMS"),
         ("reset token", "Reset token"),
+        ("👍🏻🙏🏽🤦‍♀️", ""),
+        ("Bagus👍sekali!!! 😊", "Bagus sekali!"),
+        ("Versi 4.0.0 👍", "Versi 4.0.0"),
+        ("Portal :) ❤️", "Portal"),
         ("tidak ngotak", "Tidak pakai otak"),
     ):
         if normalisasi(sumber) != hasil or normalisasi(hasil) != hasil:
