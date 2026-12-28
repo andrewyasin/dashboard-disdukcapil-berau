@@ -286,7 +286,24 @@ def gabung_dengan_arsip(baru: pd.DataFrame) -> pd.DataFrame:
     return gabung.sort_values(["tanggal", "review_id"], ascending=[False, True]).reset_index(drop=True)
 
 
+def cek_normalisasi() -> None:
+    # Cegah publikasi jika padanan utama atau batas kata berubah.
+    for sumber, hasil in (
+        ("pelayanan calik", "Pelayanan Disdukcapil"),
+        ("disduk capil", "Disdukcapil"),
+        ("dangkita", "Kalian"),
+        ("fortal pengaduan", "Portal pengaduan"),
+        ("bujuran kubarri", "Benar-benar kuberi"),
+        ("token via SMS", "OTP via SMS"),
+        ("reset token", "Reset token"),
+        ("tidak ngotak", "Tidak pakai otak"),
+    ):
+        if normalisasi(sumber) != hasil or normalisasi(hasil) != hasil:
+            raise ValueError(f"Periksa normalisasi: {sumber!r}")
+
+
 def main() -> None:
+    cek_normalisasi()
     from google_play_scraper import Sort, app, reviews  # impor di sini agar fungsi lain bisa diuji offline
 
     now_wita = datetime.now(WITA)
