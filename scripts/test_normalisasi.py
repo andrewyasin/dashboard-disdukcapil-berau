@@ -6,19 +6,22 @@ from normalisasi import normalisasi
 class NormalisasiTest(unittest.TestCase):
     def test_ulasan(self):
         for sumber, hasil in [
-            ("apk nya gk bsa di buka", "Aplikasinya tidak bisa dibuka"),
-            ("blm ada respon 😔", "Belum ada respons"),
+            ("Aq, bantu donk.", "saya bantu"),
+            ("donk.,", ""),
+            ("aqidah", "aqidah"),
+            ("apk nya gk bsa di buka", "aplikasinya tidak bisa dibuka"),
+            ("blm ada respon 😔", "belum ada respons"),
             ("🤦‍♀️👍🏻", ""),
-            ("Bagus😍sekali!!!", "Bagus sekali!"),
-            ("#Berau ❤️", "Berau"),
-            ("NIK dan KK [disamarkan]", "NIK dan KK [disamarkan]"),
-            ("tak coba login", "Tak coba login"),
-            ("g bisa login", "Tidak bisa login"),
-            ("terimakasih disdukcapil berau", "Terima kasih Disdukcapil Berau"),
-            ("bukan yg ini", "Bukan yang ini"),
-            ("KTP 1.2.3", "KTP 1.2.3"),
-            ("iPhone", "iPhone"),
-            ("e-KTP", "e-KTP"),
+            ("Bagus😍sekali!!!", "bagus sekali!"),
+            ("#Berau ❤️", "berau"),
+            ("NIK dan KK [disamarkan]", "nik dan kk [disamarkan]"),
+            ("tak coba login", "tak coba login"),
+            ("g bisa login", "tidak bisa login"),
+            ("terimakasih disdukcapil berau", "terima kasih disdukcapil berau"),
+            ("bukan yg ini", "bukan yang ini"),
+            ("KTP 1.2.3", "ktp 1 2 3"),
+            ("iPhone", "iphone"),
+            ("e-KTP", "e-ktp"),
         ]:
             with self.subTest(sumber=sumber):
                 self.assertEqual(normalisasi(sumber), hasil)
