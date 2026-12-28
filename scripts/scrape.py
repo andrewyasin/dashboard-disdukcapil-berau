@@ -384,6 +384,11 @@ def main() -> None:
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2, allow_nan=False)
 
+    if __package__:
+        from .quality import run
+    else:
+        from quality import run
+    run()
     print(f"Selesai. Ditulis: {OUTPUT_PATH}, {REVIEWS_CSV}, {KATEGORI_CSV}, {KATEGORI_LENGKAP_CSV}")
 
 
