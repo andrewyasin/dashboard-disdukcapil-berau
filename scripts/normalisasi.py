@@ -33,6 +33,7 @@ tetapi:tp tpi tapi
 dengan:dgn dgan
 dari:dri
 saya:sy sya aq
+lelah:cape
 saja:aja aj ajj
 sangat:sgt sngt sngat sangt sgat sangatt sangat2
 sekali:skali sakali bgt banget bangett
