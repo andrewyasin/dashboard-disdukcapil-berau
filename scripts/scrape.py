@@ -238,8 +238,8 @@ def lengkapi_turunan(df: pd.DataFrame) -> pd.DataFrame:
     df["hari_balas"] = durasi.where(durasi.ge(0) & df["ada_balasan"]).round(3)
     df["kategori"] = df["isi"].apply(kategorisasi)
     df["jumlah_kata"] = df["isi"].fillna("").str.split().str.len()
-    # Label tampilan saja. Ulasan tanpa kata tetap menyumbang rating.
-    df.loc[df["jumlah_kata"].eq(0), "isi"] = "Tanpa teks"
+    # Saring sebelum menghitung seluruh metrik, termasuk bintang dan topik.
+    df = df.loc[df["jumlah_kata"].gt(0)].copy()
     df["tahun"] = df["tanggal"].dt.year
     # Kolom ramah Looker Studio: tanggal murni, awal bulan, dan penanda numerik 1/0
     df["tanggal_date"] = df["tanggal"].dt.strftime("%Y-%m-%d")
@@ -274,10 +274,12 @@ def tabel_kategori_lengkap(df: pd.DataFrame) -> pd.DataFrame:
 
 def gabung_dengan_arsip(baru: pd.DataFrame) -> pd.DataFrame:
     """Gabungkan dengan reviews.csv lama agar ulasan yang pernah terambil tidak hilang."""
+    arsip_berteks = set()
     if os.path.exists(REVIEWS_CSV):
         lama = pd.read_csv(REVIEWS_CSV, encoding="utf-8-sig", keep_default_na=False, dtype={"review_id": str, "versi": str})  # tahan BOM maupun tanpa BOM
         if "isi_sumber" in lama:
             lama["isi"] = lama["isi_sumber"]
+        arsip_berteks = set(lama.loc[lama["isi"].map(normalisasi).ne(""), "review_id"])
         lama = lama[[c for c in baru.columns if c in lama.columns]]  # hanya kolom dasar yang sama
         gabung = pd.concat([lama, baru], ignore_index=True)
         gabung["tanggal"] = pd.to_datetime(gabung["tanggal"], errors="raise", format="mixed")
@@ -285,26 +287,30 @@ def gabung_dengan_arsip(baru: pd.DataFrame) -> pd.DataFrame:
     else:
         gabung = baru
     gabung = lengkapi_turunan(gabung)
+    if gabung.empty or arsip_berteks.difference(gabung["review_id"]):
+        raise ValueError("Arsip ulasan berteks tidak lengkap")
     return gabung.sort_values(["tanggal", "review_id"], ascending=[False, True]).reset_index(drop=True)
 
 
 def cek_normalisasi() -> None:
     # Cegah publikasi jika padanan utama atau batas kata berubah.
     for sumber, hasil in (
-        ("pelayanan calik", "Pelayanan Disdukcapil"),
-        ("disduk capil", "Disdukcapil"),
-        ("dangkita", "Kalian"),
-        ("fortal pengaduan", "Portal pengaduan"),
-        ("bujuran kubarri", "Benar-benar kuberi"),
-        ("token via SMS", "OTP via SMS"),
-        ("reset token", "Reset token"),
+        ("Aq, bantu donk.", "saya bantu"),
+        ("DONK.,", ""),
+        ("pelayanan calik", "pelayanan disdukcapil"),
+        ("disduk capil", "disdukcapil"),
+        ("dangkita", "kalian"),
+        ("fortal pengaduan", "portal pengaduan"),
+        ("bujuran kubarri", "benar-benar kuberi"),
+        ("token via SMS", "otp via sms"),
+        ("reset token", "reset token"),
         ("👍🏻🙏🏽🤦‍♀️", ""),
         ("⭐️⭐️⭐️", ""),
-        ("#Berau 👍", "Berau"),
-        ("Bagus👍sekali!!! 😊", "Bagus sekali!"),
-        ("Versi 4.0.0 👍", "Versi 4.0.0"),
-        ("Portal :) ❤️", "Portal"),
-        ("tidak ngotak", "Tidak pakai otak"),
+        ("#Berau 👍", "berau"),
+        ("Bagus👍sekali!!! 😊", "bagus sekali!"),
+        ("Versi 4.0.0 👍", "versi 4 0 0"),
+        ("Portal :) ❤️", "portal"),
+        ("tidak ngotak", "tidak pakai otak"),
     ):
         if normalisasi(sumber) != hasil or normalisasi(hasil) != hasil:
             raise ValueError(f"Periksa normalisasi: {sumber!r}")
@@ -444,7 +450,8 @@ def main() -> None:
     if os.path.exists(OUTPUT_PATH):
         with open(OUTPUT_PATH, encoding="utf-8") as f:
             prev = json.load(f)
-        if total_n < prev["total_review"]:
+        kosong = sum(not normalisasi(item.get("isi_sumber", item["isi"])) for item in prev.get("reviews", []))
+        if total_n < prev["total_review"] - kosong:
             raise ValueError("Jumlah arsip turun")
         if all(prev.get(k) == v for k, v in output.items() if k != "last_updated") and prev.get("last_updated", "")[:10] == now_wita.date().isoformat():
             output["last_updated"] = prev["last_updated"]
