@@ -295,6 +295,8 @@ def gabung_dengan_arsip(baru: pd.DataFrame) -> pd.DataFrame:
 def cek_normalisasi() -> None:
     # Cegah publikasi jika padanan utama atau batas kata berubah.
     for sumber, hasil in (
+        ("Aq cape", "saya lelah"),
+        ("tidak membuat cape antre", "tidak membuat lelah antre"),
         ("Aq, bantu donk.", "saya bantu"),
         ("DONK.,", ""),
         ("pelayanan calik", "pelayanan disdukcapil"),
