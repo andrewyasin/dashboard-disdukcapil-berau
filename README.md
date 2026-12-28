@@ -60,7 +60,13 @@ Setelah terminal menampilkan `Selesai`, buka kembali pratinjau lokal atau muat u
 
 ### Otomatis di GitHub
 
-[Workflow Scrape ulasan berkala](.github/workflows/update.yml) menjadwalkan pemeriksaan pada menit ke-07, 22, 37, dan 52 setiap jam. Skrip biasanya meminta hingga 100 ulasan terbaru. Pada pukul 02.00–02.59 WITA dan saat dijalankan manual, skrip meminta hingga 1.000 ulasan. Hasilnya digabungkan dengan arsip berdasarkan `review_id`.
+[Workflow Scrape ulasan berkala](.github/workflows/update.yml) menjadwalkan pemeriksaan pada menit ke-07, 22, 37, dan 52 setiap jam. Skrip biasanya meminta hingga 100 ulasan terbaru. Pada pukul 02.00–02.59 WITA dan saat dijalankan manual, skrip meminta hingga 1.000 ulasan per kueri. Pemindaian lengkap memakai bahasa Indonesia dan Inggris untuk wilayah Indonesia, urutan terbaru dan paling relevan, serta pencarian terbaru per bintang 1–5. Periksa log untuk kegagalan kueri tambahan. Cakupan publik dapat berubah dan tidak menjamin seluruh ulasan tersedia.
+
+### Pembersihan dan penyajian
+
+- Arsip menyimpan satu versi terbaru per `review_id`. Teks kosong disaring. Spasi dan Unicode dirapikan, pola surel, tautan, dan nomor panjang disamarkan. Kata, ejaan, negasi, serta emoji asli dipertahankan. Periksa ulang sebelum mengutip karena penyamaran otomatis tidak mencakup semua identitas.
+- `data.json` memuat `reviews` untuk seluruh arsip berteks dan `sample_reviews` untuk kompatibilitas. Audit membandingkan isi, jumlah, tanggal, sentimen dan bintang dengan CSV sebelum publikasi.
+- Pencarian mencakup teks penuh. Tabel mengelompokkan teks yang sama setelah filter tanpa membedakan kapitalisasi dan spasi berlebih. Atribut baris mengikuti ulasan terbaru dalam kelompok. Grafik menghitung ID yang berbeda, termasuk jika beberapa orang menulis hal yang sama. Jumlah penilaian Google Play berasal dari metadata aplikasi dan bisa berbeda dari jumlah komentar terarsip.
 
 **Interval 15 menit adalah jadwal pemeriksaan.** Antrean proses, waktu impor, dan penyimpanan sementara di aplikasi pelaporan dapat menambah jeda. Waktu `last_updated` di `data.json` menunjukkan waktu pembuatan ringkasan. Untuk mengetahui kapan pemeriksaan terakhir dijalankan, lihat tab **Actions**.
 

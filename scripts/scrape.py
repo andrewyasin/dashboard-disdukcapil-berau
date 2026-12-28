@@ -3,7 +3,7 @@ Scraping ulasan aplikasi Disdukcapil Berau dari Google Play Store.
 Dijalankan otomatis berkala oleh GitHub Actions.
 
 Output (semua di folder docs/):
-  - data.json            : agregat untuk dashboard web (skema TIDAK berubah)
+  - data.json            : agregat untuk dashboard web dan seluruh ulasan bersih
   - reviews.csv          : SEMUA ulasan, satu baris per ulasan (untuk Power BI)
   - review_kategori.csv  : tabel jembatan ulasan -> kategori (satu ulasan bisa banyak kategori)
   - kategori_lengkap.csv : sama, tetapi membawa atribut ulasan (untuk Looker Studio)
@@ -155,8 +155,11 @@ def rincian(induk, isi, rating):
 def aman(teks):
     if not isinstance(teks, str):
         return teks
+    teks = unicodedata.normalize("NFC", teks)
+    teks = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f\u200b\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]", "", teks)
     teks = re.sub(r"\s+", " ", teks).strip()
-    teks = re.sub(r"(?i)[\w.+-]+@[\w.-]+|https?://\S+|(?:\+?\d[\s().-]*){8,}", "[disamarkan] ", teks).strip()
+    teks = re.sub(r"(?i)[\w.+-]+@[\w.-]+|(?:https?://|www\.)\S+|(?:\+?\d[\s().-]*){8,}", "[disamarkan] ", teks).strip()
+    teks = " ".join(teks.split())
     return "'" + teks if teks.startswith(("=", "+", "-", "@")) else teks
 
 
@@ -263,10 +266,11 @@ def tabel_kategori_lengkap(df: pd.DataFrame) -> pd.DataFrame:
 def gabung_dengan_arsip(baru: pd.DataFrame) -> pd.DataFrame:
     """Gabungkan dengan reviews.csv lama agar ulasan yang pernah terambil tidak hilang."""
     if os.path.exists(REVIEWS_CSV):
-        lama = pd.read_csv(REVIEWS_CSV, encoding="utf-8-sig")  # tahan BOM maupun tanpa BOM
+        lama = pd.read_csv(REVIEWS_CSV, encoding="utf-8-sig", keep_default_na=False, dtype={"review_id": str, "versi": str})  # tahan BOM maupun tanpa BOM
         lama = lama[[c for c in baru.columns if c in lama.columns]]  # hanya kolom dasar yang sama
         gabung = pd.concat([lama, baru], ignore_index=True)
-        gabung = gabung.drop_duplicates(subset=["review_id"], keep="last")  # data terbaru menang
+        gabung["tanggal"] = pd.to_datetime(gabung["tanggal"], errors="raise", format="mixed")
+        gabung = gabung.sort_values("tanggal", kind="stable").drop_duplicates("review_id", keep="last")
     else:
         gabung = baru
     gabung = lengkapi_turunan(gabung)
@@ -285,17 +289,42 @@ def main() -> None:
             info = json.load(f)["app_info"]
     else:
         info = app(APP_ID, lang="id", country="id")
+    # Pengambilan rutin tetap ringan. Pemindaian lengkap juga mencari
+    # komentar lama yang tidak muncul pada urutan terbaru berbahasa Indonesia.
     result, _ = reviews(
         APP_ID, lang="id", country="id", sort=Sort.NEWEST,
         count=MAX_REVIEWS, filter_score_with=None,
     )
+    if not result:
+        raise ValueError("Pengambilan utama kosong")
+    if MAX_REVIEWS > 100:
+        import time
+        seen = {r["reviewId"] for r in result}
+        queries = [("en", Sort.NEWEST, None)]
+        for lang in ("id", "en"):
+            queries.append((lang, Sort.MOST_RELEVANT, None))
+            queries.extend((lang, Sort.NEWEST, b) for b in range(1, 6))
+        for lang, order, stars in queries:
+            time.sleep(1)
+            try:
+                extra, _ = reviews(APP_ID, lang=lang, country="id", sort=order,
+                                   count=MAX_REVIEWS, filter_score_with=stars)
+            except Exception as err:
+                print(f"::warning::Permintaan tambahan {lang}/{order}/{stars}: {type(err).__name__}")
+                continue
+            ids = {r["reviewId"] for r in extra}
+            print(f"{lang}/{order}/{stars}: {len(extra)} baris, {len(ids - seen)} ID tambahan")
+            seen.update(ids)
+            result.extend(extra)
     mentah = pd.DataFrame(result)
     print(f"Berhasil mengambil {len(mentah)} review mentah")
 
     if mentah.empty or "reviewId" not in mentah:
         raise ValueError("Google Play tidak memberikan data. Arsip dipertahankan.")
-    mentah = mentah.drop_duplicates(subset=["reviewId"])
-    mentah = mentah[mentah["content"].notna() & (mentah["content"].str.strip() != "")]
+    mentah["content"] = mentah["content"].map(aman)
+    mentah = mentah[mentah["content"].fillna("").ne("")]
+    mentah = mentah.sort_values("at", ascending=False, kind="stable").drop_duplicates("reviewId")
+    print(f"{len(mentah)} ID berteks setelah pembersihan")
 
     # ── Tabel ulasan (akumulatif) + tabel jembatan kategori ───────────────
     if mentah.empty:
@@ -343,8 +372,10 @@ def main() -> None:
         "Tidak": int((~df["ada_balasan"]).sum()),
     }
 
-    sample = df.head(20)[["isi", "bintang", "tanggal", "likes", "versi"]].copy()
-    sample["tanggal"] = sample["tanggal"].astype(str)
+    sample = df[["isi", "bintang", "tanggal", "likes", "versi", "sentimen"]].copy()
+    sample["isi"] = sample["isi"].str.replace(r"^'(?=[=+@-])", "", regex=True)
+    sample["versi"] = sample["versi"].fillna("").astype(str)
+    sample["tanggal"] = sample["tanggal"].dt.strftime("%Y-%m-%dT%H:%M:%S")
     sample = sample.astype(object).where(pd.notnull(sample), None)
     sample_reviews = sample.rename(columns={"isi": "isi"}).to_dict(orient="records")
 
@@ -371,7 +402,8 @@ def main() -> None:
         "frekuensi_kategori": freq_kategori,
         "responsivitas_developer": responsivitas,
         "versi_topik": "2.0",
-        "sample_reviews": sample_reviews,
+        "sample_reviews": sample_reviews[:20],
+        "reviews": sample_reviews,
     }
     output = sanitize_for_json(output)
     if os.path.exists(OUTPUT_PATH):
