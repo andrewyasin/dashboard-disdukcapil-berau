@@ -299,6 +299,8 @@ def cek_normalisasi() -> None:
         ("token via SMS", "OTP via SMS"),
         ("reset token", "Reset token"),
         ("👍🏻🙏🏽🤦‍♀️", ""),
+        ("⭐️⭐️⭐️", ""),
+        ("#Berau 👍", "Berau"),
         ("Bagus👍sekali!!! 😊", "Bagus sekali!"),
         ("Versi 4.0.0 👍", "Versi 4.0.0"),
         ("Portal :) ❤️", "Portal"),
