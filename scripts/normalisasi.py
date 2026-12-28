@@ -236,10 +236,26 @@ def token(match):
     return out
 
 
+# Pertahankan huruf semua bahasa, angka, tanda baca dan simbol bermakna.
+_HIASAN = re.compile(
+    r"[0-9#*]\ufe0f?\u20e3|(?<!\w)[:;=][-^']?[)(DPp/](?!\w)|<3(?!\d)|"
+    r"[\U0001f000-\U0001faff\U000e0020-\U000e007f"
+    r"\u2190-\u21ff\u2300-\u23ff\u2500-\u27ff\u2b00-\u2bff"
+    r"\u200b-\u200d\u20e3\ufe0e\ufe0f\u00a9\u00ae\u2122\u2022*_#]+"
+)
+
+
+def bersihkan_hiasan(s):
+    s = _HIASAN.sub(" ", s)
+    s = re.sub(r"([!?.,;:])\1+", r"\1", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s if any(c.isalnum() for c in s) else ""
+
+
 def normalisasi(teks):
     if not isinstance(teks, str):
         return teks
-    s = unicodedata.normalize("NFC", teks)
+    s = bersihkan_hiasan(unicodedata.normalize("NFC", teks))
     if teks.isupper() and len(teks.split()) >= 4:
         s = re.sub(r"\b[A-Z]{4,}\b", lambda m: m[0].lower(), s)
     s = re.sub(r"[𝘈-𝙯]+", lambda m: unicodedata.normalize("NFKC", m[0]), s)
