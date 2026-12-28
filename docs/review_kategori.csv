@@ -10,7 +10,9 @@ review_id,kategori
 8a678e3f-c5c7-4991-ac9b-6ef7631057ee,Kemudahan Aplikasi
 8a678e3f-c5c7-4991-ac9b-6ef7631057ee,Pelayanan
 fbe112b6-7d01-4098-8cf7-ce885afc3906,Pujian Umum
+93792fcd-6de6-4832-bb35-2096338efcb2,Error / Bug
 93792fcd-6de6-4832-bb35-2096338efcb2,Keluhan Umum
+0f6f503c-024f-4bc1-a466-599a986bf52e,Kecepatan Proses
 0f6f503c-024f-4bc1-a466-599a986bf52e,Pelayanan
 0f6f503c-024f-4bc1-a466-599a986bf52e,Pujian Umum
 7d5972af-f84c-4700-ba95-61a111729506,Pujian Umum
@@ -62,7 +64,7 @@ c3e595c5-5c4d-49a4-ac9f-8ddcd123a93b,Pujian Umum
 78014f2f-c179-4bb7-bc50-fb7d0ab884d0,Kecepatan Proses
 78014f2f-c179-4bb7-bc50-fb7d0ab884d0,Pelayanan
 78014f2f-c179-4bb7-bc50-fb7d0ab884d0,Pujian Umum
-448a3542-3d75-488d-adc1-41ec61261bed,Lainnya
+448a3542-3d75-488d-adc1-41ec61261bed,Error / Bug
 b3742ac0-f830-4b3c-85f6-557d400f347e,KTP / e-KTP
 e33960a8-8659-4208-97ca-81d799c18a3f,Pujian Umum
 8907bb69-1fd0-4be6-a07f-e8d50cdabaf0,Kecepatan Proses
@@ -77,13 +79,14 @@ dadbed03-3221-4e34-ac9e-b5cc8de6a1fe,Pelayanan
 6358fac8-cea7-4a1a-a5d5-f4581ba2d208,Keluhan Umum
 86e384d1-bd56-4025-9c7a-881c8a237c8e,Lainnya
 76f39fcd-5a1b-4e1a-9bbe-6c6ac0a01320,Kecepatan Proses
+76f39fcd-5a1b-4e1a-9bbe-6c6ac0a01320,Kemudahan Aplikasi
 76f39fcd-5a1b-4e1a-9bbe-6c6ac0a01320,Login / Akun
 8f9d9016-c992-4d08-bd90-1b23f6b47e4e,Akta Kelahiran
 0ab6e9e3-1567-4f5b-9a4e-3aec802a7048,Kecepatan Proses
 d6485f23-8d19-4a15-866b-60aa6a99525c,Kecepatan Proses
 9136f3e9-f9b8-4a6a-a272-8482112731ed,Pujian Umum
 9f57f04f-e6e6-4b96-97fc-79ec505165ba,Pujian Umum
-a522845f-2dba-4239-bf50-070c4e532423,Lainnya
+a522845f-2dba-4239-bf50-070c4e532423,Error / Bug
 0592d9e6-c952-4499-a1b5-274f61502931,Pujian Umum
 c86235be-0d53-469a-86ef-a82be9308f58,Kecepatan Proses
 c86235be-0d53-469a-86ef-a82be9308f58,Kemudahan Aplikasi
@@ -103,9 +106,9 @@ a96a51be-7aed-4ae8-bb8e-97415c91226e,KTP / e-KTP
 a96a51be-7aed-4ae8-bb8e-97415c91226e,Kartu Keluarga
 a96a51be-7aed-4ae8-bb8e-97415c91226e,Kemudahan Aplikasi
 c667a736-0639-41d5-a0ec-f33079dbea59,Pujian Umum
-56e36582-d0d9-41a2-b0b8-b28f04eb7251,Lainnya
+56e36582-d0d9-41a2-b0b8-b28f04eb7251,Pujian Umum
 07966898-a4ae-4884-bc8b-f59e43a7e789,Lainnya
-6587eff6-1b1a-4778-82ad-21b13cdb5f5b,Lainnya
+6587eff6-1b1a-4778-82ad-21b13cdb5f5b,Error / Bug
 56b72dc6-a097-4838-a9a2-3e2da5086605,Pujian Umum
 ef0f369f-05f3-425f-b908-f5c00f19d978,Lainnya
 3dfdc1ab-3617-4028-b575-32e9efaff006,Pujian Umum
@@ -123,6 +126,7 @@ f3d76611-f05d-41d5-b49e-cd9c3300a648,KTP / e-KTP
 f3d76611-f05d-41d5-b49e-cd9c3300a648,Error / Bug
 f3d76611-f05d-41d5-b49e-cd9c3300a648,Pujian Umum
 f3d76611-f05d-41d5-b49e-cd9c3300a648,Login / Akun
+03485060-724e-45cf-8da1-a7dda4c6267d,Error / Bug
 03485060-724e-45cf-8da1-a7dda4c6267d,Login / Akun
 4926ca6e-240d-4b83-9d8e-3d8ad5572fa1,Pujian Umum
 b4931cf1-0675-40bc-b31d-24fd41aa240d,Lainnya
@@ -138,21 +142,22 @@ e3da03b1-dc0b-419c-a416-d81ecc97d7d4,Error / Bug
 7e9c6e45-8b08-4457-b3e1-84b259697c12,Login / Akun
 99cadb0d-920c-449d-89f2-6dc819023d0f,Pujian Umum
 30c77c00-5c0c-409d-8048-1d1f1ec82f50,Kemudahan Aplikasi
-66f146ff-c487-4b8c-bc63-58270d5c7d6e,Lainnya
+66f146ff-c487-4b8c-bc63-58270d5c7d6e,Kemudahan Aplikasi
 4ef8423b-8f37-4922-b542-1a412740ba51,Pujian Umum
 0f4e9c12-2b82-4042-ba1b-28d8b71068f0,Lainnya
-bdc94d9f-79bf-416a-bc6a-e860366bdd33,Lainnya
+bdc94d9f-79bf-416a-bc6a-e860366bdd33,Pujian Umum
 6b6c281a-f45f-4527-b6c4-d8d053c022ab,Error / Bug
 6b6c281a-f45f-4527-b6c4-d8d053c022ab,Login / Akun
 09ddbc8b-3d8d-45d1-b46a-b88a96309d38,Dokumen
 2f27b1eb-379d-42c0-b7de-764b80ecd090,Kecepatan Proses
+2f27b1eb-379d-42c0-b7de-764b80ecd090,Kemudahan Aplikasi
 2f27b1eb-379d-42c0-b7de-764b80ecd090,Pelayanan
 2f27b1eb-379d-42c0-b7de-764b80ecd090,Pujian Umum
 2f27b1eb-379d-42c0-b7de-764b80ecd090,Login / Akun
 fc0f4ef7-cdfc-4cb4-b2b7-c57181ba7000,Pujian Umum
 88fe00c9-a5de-4d23-b2e3-e4a46fa91d03,Pujian Umum
 ec2d8e0a-e534-41b5-962f-219bb5e063f0,Pujian Umum
-56d610a0-bba3-4f8d-aab2-b9a15890b492,Lainnya
+56d610a0-bba3-4f8d-aab2-b9a15890b492,Pujian Umum
 7aabed32-de97-4b8d-baf5-4a3a2aedfe55,Akta Kelahiran
 9e8088d0-7acd-4e20-bb74-77cbd496a439,Lainnya
 088d0212-e7e7-49d6-9f46-2f54c67d9a7c,Kecepatan Proses
@@ -174,6 +179,7 @@ ce687de6-36f6-4e38-a7d5-fa0b3166ecfc,Login / Akun
 9bbbb5e0-94f2-4a80-acf0-4651293a9539,Lainnya
 775ee9c5-8c76-4f02-9916-f28bea8b6357,Pujian Umum
 c95a4f5d-cc66-42b5-bfbf-348913645224,Pelayanan
+c95a4f5d-cc66-42b5-bfbf-348913645224,Pujian Umum
 a53b870f-223e-4bf4-98df-966c7fc99697,Pelayanan
 a53b870f-223e-4bf4-98df-966c7fc99697,Pujian Umum
 a52973c0-05b4-4b2a-98c3-80b26558210e,Lainnya
@@ -201,10 +207,11 @@ b8065aef-cb6e-43c5-9ee2-1919ceff17e8,Pujian Umum
 1bd1407d-f765-42d8-9b05-92cc5cb24746,Kecepatan Proses
 1bd1407d-f765-42d8-9b05-92cc5cb24746,Pujian Umum
 a8dcfc5f-1f52-43bb-a21e-b4b6bb5fc969,Dokumen
-a8dcfc5f-1f52-43bb-a21e-b4b6bb5fc969,Update / Versi
 e16061d0-e0af-4b81-8783-487bef2192f8,Pujian Umum
+a8430a4f-de40-406c-bd9d-3cd70805636f,Error / Bug
 a8430a4f-de40-406c-bd9d-3cd70805636f,Login / Akun
 99f6acd8-6e05-427e-bd9d-5e451321eb56,Pujian Umum
+e0ad658f-0fcc-44ab-ba1b-6a285f73e865,Kecepatan Proses
 e0ad658f-0fcc-44ab-ba1b-6a285f73e865,Dokumen
 e0ad658f-0fcc-44ab-ba1b-6a285f73e865,Pujian Umum
 bed7d1fc-bcb8-4ede-885e-8a6cc0a44e84,Kemudahan Aplikasi
@@ -242,12 +249,15 @@ a731701a-be3b-4b9a-adbd-fe20c9537673,Lainnya
 b54f12e6-4de8-4748-abfe-a6f221d3c55e,Pujian Umum
 58f7372f-5bc3-4079-85dc-9b36831e85cc,Kecepatan Proses
 58f7372f-5bc3-4079-85dc-9b36831e85cc,Kemudahan Aplikasi
+58f7372f-5bc3-4079-85dc-9b36831e85cc,Pelayanan
 4ba5d4bc-c8be-4bfb-b38d-4a96059e5f56,Lainnya
 76b45a5d-0b91-4a98-9b27-1ec7dbd9e9d6,Kecepatan Proses
 76b45a5d-0b91-4a98-9b27-1ec7dbd9e9d6,Login / Akun
 cff71fa1-3c44-4710-b79e-b830e36fc4cb,Kemudahan Aplikasi
 cff71fa1-3c44-4710-b79e-b830e36fc4cb,Pujian Umum
+d8c7bc67-602f-44e4-9466-2289a825e7c3,Error / Bug
 d8c7bc67-602f-44e4-9466-2289a825e7c3,Login / Akun
+41af681d-167f-474f-a3bf-d7a2a1a5a039,Error / Bug
 41af681d-167f-474f-a3bf-d7a2a1a5a039,Login / Akun
 69ecbf04-9a47-4b60-b9e2-9dd482172ef2,Kecepatan Proses
 69ecbf04-9a47-4b60-b9e2-9dd482172ef2,Pelayanan
@@ -271,7 +281,7 @@ d8c7bc67-602f-44e4-9466-2289a825e7c3,Login / Akun
 1f3aa431-8a4e-4d7f-a6e8-17a0b46e9816,Dokumen
 1f3aa431-8a4e-4d7f-a6e8-17a0b46e9816,Pujian Umum
 9eda7d43-59ac-4aa4-b53c-73acb380c25f,Lainnya
-720871cb-2c24-4f05-8715-d7e67fc784ae,Lainnya
+720871cb-2c24-4f05-8715-d7e67fc784ae,Error / Bug
 abf2194f-e7ce-4314-bbcc-beaa749e6fc2,Error / Bug
 abf2194f-e7ce-4314-bbcc-beaa749e6fc2,Login / Akun
 8c75392c-f84b-442c-8b4b-a98e48d89577,Lainnya
@@ -279,6 +289,8 @@ abf2194f-e7ce-4314-bbcc-beaa749e6fc2,Login / Akun
 b127f5c2-61d0-4d1b-b8a6-cb0130ad1d8f,Kecepatan Proses
 e58cb23f-4886-4ff4-a3e9-d9fe28e18681,Lainnya
 e1facbc7-558d-4419-9de3-4d8262b2b52a,Kecepatan Proses
+e1facbc7-558d-4419-9de3-4d8262b2b52a,Kemudahan Aplikasi
+e1facbc7-558d-4419-9de3-4d8262b2b52a,Error / Bug
 e1facbc7-558d-4419-9de3-4d8262b2b52a,Login / Akun
 1a7f6d03-6b03-4d49-aaff-9fdf972f0599,Kemudahan Aplikasi
 1a7f6d03-6b03-4d49-aaff-9fdf972f0599,Pelayanan
@@ -293,7 +305,9 @@ b4ac5028-8b2e-4851-90eb-e247f0593ded,Pelayanan
 b4ac5028-8b2e-4851-90eb-e247f0593ded,Pujian Umum
 ee43b508-0aa6-4846-b5e5-4f08dec27af4,Lainnya
 c3c5f1ec-1251-4205-b455-9c3e115a4ada,Kecepatan Proses
+c3c5f1ec-1251-4205-b455-9c3e115a4ada,Kemudahan Aplikasi
 5bad8faa-fd72-488f-8869-c7113a5d67bb,Error / Bug
+5bad8faa-fd72-488f-8869-c7113a5d67bb,Login / Akun
 01c4858a-d184-4dba-bc1e-c494350f1811,Pujian Umum
 28c1dd0a-316f-48ee-a998-aea4071b30fb,Error / Bug
 28c1dd0a-316f-48ee-a998-aea4071b30fb,Pelayanan
@@ -308,9 +322,11 @@ e45e2789-009a-4d40-b6bb-07809a044710,Kecepatan Proses
 e45e2789-009a-4d40-b6bb-07809a044710,Kemudahan Aplikasi
 e45e2789-009a-4d40-b6bb-07809a044710,Error / Bug
 e45e2789-009a-4d40-b6bb-07809a044710,Dokumen
+e45e2789-009a-4d40-b6bb-07809a044710,Update / Versi
 2d6fdc02-fb3e-48c4-a12c-da2c3538a557,Error / Bug
 d10891b8-8932-47fc-ae53-65b76592d65c,Error / Bug
 3c7cec4a-f550-4313-9898-e9b881f8e585,Lainnya
+e4ad0ab1-f8f1-4069-9c9a-662ed8cb3646,Error / Bug
 e4ad0ab1-f8f1-4069-9c9a-662ed8cb3646,Pujian Umum
 dce66a20-fc2e-4702-84b4-a6cfb20548db,Kemudahan Aplikasi
 dce66a20-fc2e-4702-84b4-a6cfb20548db,Update / Versi
@@ -324,19 +340,25 @@ c5673a96-4c86-4edf-bd30-d97e5ade7566,Pelayanan
 714f3eb4-90ba-4943-878d-f3b47b8adddf,Pujian Umum
 499b9712-8d28-4a3b-b618-43c75db225b7,Kemudahan Aplikasi
 499b9712-8d28-4a3b-b618-43c75db225b7,Login / Akun
+6a35682b-b74d-4ead-ae38-9ccbf303cbaa,Error / Bug
 6a35682b-b74d-4ead-ae38-9ccbf303cbaa,Login / Akun
 fae81962-f924-4e41-b5c3-f950fc0555db,KTP / e-KTP
 fae81962-f924-4e41-b5c3-f950fc0555db,Kecepatan Proses
 fae81962-f924-4e41-b5c3-f950fc0555db,Login / Akun
+d46ab639-4394-480f-b5ce-3f60754977ef,Error / Bug
 d46ab639-4394-480f-b5ce-3f60754977ef,Pujian Umum
+d46ab639-4394-480f-b5ce-3f60754977ef,Login / Akun
 38e79fe7-93f8-4fdd-9f59-5e5846d34360,KTP / e-KTP
 38e79fe7-93f8-4fdd-9f59-5e5846d34360,Kecepatan Proses
+38e79fe7-93f8-4fdd-9f59-5e5846d34360,Pujian Umum
 a4301232-3ff7-4cc8-86a2-8b967ae3ac1b,Pujian Umum
 a3a88e94-11df-43ca-9555-775c10dfb396,Kecepatan Proses
 a3a88e94-11df-43ca-9555-775c10dfb396,Pelayanan
 a3a88e94-11df-43ca-9555-775c10dfb396,Dokumen
 a3a88e94-11df-43ca-9555-775c10dfb396,Pujian Umum
 9c6bda79-292f-4729-af2a-312b9cb197ba,KTP / e-KTP
+9c6bda79-292f-4729-af2a-312b9cb197ba,Error / Bug
+9c6bda79-292f-4729-af2a-312b9cb197ba,Login / Akun
 c1f34747-1f6f-4091-bba0-be2bc067e78c,Error / Bug
 c1f34747-1f6f-4091-bba0-be2bc067e78c,Login / Akun
 ac8004c8-7637-42c5-bb21-37cfc6c62344,Kartu Keluarga
@@ -347,11 +369,15 @@ c3448e3f-550c-4aff-9712-363ce7f1310e,Lainnya
 1a393e94-8e7f-462d-adc8-e4a260a36289,Kemudahan Aplikasi
 1a393e94-8e7f-462d-adc8-e4a260a36289,Dokumen
 5dd50b5c-e1f6-4116-aebf-c307f9d1729f,Lainnya
+5ead223d-0cf1-470e-b173-6a0f678f5ffb,Error / Bug
 5ead223d-0cf1-470e-b173-6a0f678f5ffb,Login / Akun
+5ead223d-0cf1-470e-b173-6a0f678f5ffb,Update / Versi
 5ead223d-0cf1-470e-b173-6a0f678f5ffb,Keluhan Umum
 2f5a3594-5254-4ead-99df-b3f9a4c1e805,Lainnya
-855b85ac-b5d2-4cbe-bdde-dfe0f0eb0590,Lainnya
+855b85ac-b5d2-4cbe-bdde-dfe0f0eb0590,Pujian Umum
+5d038352-f8fb-4d2f-b35f-984786749a29,Error / Bug
 5d038352-f8fb-4d2f-b35f-984786749a29,Pelayanan
+5d038352-f8fb-4d2f-b35f-984786749a29,Login / Akun
 06e4fe43-fbd2-4941-9615-9e1ddfc6ee75,KTP / e-KTP
 06e4fe43-fbd2-4941-9615-9e1ddfc6ee75,Error / Bug
 06e4fe43-fbd2-4941-9615-9e1ddfc6ee75,Login / Akun
@@ -371,7 +397,6 @@ b4375f40-a6f3-4a8f-9195-2c96b6b64a31,Pujian Umum
 b1b2aa6d-7bc4-49f2-a2db-951ae7181f06,Error / Bug
 b1b2aa6d-7bc4-49f2-a2db-951ae7181f06,Pujian Umum
 b1b2aa6d-7bc4-49f2-a2db-951ae7181f06,Login / Akun
-b1b2aa6d-7bc4-49f2-a2db-951ae7181f06,Update / Versi
 b1b2aa6d-7bc4-49f2-a2db-951ae7181f06,Keluhan Umum
 36ec78c7-5d0f-470d-8d0f-9fd70cff5bc5,Pujian Umum
 fc290553-031b-4bf1-b3ab-6f3fdb2c311e,Kecepatan Proses
@@ -384,29 +409,33 @@ c7cdbade-90f8-4c7c-9ce6-6d749c651d38,Pelayanan
 c7cdbade-90f8-4c7c-9ce6-6d749c651d38,Pujian Umum
 23e712b0-5186-44c2-ad54-eee346df039a,Pujian Umum
 527ec606-568e-4c55-a216-e7bc331b988d,Kemudahan Aplikasi
+527ec606-568e-4c55-a216-e7bc331b988d,Error / Bug
 527ec606-568e-4c55-a216-e7bc331b988d,Login / Akun
 f8f8d634-6ee5-4503-bb55-a272bee26a56,KTP / e-KTP
 f8f8d634-6ee5-4503-bb55-a272bee26a56,Kartu Keluarga
 f8f8d634-6ee5-4503-bb55-a272bee26a56,Pelayanan
 f8f8d634-6ee5-4503-bb55-a272bee26a56,Login / Akun
 ea2abda3-0fb1-42ca-ad30-7d7c74fb0d24,Error / Bug
-7602d61d-050d-4b21-bec7-166d55d40277,Lainnya
+ea2abda3-0fb1-42ca-ad30-7d7c74fb0d24,Login / Akun
+7602d61d-050d-4b21-bec7-166d55d40277,KTP / e-KTP
 7c2cf310-e8be-42dc-b6ac-9f22945bc3bc,Pelayanan
+7c2cf310-e8be-42dc-b6ac-9f22945bc3bc,Pujian Umum
 d5248992-3242-4a1a-9dcc-2dd1a31bcaaa,Pelayanan
 d5248992-3242-4a1a-9dcc-2dd1a31bcaaa,Dokumen
 18b80be2-99f1-4cfe-9d5f-479355512004,Akta Kelahiran
 18b80be2-99f1-4cfe-9d5f-479355512004,Kartu Keluarga
 18b80be2-99f1-4cfe-9d5f-479355512004,Pujian Umum
 ef24b8c0-f992-4963-88c3-eb493d9fd4fe,Login / Akun
+1ec68854-275d-499f-bf5f-91cd1a46492e,Error / Bug
 1ec68854-275d-499f-bf5f-91cd1a46492e,Login / Akun
 eb524c6d-bdcb-4c47-9ab6-1a9f8d276905,Kemudahan Aplikasi
 eb524c6d-bdcb-4c47-9ab6-1a9f8d276905,Dokumen
 93f4503e-d3dd-4797-8616-069d43b6f020,Pujian Umum
 89eb652d-9fe9-4802-b8d3-72f096f646af,Pujian Umum
-c65a24b3-b138-4bec-8c01-c9dcbb21d555,Lainnya
+c65a24b3-b138-4bec-8c01-c9dcbb21d555,Pujian Umum
 e6e26c04-07a6-43b9-83eb-c855d66c4205,Pelayanan
 e6e26c04-07a6-43b9-83eb-c855d66c4205,Pujian Umum
-0320a1b4-863d-4133-bab7-7fb3f02e214c,Lainnya
+0320a1b4-863d-4133-bab7-7fb3f02e214c,Pujian Umum
 78cd251f-bdb4-4535-8d64-de30125689cc,Kemudahan Aplikasi
 78cd251f-bdb4-4535-8d64-de30125689cc,Pelayanan
 78cd251f-bdb4-4535-8d64-de30125689cc,Pujian Umum
@@ -458,18 +487,17 @@ b6ebf261-b82a-44e2-8e1a-4044a7f49805,Kecepatan Proses
 b6ebf261-b82a-44e2-8e1a-4044a7f49805,Kemudahan Aplikasi
 b6ebf261-b82a-44e2-8e1a-4044a7f49805,Error / Bug
 b6ebf261-b82a-44e2-8e1a-4044a7f49805,Login / Akun
-bc9dc2fe-975d-4d09-bacd-6ed15ef5650e,Lainnya
+bc9dc2fe-975d-4d09-bacd-6ed15ef5650e,Pujian Umum
 4495436e-f44c-4eb7-825e-a3eaccd1fea7,Pujian Umum
 cf85ed63-68d3-4fdb-b037-352816d4654f,Pujian Umum
 429ae08a-e3e0-4ed4-8071-9dbb56ddb136,Kemudahan Aplikasi
 429ae08a-e3e0-4ed4-8071-9dbb56ddb136,Pujian Umum
-9d437536-93ac-4462-a2d6-5e93f46d9983,Lainnya
+9d437536-93ac-4462-a2d6-5e93f46d9983,Pujian Umum
 5936209a-8b27-4787-98f7-b4ac292dea99,Kecepatan Proses
 5936209a-8b27-4787-98f7-b4ac292dea99,Pujian Umum
 ad28b5dd-e0b1-4055-af72-8950238ef386,Pujian Umum
 861fc3ce-f609-48b5-92d7-0ea9ae33031d,KTP / e-KTP
 861fc3ce-f609-48b5-92d7-0ea9ae33031d,Kemudahan Aplikasi
-861fc3ce-f609-48b5-92d7-0ea9ae33031d,Update / Versi
 a4903d38-f01c-41f6-842f-c244c0bcaaba,Pujian Umum
 d01c65ba-0828-4617-96ed-b4fe16ece5bc,Kemudahan Aplikasi
 fb09a821-22be-4cfd-b913-95bb24f60046,Lainnya
@@ -477,7 +505,7 @@ fb09a821-22be-4cfd-b913-95bb24f60046,Lainnya
 0cc740c5-b964-4045-8053-404c5b390d3e,Kartu Keluarga
 0cc740c5-b964-4045-8053-404c5b390d3e,Dokumen
 0cc740c5-b964-4045-8053-404c5b390d3e,Pujian Umum
-35a15869-eb66-4edd-92ec-b2397df08eb1,Lainnya
+35a15869-eb66-4edd-92ec-b2397df08eb1,Pujian Umum
 e0b4b831-0d24-4511-af41-0faa0b982127,Login / Akun
 e0b4b831-0d24-4511-af41-0faa0b982127,Update / Versi
 f4c408d8-d31a-46c1-853e-2f37cb02359f,Akta Kelahiran
@@ -488,23 +516,23 @@ a533e448-3194-446c-a535-686e4e0ffd86,Update / Versi
 1069fa59-d0cb-4922-b5a5-5d01206307d7,Error / Bug
 1069fa59-d0cb-4922-b5a5-5d01206307d7,Update / Versi
 8652f73f-1a31-43ba-a161-9f10fe2de172,Pujian Umum
+d3f99f69-68e8-4040-bab7-9a6a37f28d85,Error / Bug
 d3f99f69-68e8-4040-bab7-9a6a37f28d85,Pujian Umum
 d3f99f69-68e8-4040-bab7-9a6a37f28d85,Login / Akun
-d3f99f69-68e8-4040-bab7-9a6a37f28d85,Update / Versi
 edc084ec-ee72-4498-be6a-078e9127237f,Error / Bug
-edd16d82-3373-4c74-9466-36c989dedeb2,Lainnya
+edd16d82-3373-4c74-9466-36c989dedeb2,Error / Bug
+7747a1d3-e9bf-4c8c-a8d8-49292c893232,Error / Bug
 7747a1d3-e9bf-4c8c-a8d8-49292c893232,Login / Akun
-99e7c109-b2ad-4e4a-865d-abf5c3add517,Update / Versi
+99e7c109-b2ad-4e4a-865d-abf5c3add517,Error / Bug
 63d7e3a1-724c-40a1-a5b3-1b89b1d30741,Kecepatan Proses
 63d7e3a1-724c-40a1-a5b3-1b89b1d30741,Kemudahan Aplikasi
+63d7e3a1-724c-40a1-a5b3-1b89b1d30741,Error / Bug
 63d7e3a1-724c-40a1-a5b3-1b89b1d30741,Update / Versi
-f9b73d58-e12a-40a3-8944-4a0275527988,Lainnya
+f9b73d58-e12a-40a3-8944-4a0275527988,Error / Bug
 b4f4b8e9-197d-4573-8b96-492ed6dcf9b1,Error / Bug
 b4f4b8e9-197d-4573-8b96-492ed6dcf9b1,Update / Versi
-dcd77524-f65d-4bd8-8c20-6bbbd1593cb4,Lainnya
+dcd77524-f65d-4bd8-8c20-6bbbd1593cb4,Update / Versi
 f7c5b3f8-6805-40b9-aabd-31fcf55af4d6,Error / Bug
-f7c5b3f8-6805-40b9-aabd-31fcf55af4d6,Pujian Umum
-f7c5b3f8-6805-40b9-aabd-31fcf55af4d6,Update / Versi
 7bdd917b-7049-4a3a-b527-429cbce5a2f3,Lainnya
 383ed718-0d44-45bf-acc8-ccf5c5a91ca1,Error / Bug
 383ed718-0d44-45bf-acc8-ccf5c5a91ca1,Update / Versi
@@ -514,43 +542,47 @@ ca6bcb6b-decd-47ec-86a1-e42f7ba5dd39,Error / Bug
 ca6bcb6b-decd-47ec-86a1-e42f7ba5dd39,Update / Versi
 c4c69733-1834-4482-b461-f89200d51a2c,Pujian Umum
 d8e22c65-bc5f-43bd-97fd-6febe17b80b8,Error / Bug
-d8e22c65-bc5f-43bd-97fd-6febe17b80b8,Update / Versi
 6b911513-bbb6-415f-a8f1-3189e70dee05,Lainnya
 9c9c74af-f538-4b3b-b72d-a5742e2d85a1,Pujian Umum
 4fd18943-3418-42e5-8439-4fe9faf2493d,Kemudahan Aplikasi
+4fd18943-3418-42e5-8439-4fe9faf2493d,Error / Bug
+4fd18943-3418-42e5-8439-4fe9faf2493d,Login / Akun
 8554dbe8-248f-4e01-a7b9-0d325538a7c1,Pujian Umum
 1525d7ae-9348-4f60-8cde-17c8383d685c,Pujian Umum
 1259f8c8-522e-47e1-9d5b-7ab6de539c2e,Pujian Umum
-03f777aa-9017-4975-9ad8-4b0522bf7bff,Lainnya
+03f777aa-9017-4975-9ad8-4b0522bf7bff,Error / Bug
 331cfde4-5818-480d-a5ea-38d6bb1f216a,Error / Bug
-331cfde4-5818-480d-a5ea-38d6bb1f216a,Update / Versi
 dfe15491-17d5-4f64-b03e-cc5e91ee4373,Kecepatan Proses
 dfe15491-17d5-4f64-b03e-cc5e91ee4373,Dokumen
 d28fde8d-58c1-4e2c-bf8f-3da89421a932,Pujian Umum
 ab2c876b-73b5-4d10-be13-acf45729be07,Update / Versi
-79005b2e-713f-4f24-8f8e-ab1ebdfc29a6,Lainnya
+79005b2e-713f-4f24-8f8e-ab1ebdfc29a6,Error / Bug
+3ae4ab4e-cf55-43f2-bdef-fe1370f866b4,Error / Bug
 3ae4ab4e-cf55-43f2-bdef-fe1370f866b4,Pujian Umum
 3ae4ab4e-cf55-43f2-bdef-fe1370f866b4,Update / Versi
 5138f05e-8080-4be7-a722-23db72257592,Update / Versi
+11fb8f2b-27e8-4b20-82ae-ee313e1bb181,Error / Bug
 11fb8f2b-27e8-4b20-82ae-ee313e1bb181,Pujian Umum
 11fb8f2b-27e8-4b20-82ae-ee313e1bb181,Update / Versi
-ce638b7f-5976-4ed8-89f6-fe640cdeaf62,Lainnya
+ce638b7f-5976-4ed8-89f6-fe640cdeaf62,Error / Bug
 390886d0-540d-43af-8418-77eda0d2941a,Kemudahan Aplikasi
 390886d0-540d-43af-8418-77eda0d2941a,Pujian Umum
 0dcc11ce-f212-4911-87b8-58b38bfd7eec,Pujian Umum
 0a16f577-80e8-4143-9575-f900a4c44232,Update / Versi
-a4dc817f-e238-4b83-b36f-855fe64d4673,Lainnya
+a4dc817f-e238-4b83-b36f-855fe64d4673,Error / Bug
+a4dc817f-e238-4b83-b36f-855fe64d4673,Login / Akun
 7dcf2046-7884-4088-ba01-aa592fc7a00a,Pujian Umum
 28bc92d3-0e48-4a33-9a14-a3c07cbae74b,Lainnya
 dbca2de3-c77b-4244-9c6c-63fb36be4533,Error / Bug
 96dd88ad-e5d1-4695-821f-cf0d4fc62545,Update / Versi
 9c8ca1d7-229a-46fa-b929-374c7697a2bd,Update / Versi
 322c8135-5afb-4a37-8163-333aacd6c28b,Lainnya
+aa8412cf-6ed8-4ea4-86bd-2eeb3e6991d5,Error / Bug
 aa8412cf-6ed8-4ea4-86bd-2eeb3e6991d5,Update / Versi
 025fb80a-73b2-45ca-9144-4d9232aa296e,Pujian Umum
 bfa8b079-59e7-4b9b-b105-d73a67cdf2d7,Pujian Umum
 bead43ff-97cf-422f-8013-77f4fd9511b5,Pujian Umum
-5c69b22a-2d7d-48ef-8d1e-bd6288438ff5,Lainnya
+5c69b22a-2d7d-48ef-8d1e-bd6288438ff5,Pujian Umum
 d73f7bb4-2684-456b-9104-598068d54f1d,Kecepatan Proses
 d73f7bb4-2684-456b-9104-598068d54f1d,Pelayanan
 03c9ec83-ec2c-44c7-ab02-3995ce32a5b2,Pujian Umum
@@ -566,7 +598,7 @@ f0126780-3b43-46fd-aa1f-39ede727a888,Pujian Umum
 01c8c341-fa2b-4e3b-af5f-9c427cebf9e0,Pelayanan
 cecc4143-3766-4ae6-b2bd-e83cce309505,Kemudahan Aplikasi
 cecc4143-3766-4ae6-b2bd-e83cce309505,Dokumen
-d3aebf0d-cddd-4713-bc0d-2d0578b603f4,Lainnya
+d3aebf0d-cddd-4713-bc0d-2d0578b603f4,Error / Bug
 0b7d1f95-63a4-409d-a108-1f43fe636bf0,Lainnya
 7fb28154-4b29-4ac3-a517-3fe1e09860c1,Lainnya
 36c087a6-7a16-4d39-a900-a2497d418084,Pelayanan
@@ -579,8 +611,10 @@ c6714e37-4624-43ef-b8ca-93dc4b48c952,Error / Bug
 c6714e37-4624-43ef-b8ca-93dc4b48c952,Dokumen
 aeb21cd9-6071-405b-91d5-1bed68017fdf,Lainnya
 565a3d87-0a6c-475c-aef8-aaf9a0fbd2b3,Pujian Umum
+0155cbd1-2160-4f5e-a3b5-9574297eafaa,Kecepatan Proses
 0155cbd1-2160-4f5e-a3b5-9574297eafaa,Kemudahan Aplikasi
 0155cbd1-2160-4f5e-a3b5-9574297eafaa,Pujian Umum
+8950f7c4-a2b9-4878-8f4a-85415fd24441,Kecepatan Proses
 8950f7c4-a2b9-4878-8f4a-85415fd24441,Kemudahan Aplikasi
 c12dc9dc-df50-4ec9-8f0a-a30f68fe6772,Kemudahan Aplikasi
 6e586d6f-ac41-4398-8c8e-570c7d4a6d4f,Pujian Umum
@@ -593,7 +627,7 @@ be3d33c4-5d30-4a91-9d3d-11d524b3aabf,Pujian Umum
 f32e0ad7-0d18-495d-a66c-991949b2ac73,Kecepatan Proses
 f32e0ad7-0d18-495d-a66c-991949b2ac73,Kemudahan Aplikasi
 3b8849a6-bb6a-4f6d-a71e-406927005582,Lainnya
-552863c2-ba8a-4301-af57-8ba3acff26b3,Lainnya
+552863c2-ba8a-4301-af57-8ba3acff26b3,Pujian Umum
 0d89e0ff-c391-41c3-81cd-f8b53dea7ce9,KTP / e-KTP
 0d89e0ff-c391-41c3-81cd-f8b53dea7ce9,Kartu Keluarga
 0d89e0ff-c391-41c3-81cd-f8b53dea7ce9,Kecepatan Proses
@@ -604,7 +638,7 @@ f32e0ad7-0d18-495d-a66c-991949b2ac73,Kemudahan Aplikasi
 6e9fe325-0769-4d13-b122-d4d974b668f8,Pujian Umum
 4ebce002-114e-46cf-90ba-f02a6c5ccb52,KTP / e-KTP
 4ebce002-114e-46cf-90ba-f02a6c5ccb52,Kecepatan Proses
-cafb9dab-a1f2-4eb1-81c4-ec76439fc987,Lainnya
+cafb9dab-a1f2-4eb1-81c4-ec76439fc987,Pujian Umum
 cc2ab988-f909-4fc2-acd7-80be032ad60a,Lainnya
 bbe77533-6d28-4ba2-8e7a-6390b5acdc95,Error / Bug
 bbe77533-6d28-4ba2-8e7a-6390b5acdc95,Login / Akun
@@ -612,6 +646,7 @@ bbe77533-6d28-4ba2-8e7a-6390b5acdc95,Login / Akun
 78b32dae-e555-4ce8-ba10-639dc2ab98c5,Pelayanan
 78b32dae-e555-4ce8-ba10-639dc2ab98c5,Pujian Umum
 7352ad2a-6801-40b7-915c-7422e81b8b15,Error / Bug
+5138e9ae-a346-4a3e-b985-8bb8ac895b3d,Error / Bug
 5138e9ae-a346-4a3e-b985-8bb8ac895b3d,Keluhan Umum
 731c72fb-4b08-485f-ad86-a77942a36348,Lainnya
 1a44b605-e755-41d2-8d83-ee8f4fe021e5,Pujian Umum
@@ -628,6 +663,7 @@ f905690e-5c72-4a3c-a01b-88fc9799eaff,Pujian Umum
 2cae4bcd-cf43-4da7-8d32-ac565999975b,Lainnya
 3cdfcc48-8726-40de-bd11-55b0608691a8,Akta Kelahiran
 3cdfcc48-8726-40de-bd11-55b0608691a8,Kemudahan Aplikasi
+3cdfcc48-8726-40de-bd11-55b0608691a8,Pujian Umum
 47128867-71fa-45c7-aa22-8a08253ff59e,Error / Bug
 47128867-71fa-45c7-aa22-8a08253ff59e,Pelayanan
 47128867-71fa-45c7-aa22-8a08253ff59e,Login / Akun
@@ -637,8 +673,10 @@ a00c2d9a-2a38-4c14-8bd9-52784c68388e,Pujian Umum
 a996b4e9-3152-4984-963d-bf35acd75e95,Kecepatan Proses
 a996b4e9-3152-4984-963d-bf35acd75e95,Kemudahan Aplikasi
 a996b4e9-3152-4984-963d-bf35acd75e95,Pelayanan
+a996b4e9-3152-4984-963d-bf35acd75e95,Pujian Umum
 1cb34bc7-3760-43fa-b202-6e73a37e7eaa,Pelayanan
 1cb34bc7-3760-43fa-b202-6e73a37e7eaa,Dokumen
+5a0d9aa9-d8e2-4f02-8838-7cd30eb9723e,Error / Bug
 5a0d9aa9-d8e2-4f02-8838-7cd30eb9723e,Login / Akun
 54a72f25-8a29-4fe6-bddd-41bb7d5c76b5,Lainnya
 e45a361b-e996-471b-8814-7d6fa865188a,Kemudahan Aplikasi
@@ -649,13 +687,14 @@ e45a361b-e996-471b-8814-7d6fa865188a,Pujian Umum
 0c4264eb-60d9-4416-88ee-4d37a9438227,Kecepatan Proses
 0c4264eb-60d9-4416-88ee-4d37a9438227,Kemudahan Aplikasi
 0c4264eb-60d9-4416-88ee-4d37a9438227,Pelayanan
+0c4264eb-60d9-4416-88ee-4d37a9438227,Pujian Umum
 1ec79d91-1a73-408e-87f4-d728749cbab1,Kecepatan Proses
 1ec79d91-1a73-408e-87f4-d728749cbab1,Kemudahan Aplikasi
 1ec79d91-1a73-408e-87f4-d728749cbab1,Dokumen
 809c2564-4994-4adc-be16-312e422900d1,Kemudahan Aplikasi
 809c2564-4994-4adc-be16-312e422900d1,Pelayanan
 809c2564-4994-4adc-be16-312e422900d1,Pujian Umum
-239b6420-0c72-477f-ab91-bcd176e61804,Lainnya
+239b6420-0c72-477f-ab91-bcd176e61804,Error / Bug
 44f7e152-915e-40fd-97fe-7ffaf202cb87,Pujian Umum
 a9d12d58-09e3-4093-8157-b3e932fc8114,Pujian Umum
 c4184465-962e-4aed-a4d1-3810c92de127,Kemudahan Aplikasi
@@ -671,7 +710,7 @@ c4184465-962e-4aed-a4d1-3810c92de127,Pujian Umum
 44db719d-5027-47b9-b591-fc3d74ab2471,Pujian Umum
 809e1114-e98b-4a90-be93-7546766c0390,Dokumen
 809e1114-e98b-4a90-be93-7546766c0390,Pujian Umum
-07238a9f-31b0-4d5d-91d2-6c3c43d0ce13,Lainnya
+07238a9f-31b0-4d5d-91d2-6c3c43d0ce13,Pujian Umum
 8a211ccc-e7b0-4726-b5aa-f097795c2141,Pujian Umum
 1fd1fbd7-072c-4dbc-8b71-a77922893f97,Pujian Umum
 1fd1fbd7-072c-4dbc-8b71-a77922893f97,Update / Versi
@@ -692,7 +731,7 @@ c846c042-3a07-40c0-8286-8ed114ce33e5,Pujian Umum
 0e0bcccf-28d7-4c3c-92fe-1911f0979ef1,Kartu Keluarga
 0e0bcccf-28d7-4c3c-92fe-1911f0979ef1,Kemudahan Aplikasi
 0e0bcccf-28d7-4c3c-92fe-1911f0979ef1,Pelayanan
-6cdd93fe-8dc2-4b1a-88e1-432559dab01b,Lainnya
+6cdd93fe-8dc2-4b1a-88e1-432559dab01b,Error / Bug
 b6e74b52-1293-4a13-87e0-9224966e3fe0,Lainnya
 f1026173-0b88-4779-8246-72b128032f40,Dokumen
 bed7462e-650e-462c-9d2e-6df0c2b991b4,Pujian Umum
@@ -700,9 +739,11 @@ bed7462e-650e-462c-9d2e-6df0c2b991b4,Pujian Umum
 5224f786-3f51-4c97-b003-ea5bfd18dcd5,Login / Akun
 ddcf5916-ffe2-486a-951b-6c0713c44510,Lainnya
 f494c00e-ab55-49c5-8747-30eae23b287a,Error / Bug
+f494c00e-ab55-49c5-8747-30eae23b287a,Login / Akun
 f494c00e-ab55-49c5-8747-30eae23b287a,Update / Versi
 a158b016-4092-4d82-b787-21f0bd4f24a3,Akta Kelahiran
 a158b016-4092-4d82-b787-21f0bd4f24a3,Kemudahan Aplikasi
+a158b016-4092-4d82-b787-21f0bd4f24a3,Error / Bug
 ed05788d-78c5-4ede-9377-d11a96615b0f,Kecepatan Proses
 ed05788d-78c5-4ede-9377-d11a96615b0f,Kemudahan Aplikasi
 ed05788d-78c5-4ede-9377-d11a96615b0f,Pujian Umum
@@ -722,9 +763,10 @@ b03df536-fcfa-4f5f-a3d9-498f77a1774a,Pujian Umum
 5d2cdddd-ac4b-4f8b-b606-5f8f7b4cbfbd,Kartu Keluarga
 5d2cdddd-ac4b-4f8b-b606-5f8f7b4cbfbd,Kemudahan Aplikasi
 5d2cdddd-ac4b-4f8b-b606-5f8f7b4cbfbd,Pelayanan
-46b72dbd-2de1-44f4-893a-47f384e4e7e9,Lainnya
-62ea3937-5390-44ad-ab93-cf8a6dcf1cf2,Lainnya
+46b72dbd-2de1-44f4-893a-47f384e4e7e9,Pelayanan
+62ea3937-5390-44ad-ab93-cf8a6dcf1cf2,Pujian Umum
 0e8cdaec-d912-460c-9c95-e6582615a515,Error / Bug
+0e8cdaec-d912-460c-9c95-e6582615a515,Login / Akun
 8fdf0945-7363-453d-a559-cac20295746b,Pujian Umum
 69f39774-5efc-49d2-b956-49411b858920,Akta Kelahiran
 295d725e-bd5d-44f3-bc76-ff36a4e06a87,KTP / e-KTP
@@ -753,6 +795,7 @@ cbab62c2-1919-41f8-a61c-f10158334077,Kemudahan Aplikasi
 c444e8d4-ccbb-4cff-8721-a6d7d0292d1c,Lainnya
 89a4978b-c652-4c57-b97a-09000f64a168,Pujian Umum
 eb9f6f5d-4d09-42bb-a08b-db9b5b15b985,Kemudahan Aplikasi
+eb9f6f5d-4d09-42bb-a08b-db9b5b15b985,Pujian Umum
 b3dcef7b-7fe2-48ad-a15f-5e15969cb3a6,Pujian Umum
 c19673bb-bcd3-4d72-b086-7d812dd62f22,Kecepatan Proses
 c19673bb-bcd3-4d72-b086-7d812dd62f22,Kemudahan Aplikasi
@@ -770,8 +813,10 @@ d4cef9b3-45a5-481f-9e68-edfdd3c2450e,Dokumen
 685b87ba-803d-452d-8757-f20956b7fed0,Kartu Keluarga
 685b87ba-803d-452d-8757-f20956b7fed0,Pujian Umum
 e413b0f6-c886-471f-8d64-40696ca5c956,Pujian Umum
+eb5a26ad-0971-4650-9c34-03ced7171b21,Dokumen
 eb5a26ad-0971-4650-9c34-03ced7171b21,Pujian Umum
 1d2f5fc7-2828-43e3-9659-3851d67ddfa3,Kartu Keluarga
+5efbe9e0-5698-47da-bf0d-bda5b75189b8,Kecepatan Proses
 5efbe9e0-5698-47da-bf0d-bda5b75189b8,Error / Bug
 5efbe9e0-5698-47da-bf0d-bda5b75189b8,Pujian Umum
 ec491914-ff40-4593-aab4-3fb19f7c1cc6,Kemudahan Aplikasi
@@ -779,6 +824,7 @@ ec491914-ff40-4593-aab4-3fb19f7c1cc6,Pujian Umum
 9e9bbdc3-0c5b-4912-97af-f85926bcfe21,Pujian Umum
 591419f9-3e11-4b31-9862-2dbf2fe59377,Lainnya
 149b65a5-cee0-407b-a34d-5da566d05a00,Pujian Umum
+55199a64-620f-414c-9e68-223c7a19318b,Kecepatan Proses
 55199a64-620f-414c-9e68-223c7a19318b,Kemudahan Aplikasi
 55199a64-620f-414c-9e68-223c7a19318b,Pujian Umum
 1b806e11-16a5-43bc-b14d-682bc26a0310,Kecepatan Proses
@@ -792,6 +838,8 @@ e2afc04b-2d51-4c59-ad5b-94d657ec49f1,Pujian Umum
 20604a6c-c3e1-4251-b497-ae2714e34007,Pujian Umum
 db409d86-d5b6-4699-b518-575d7dbd6c91,Pujian Umum
 22051210-087c-4e4d-98e1-dd5074386d11,Kemudahan Aplikasi
+22051210-087c-4e4d-98e1-dd5074386d11,Pujian Umum
+554aa6b0-7067-4544-882f-6bd3e4047a6d,Kecepatan Proses
 554aa6b0-7067-4544-882f-6bd3e4047a6d,Pelayanan
 554aa6b0-7067-4544-882f-6bd3e4047a6d,Pujian Umum
 94c9bcab-3d36-4dfd-808b-d6c6bb5f239f,Pujian Umum
