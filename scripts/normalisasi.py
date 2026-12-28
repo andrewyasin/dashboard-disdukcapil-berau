@@ -187,7 +187,12 @@ bagus-bagus:bagus2
 bapak-bapak:bapak2
 dinas-dinas:dinas2
 semoga:moga2
-Disdukcapil:disdukcapil diskucapil disdukcspil didukcapil disdikcapil
+kalian:dangkita
+portal:fortal
+benar-benar:bujuran
+kuberi:kubarri
+pakai otak:ngotak
+Disdukcapil:calik capil disdukcapil diskucapil disdukcspil didukcapil disdikcapil
 Dukcapil:dukcapil
 Berau:berau
 Indonesia:indonesia
@@ -209,7 +214,7 @@ for line in VARIAN.strip().splitlines():
     target, variants = line.split(":")
     for word in variants.split():
         WORDS[word] = target
-for abbr in "KTP KK NIK KIA SIAK HP SMS PDF JPG RT UI CS RS".split():
+for abbr in "OTP KTP KK NIK KIA SIAK HP SMS PDF JPG RT UI CS RS".split():
     WORDS[abbr.lower()] = abbr
 
 
@@ -242,8 +247,11 @@ def normalisasi(teks):
     s = re.sub(r"\b(?:d|di) spelekan\b", "disepelekan", s, flags=re.I)
     s = re.sub(r"\b\w+\b", token, s)
     for pattern, target in (
+        (r"kala anak ku(?= benar-benar)", "kalau anakku"),
         (r"di update", "diperbarui"), (r"di upload", "diunggah"),
-        (r"disduk capil", "Disdukcapil"), (r"e[- ]ktp", "e-KTP"),
+        (r"disduk (?:capil|Disdukcapil)", "Disdukcapil"),
+        (r"dicapil", "di Disdukcapil"),
+        (r"token(?= via SMS)", "OTP"), (r"e[- ]ktp", "e-KTP"),
         (r"di ?play ?store", "di Play Store"), (r"terimah? kasi[h]?", "terima kasih"),
         (r"trima kasih", "terima kasih"), (r"ber manfaat", "bermanfaat"),
         (r"no\.? (?=hp|kk|wa|whatsapp|registrasi|telepon|nik)", "nomor "),
