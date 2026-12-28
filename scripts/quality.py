@@ -1,4 +1,9 @@
 """Audit empat keluaran sebelum publikasi. Jalankan dari akar repositori."""
+if __package__:
+    from .normalisasi import normalisasi
+else:
+    from normalisasi import normalisasi
+
 import csv
 import json
 import os
@@ -56,6 +61,11 @@ def audit(folder="docs"):
     shown = data["reviews"]
     check(len(shown) == n, "Arsip web tidak lengkap")
     for row, item in zip(reviews, shown):
+        source = row["isi_sumber"]
+        check(source.strip() and normalisasi(source) == row["isi"], "Normalisasi tidak sesuai")
+        if source.startswith(("'=", "'+", "'-", "'@")):
+            source = source[1:]
+        check(source == item["isi_sumber"], "Teks sumber berbeda")
         clean = row["isi"]
         if clean.startswith(("'=", "'+", "'-", "'@")):
             clean = clean[1:]
@@ -69,7 +79,9 @@ def audit(folder="docs"):
     for key, counts in [("distribusi_bintang", stars), ("distribusi_sentimen", sentiments),
                         ("responsivitas_developer", replies), ("frekuensi_kategori", Counter(t for _, t in pairs))]:
         check(counts == Counter(data[key]), "Ringkasan berbeda: " + key)
-    return (f"**Lulus** | {now.isoformat(timespec='seconds')} (WITA)  \n"
+    changed = sum(r["isi"] != r["isi_sumber"] for r in reviews)
+    return (f"{changed} dari {n} teks berubah setelah normalisasi  \n"
+            f"**Lulus** | {now.isoformat(timespec='seconds')} (WITA)  \n"
             f"{n} ID unik · {len(pairs)} relasi topik · ulasan terakhir {max(dates)}  \n"
             f"{sentiments['Negatif']} negatif · {pending} negatif tanpa balasan · {replies['Ya']} dibalas (semua bintang)")
 
