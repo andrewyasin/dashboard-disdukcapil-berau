@@ -7,7 +7,10 @@ class NormalisasiTest(unittest.TestCase):
     def test_ulasan(self):
         for sumber, hasil in [
             ("apk nya gk bsa di buka", "Aplikasinya tidak bisa dibuka"),
-            ("blm ada respon 😔", "Belum ada respons 😔"),
+            ("blm ada respon 😔", "Belum ada respons"),
+            ("🤦‍♀️👍🏻", ""),
+            ("Bagus😍sekali!!!", "Bagus sekali!"),
+            ("#Berau ❤️", "Berau"),
             ("NIK dan KK [disamarkan]", "NIK dan KK [disamarkan]"),
             ("tak coba login", "Tak coba login"),
             ("g bisa login", "Tidak bisa login"),
